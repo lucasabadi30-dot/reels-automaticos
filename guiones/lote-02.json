@@ -1,162 +1,146 @@
 [
-{"id":"017","tema":"cuerpo","titulo":"Naciste con casi 100 huesos más que ahora","descripcion":"Un bebé tiene alrededor de 300 huesos. Un adulto, 206. ¿Adónde se fueron?","hashtags":["#cuerpohumano","#curiosidades","#sabiasque","#huesos"],"escenas":[
-["Cuando naciste, tenías casi 100 huesos más que ahora.","numero|300|huesos al nacer|👶"],
-["Un bebé tiene alrededor de 300. Un adulto, 206.","par|👶|🧑|flecha"],
-["No se pierden: se van soldando entre sí mientras crecés.","camino|🦴|🦴|🔗"],
-["El cráneo de un bebé, por ejemplo, son varias placas separadas.","lupa|👶|🧩"],
-["Por eso tiene esa parte blandita en la cabeza: ahí los huesos todavía no se unieron.","emoji|🫶|latido"],
-["Esas placas flexibles dejan que la cabeza pase por el parto sin romperse.","emoji|🧠|zoom"],
-["Y un dato más: más de la mitad de tus huesos están en tus manos y tus pies.","grupo|🖐️|4"],
-["Así que sí: técnicamente, de grande tenés menos huesos que de bebé.","numero|206|huesos hoy|🦴"]
+{"id":"017","tema":"body","titulo":"Why Babies Have More Bones Than You 🤔","descripcion":"A newborn has around 300 bones. An adult has 206. So where do the rest go?","hashtags":["#body","#facts","#science","#didyouknow"],"escenas":[
+["When you were born, you had almost 100 more bones than you do now.","emoji|👶|pop"],
+["A newborn baby has around 300 bones and pieces of cartilage.","numero|300|bones|🦴"],
+["An adult has just 206.","numero|206|bones|🧍"],
+["You didn't lose them. As you grew up, many of them fused together.","par|🦴|🦴|mas"],
+["A baby's skull is made of separate plates, so the head can squeeze through birth.","lupa|👶|🧩"],
+["Those plates slowly join into one solid skull during the first years of life.","emoji|💀|zoom"],
+["The same happens at the base of your spine, where five bones become one.","camino|🦴|🦴|🦴"]
 ]},
-{"id":"018","tema":"animales","titulo":"El animal que pega como una bala","descripcion":"El camarón mantis tiene el golpe más rápido del reino animal.","hashtags":["#animales","#mar","#curiosidades","#naturaleza"],"escenas":[
-["Este bicho de pocos centímetros puede romper el vidrio de un acuario de una piña.","emoji|🦐|shake"],
-["Es el camarón mantis, y tiene uno de los golpes más rápidos de la naturaleza.","texto|EL GOLPE MÁS RÁPIDO"],
-["Su brazo acelera tan rápido como una bala chica al salir del arma.","par|🦐|💨|igual"],
-["El golpe es tan veloz que hace hervir el agua por un instante y forma una burbuja.","lupa|🌊|🫧"],
-["Cuando esa burbuja revienta, larga calor y hasta un destello de luz.","emoji|✨|zoom"],
-["Así que si falla la piña, la burbuja le pega igual a su presa.","emoji|🦀|temblor"],
-["Y sus ojos detectan muchos más tipos de color que los nuestros.","par|👁️|🦐|vs"],
-["Nosotros tenemos tres tipos de receptores de color. Él tiene entre doce y dieciséis.","numero|16|receptores de color|🌈"]
+{"id":"018","tema":"animals","titulo":"This Shrimp Punches As Fast As A Bullet 😱","descripcion":"The mantis shrimp has one of the fastest strikes in the animal kingdom.","hashtags":["#animals","#ocean","#facts","#nature"],"escenas":[
+["This shrimp can punch so fast it can break the glass of an aquarium.","emoji|🦐|shake"],
+["It's called the mantis shrimp, and it has two clubs folded under its body.","lupa|🦐|🔨"],
+["It locks them like a spring, then releases them all at once.","emoji|🌀|spin"],
+["The strike accelerates about as fast as a bullet leaving a gun.","par|🦐|💨|igual"],
+["It's so fast that the water around it boils into tiny collapsing bubbles.","emoji|🫧|temblor"],
+["So the prey gets hit twice: once by the club, once by the shock wave.","numero|2|hits per punch|💥"],
+["Crabs, snails, clams. Nothing in its way stands a chance.","emoji|🦀|fall"]
 ]},
-{"id":"019","tema":"historia","titulo":"La ola gigante de melaza que arrasó una ciudad","descripcion":"En 1919, en Boston, explotó un tanque de melaza y creó una ola de varios metros.","hashtags":["#historia","#curiosidades","#sabiasque","#raro"],"escenas":[
-["En 1919, una ola de melaza arrasó un barrio entero de Boston.","emoji|🌊|zoom"],
-["La melaza es un jarabe espeso y dulce que sale de la caña de azúcar.","emoji|🍯|float"],
-["Un tanque con más de ocho millones de litros reventó de golpe.","numero|8.000.000|litros|🛢️"],
-["La ola llegó a tener hasta siete metros de alto.","escala|🧍|🏠|🌊"],
-["Y avanzaba a más de cincuenta kilómetros por hora.","numero|50|km/h|💨"],
-["Arrastró carros, aplastó casas y hasta movió las vías del tren.","grupo|🏚️|6"],
-["Lo peor: a la gente atrapada le costaba moverse, como moscas en almíbar.","alerta|🪰|Atrapados"],
-["Murieron veintiuna personas. Y dicen que el barrio olió a dulce durante años.","emoji|👃|temblor"]
+{"id":"019","tema":"history","titulo":"How A Wave Of Molasses Flooded A City 😨","descripcion":"In 1919 a giant tank of molasses burst in Boston and sent a sticky wave through the streets.","hashtags":["#history","#facts","#boston","#didyouknow"],"escenas":[
+["In 1919, a wave of molasses flooded the streets of Boston.","emoji|🌊|shake"],
+["A giant tank holding over 8 million liters of molasses suddenly burst open.","numero|8|million liters|🛢️"],
+["A brown wave up to 7 meters high rushed through the neighborhood.","escala|🧍|🏠|🌊"],
+["It moved at about 55 kilometers per hour, crushing buildings in its path.","numero|55|km/h|💨"],
+["Molasses is so thick that anyone caught in it could barely move.","emoji|🍯|temblor"],
+["21 people died and around 150 were injured.","texto|THE GREAT MOLASSES FLOOD"],
+["People in the area said the streets smelled like molasses for decades.","emoji|👃|float"]
 ]},
-{"id":"020","tema":"supervivencia","titulo":"Por qué el auto te protege de un rayo (y no son las gomas)","descripcion":"Todos creen que son los neumáticos. La razón real es otra.","hashtags":["#supervivencia","#ciencia","#tormenta","#mitos"],"escenas":[
-["Si te agarra una tormenta eléctrica, el auto es uno de los lugares más seguros.","emoji|🚗|pop"],
-["Pero no por las gomas, como cree casi todo el mundo.","check|🛞|no"],
-["Un rayo atraviesa kilómetros de aire. Unos centímetros de goma no lo frenan.","par|⚡|🛞|vs"],
-["Lo que te salva es la carrocería de metal.","lupa|🚗|🔩"],
-["La electricidad corre por afuera del metal y baja al suelo, rodeándote sin tocarte.","camino|⚡|🚗|🌍"],
-["Por eso un descapotable o un auto de fibra no sirven igual.","alerta|🏎️|No protege"],
-["Y si estás afuera, nunca te refugies debajo de un árbol solo.","emoji|🌳|shake"],
-["Regla fácil: si escuchás el trueno, el rayo te puede alcanzar. Metete adentro.","emoji|🏠|rebote"]
+{"id":"020","tema":"survival","titulo":"Why Your Car Protects You From Lightning ⚡","descripcion":"Everyone thinks it's the rubber tires. The real reason is something else.","hashtags":["#survival","#science","#lightning","#facts"],"escenas":[
+["Your car can protect you from lightning, but not for the reason you think.","emoji|⚡|shake"],
+["Most people think the rubber tires stop the electricity.","check|🛞|no"],
+["But lightning just traveled kilometers through the air. A few centimeters of rubber won't stop it.","emoji|🌩️|temblor"],
+["The real reason is the metal body of the car.","emoji|🚗|pop"],
+["The electricity flows around the outside of the metal and into the ground.","camino|⚡|🚗|🌍"],
+["So you're sitting inside a metal cage that keeps the current away from you.","check|🧑|si"],
+["Just don't touch metal parts, and convertibles won't protect you at all.","alerta|⚠️|No convertibles"]
 ]},
-{"id":"021","tema":"espacio","titulo":"Doblá un papel 42 veces y llegás a la Luna","descripcion":"El crecimiento exponencial es tan loco que un papel doblado 42 veces superaría la distancia a la Luna.","hashtags":["#matematica","#espacio","#curiosidades","#sabiasque"],"escenas":[
-["Si pudieras doblar una hoja de papel 42 veces, llegaría hasta la Luna.","camino|📄|🚀|🌕"],
-["Una hoja mide más o menos un décimo de milímetro de grosor.","lupa|📄|📏"],
-["Cada vez que la doblás, el grosor se duplica.","numero|x2|por cada doblez|📄"],
-["A los 10 dobleces mide como un dedo. A los 20, más de cien metros.","escala|☝️|🏢"],
-["A los 30, pasa los cien kilómetros: ya está en el borde del espacio.","emoji|🛰️|float"],
-["Y a los 42, supera los 400.000 kilómetros. Más que la distancia a la Luna.","numero|439.804|kilómetros|🌕"],
-["El problema: en la vida real, el récord está en 13 dobleces, y con un papel de kilómetros.","alerta|📄|Récord: 13"],
-["Probá con cualquier hoja que tengas a mano. A la séptima ya no podés.","texto|PROBALO AHORA"]
+{"id":"021","tema":"space","titulo":"What If You Folded Paper 42 Times 🤯","descripcion":"Exponential growth is so wild that a paper folded 42 times would be thicker than the distance to the Moon.","hashtags":["#math","#space","#facts","#mindblown"],"escenas":[
+["If you could fold a piece of paper 42 times, it would reach the Moon.","par|📄|🌕|flecha"],
+["A normal sheet of paper is about a tenth of a millimeter thick.","lupa|📄|📏"],
+["Every time you fold it, the thickness doubles.","numero|2x|every fold|📄"],
+["After 10 folds, it's about as thick as your hand is wide.","emoji|✋|pop"],
+["After 23 folds, it's taller than the tallest skyscraper on Earth.","emoji|🏙️|zoom"],
+["And after 42 folds, it's over 400,000 kilometers, past the Moon.","numero|400,000|km|🌕"],
+["The real record is 13 folds, using a giant roll of toilet paper.","numero|13|folds|🧻"]
 ]},
-{"id":"022","tema":"inventos","titulo":"El velcro lo inventó un perro (casi)","descripcion":"Un paseo por el campo en 1941 terminó en uno de los inventos más usados del mundo.","hashtags":["#inventos","#historia","#curiosidades","#naturaleza"],"escenas":[
-["Uno de los inventos más usados del mundo salió de un paseo con un perro.","emoji|🐕|rebote"],
-["En 1941, un ingeniero suizo volvió del campo con su perro lleno de abrojos.","par|🐕|🌰|flecha"],
-["En vez de enojarse, puso uno bajo el microscopio.","lupa|🌰|🔬"],
-["Vio que el abrojo estaba cubierto de ganchitos diminutos.","grupo|🪝|16"],
-["Y que se enganchaban en cualquier cosa con rulitos, como el pelo o la tela.","emoji|🧶|pop"],
-["Tardó años en copiarlo, pero lo logró: una cinta con ganchos y otra con rulos.","par|🪝|🧶|mas"],
-["Hoy está en zapatillas, mochilas y hasta en los trajes de los astronautas.","grupo|👟|6"],
-["Todo porque a alguien le dio curiosidad lo que tenía pegado su perro.","emoji|🐶|latido"]
+{"id":"022","tema":"inventions","titulo":"How A Dog Walk Invented Velcro 🐕","descripcion":"A walk in the countryside in 1941 ended in one of the most used inventions in the world.","hashtags":["#inventions","#history","#facts","#didyouknow"],"escenas":[
+["Velcro was invented because of a walk with a dog.","emoji|🐕|rebote"],
+["In 1941, a Swiss engineer named George de Mestral came home from a hike.","emoji|🥾|pop"],
+["His pants and his dog were covered in sticky burrs from a plant.","grupo|🌰|12"],
+["He looked at them under a microscope and saw thousands of tiny hooks.","lupa|🌰|🪝"],
+["The hooks grabbed onto anything with loops, like fabric or fur.","par|🪝|➰|mas"],
+["So he copied nature. One side with hooks, the other with loops.","emoji|🧵|spin"],
+["Years later, Velcro was on shoes, jackets, and even NASA spacesuits.","camino|🐕|🌰|🚀"]
 ]},
-{"id":"023","tema":"quepasaria","titulo":"¿Qué te pasa si caés en un agujero negro?","descripcion":"Espaguetización: el nombre real de lo que le haría la gravedad a tu cuerpo.","hashtags":["#espacio","#agujeronegro","#ciencia","#curiosidades"],"escenas":[
-["Si cayeras en un agujero negro, te convertirías en un fideo. Literalmente.","emoji|🍝|zoom"],
-["Primero, la gravedad te tiraría de los pies mucho más fuerte que de la cabeza.","par|🦶|🧠|vs"],
-["Esa diferencia te estiraría como un chicle, cada vez más largo y más finito.","emoji|🫠|temblor"],
-["Los científicos lo llaman, en serio, espaguetización.","texto|ESPAGUETIZACIÓN"],
-["Pero desde afuera, alguien que te mire vería otra cosa.","lupa|🕳️|👀"],
-["Te vería moverte cada vez más lento, hasta quedar casi congelado en el borde.","reloj|∞|tiempo congelado"],
-["Y tu imagen se iría poniendo roja y oscura hasta desaparecer.","emoji|🔴|fall"],
-["Vos no saldrías. Pero tu foto quedaría ahí, casi para siempre.","orbita|🕳️|🧑"]
+{"id":"023","tema":"whatif","titulo":"What Happens If You Fall Into A Black Hole 😱","descripcion":"Spaghettification is the real name for what gravity would do to your body.","hashtags":["#space","#blackhole","#science","#whatif"],"escenas":[
+["This is what would happen to you if you fell into a black hole feet first.","emoji|🕳️|spin"],
+["The closer you get, the stronger gravity becomes.","emoji|🌀|spin"],
+["Your feet would be closer than your head, so they'd be pulled much harder.","par|🦶|🧠|vs"],
+["Your body would be stretched long and thin, like a noodle.","emoji|🍝|zoom"],
+["Scientists actually call this spaghettification.","texto|SPAGHETTIFICATION"],
+["Weirdly, near a gigantic black hole, you could cross the edge in one piece.","emoji|🧑‍🚀|float"],
+["But either way, once you cross it, nothing can ever come back out. Not even light.","alerta|⚠️|No way out"]
 ]},
-{"id":"024","tema":"animales","titulo":"El papá que pasa dos meses sin comer","descripcion":"El pingüino emperador cuida el huevo sobre sus patas en pleno invierno antártico.","hashtags":["#animales","#pinguinos","#naturaleza","#curiosidades"],"escenas":[
-["Este papá pasa más de dos meses parado en la nieve, sin comer nada.","reloj|2|meses sin comer"],
-["Es el pingüino emperador. La mamá pone el huevo y se va al mar a comer.","par|🐧|🥚|flecha"],
-["El macho lo sostiene sobre sus patas y lo tapa con un pliegue de piel.","lupa|🐧|🥚"],
-["Si el huevo toca el hielo, aunque sea un ratito, el pichón muere congelado.","alerta|🥚|No puede caer"],
-["Afuera hace hasta cuarenta grados bajo cero, con vientos tremendos.","termometro|-40|°C"],
-["Para aguantar, miles de machos se apretujan y van rotando: los de afuera pasan al centro.","grupo|🐧|30"],
-["Cuando vuelve la mamá, el papá perdió casi la mitad de su peso.","barra|45|del peso perdido|⚖️"],
-["Y recién ahí se va caminando hasta el mar a buscar comida.","emoji|🐧|rebote"]
+{"id":"024","tema":"animals","titulo":"Why Penguin Dads Starve For Months 🐧","descripcion":"The emperor penguin dad keeps the egg on his feet through the Antarctic winter.","hashtags":["#animals","#penguins","#nature","#facts"],"escenas":[
+["This dad goes months without eating just to protect his egg.","emoji|🐧|float"],
+["After the female lays the egg, she walks back to the sea to feed.","camino|🐧|🥚|🌊"],
+["The male balances the egg on his feet, under a warm fold of skin.","lupa|🐧|🥚"],
+["For about two months, he stands there in the Antarctic winter without eating.","reloj|65|days"],
+["Temperatures can drop below minus 40 degrees, with brutal winds.","termometro|-40|degrees"],
+["To survive, thousands of males huddle together and take turns in the center.","grupo|🐧|20"],
+["By the time the chick hatches, he's lost almost half his body weight.","emoji|🐣|pop"]
 ]},
-{"id":"025","tema":"historia","titulo":"Los vikingos nunca usaron cascos con cuernos","descripcion":"La imagen más famosa de los vikingos nació en una ópera del siglo XIX.","hashtags":["#historia","#vikingos","#mitos","#curiosidades"],"escenas":[
-["Los vikingos nunca usaron cascos con cuernos. Eso se lo inventó una ópera.","check|🪖|no"],
-["En una pelea, un cuerno en la cabeza es un problema: el enemigo te lo agarra.","alerta|🐂|Mala idea"],
-["El único casco vikingo casi completo que se encontró es redondo y sin cuernos.","emoji|⛑️|pop"],
-["Entonces, ¿de dónde salió la idea?","emoji|🤔|float"],
-["En 1876, en Alemania, se estrenó una ópera sobre mitos del norte.","emoji|🎭|spin"],
-["El diseñador del vestuario les puso cuernos y alas a los cascos para que se vieran salvajes.","par|🎨|🪖|flecha"],
-["Al público le encantó, y la imagen se copió en libros, dibujos y películas.","grupo|🎬|9"],
-["Así que si los vieras en persona, probablemente no los reconocerías.","emoji|🧔|zoom"]
+{"id":"025","tema":"history","titulo":"Why Vikings Never Wore Horned Helmets 🤔","descripcion":"The most famous image of the Vikings came from a 19th century opera.","hashtags":["#history","#vikings","#myths","#facts"],"escenas":[
+["Vikings never wore helmets with horns.","check|🪖|no"],
+["In a real fight, horns would just give your enemy something to grab.","emoji|⚔️|shake"],
+["Archaeologists have found only one nearly complete Viking helmet. It has no horns.","lupa|🪖|🔍"],
+["So where did the horns come from? An opera.","emoji|🎭|pop"],
+["In 1876, a costume designer added horns to the Viking-style characters in a famous German opera.","numero|1876|opera costumes|🎼"],
+["The look was so dramatic that it stuck in movies, cartoons and sports logos.","emoji|🎬|zoom"],
+["So the most famous Viking look was invented about 800 years after the Vikings.","texto|A COSTUME, NOT HISTORY"]
 ]},
-{"id":"026","tema":"cuerpo","titulo":"Por qué te duele la cabeza al tomar algo helado","descripcion":"El famoso congelamiento cerebral y el truco para que se pase más rápido.","hashtags":["#cuerpohumano","#ciencia","#helado","#tips"],"escenas":[
-["Ese dolor de cabeza cuando tomás algo muy frío tiene nombre y explicación.","emoji|🍦|temblor"],
-["Arriba de tu boca, en el paladar, pasan vasos sanguíneos muy sensibles.","lupa|👄|🩸"],
-["Cuando llega algo helado, se achican de golpe por el frío.","emoji|🥶|shake"],
-["Y enseguida se vuelven a abrir para calentar la zona, muy rápido.","camino|🧊|🩸|🔥"],
-["Ese cambio brusco lo detecta un nervio que también llega a la frente.","camino|👄|⚡|🧠"],
-["Tu cerebro se confunde y siente que el dolor está en la cabeza.","emoji|🤯|zoom"],
-["El truco: apretá la lengua contra el paladar para calentarlo.","emoji|👅|pop"],
-["En unos segundos se pasa. Y no, tu cerebro no se congela de verdad.","reloj|30|segundos"]
+{"id":"026","tema":"body","titulo":"Why Cold Drinks Give You Brain Freeze 🥶","descripcion":"The famous brain freeze, and the trick to make it go away faster.","hashtags":["#body","#science","#facts","#lifehacks"],"escenas":[
+["This is what's happening when you get brain freeze.","emoji|🥶|temblor"],
+["When something ice cold hits the roof of your mouth, the blood vessels there tighten up.","lupa|👄|🧊"],
+["Then they quickly widen again to warm the area back up.","emoji|🩸|latido"],
+["That sudden change is picked up by a nerve that also covers your forehead.","emoji|🧠|latido"],
+["So your brain thinks the pain is coming from your head.","par|👄|🧠|flecha"],
+["The fix: press your tongue against the roof of your mouth to warm it up.","emoji|👅|pop"],
+["Or just drink more slowly.","check|🥤|si"]
 ]},
-{"id":"027","tema":"ciencia","titulo":"Las bananas son un poco radiactivas","descripcion":"Y vos también. No te asustes: esto es lo que significa.","hashtags":["#ciencia","#curiosidades","#sabiasque","#comida"],"escenas":[
-["Las bananas son radiactivas. En serio.","emoji|🍌|temblor"],
-["Tienen mucho potasio, y una parte muy chiquita del potasio natural es radiactiva.","lupa|🍌|☢️"],
-["Hay tan poquito que los científicos usan la banana como unidad de broma para medir radiación.","texto|DOSIS BANANA"],
-["Una radiografía de tórax equivale a comerte unas doscientas bananas.","par|🩻|🍌|igual"],
-["Y un vuelo largo en avión, a varios cientos.","grupo|🍌|30"],
-["Tu cuerpo, además, elimina el potasio que le sobra. No se acumula.","emoji|🔄|spin"],
-["Y adivinás qué: vos también sos un poco radiactivo, por el mismo potasio.","emoji|🧍|latido"],
-["Así que comé bananas tranquilo. La radiactividad está en todos lados.","check|🍌|si"]
+{"id":"027","tema":"science","titulo":"Why Bananas Are Slightly Radioactive 🍌","descripcion":"And so are you. Don't panic: this is what it actually means.","hashtags":["#science","#facts","#food","#didyouknow"],"escenas":[
+["Bananas are radioactive. And so are you.","emoji|🍌|shake"],
+["Bananas are full of potassium, which you need to live.","emoji|🍌|pop"],
+["A tiny fraction of that potassium is a radioactive version called potassium 40.","lupa|🍌|☢️"],
+["But the amount is so small it can't hurt you.","check|🍌|si"],
+["A single dental X-ray gives you about as much radiation as eating 50 bananas.","par|🦷|🍌|igual"],
+["Your own body has potassium 40 too, decaying inside you every second.","emoji|🧍|latido"],
+["Radiation is everywhere. What matters is the dose.","texto|THE DOSE MATTERS"]
 ]},
-{"id":"028","tema":"supervivencia","titulo":"Si te muerde una víbora, NO hagas lo de las películas","descripcion":"Chupar el veneno, cortar o hacer un torniquete pueden empeorar todo.","hashtags":["#supervivencia","#primerosauxilios","#mitos","#tips"],"escenas":[
-["Si te muerde una víbora, olvidate de todo lo que viste en las películas.","alerta|🐍|Esto no"],
-["No chupes el veneno: no sale, y podés lastimarte la boca.","check|👄|no"],
-["No cortes la herida ni hagas un torniquete: dañás más el tejido.","check|🔪|no"],
-["Y nada de hielo ni alcohol.","par|🧊|🍺|mas"],
-["Quedate lo más quieto posible: moverte hace que el veneno circule más rápido.","emoji|🧘|float"],
-["Sacate anillos y relojes, porque la zona se puede hinchar mucho.","emoji|💍|pop"],
-["Y andá urgente a un hospital, que es donde está el antídoto.","camino|🐍|🚑|🏥"],
-["Si podés, sacale una foto a la víbora de lejos. Ayuda a elegir el tratamiento.","emoji|📸|zoom"]
+{"id":"028","tema":"survival","titulo":"What NOT To Do After A Snake Bite 🐍","descripcion":"Sucking out the venom, cutting the wound or using a tourniquet can make things worse.","hashtags":["#survival","#snakes","#safety","#facts"],"escenas":[
+["If a snake bites you, don't do what you've seen in the movies.","emoji|🐍|shake"],
+["Don't try to suck out the venom. It doesn't work and can infect the wound.","check|👄|no"],
+["Don't cut the bite, and don't put ice on it.","check|🔪|no"],
+["Don't tie a tight tourniquet. It can make the damage much worse.","check|🪢|no"],
+["Instead, stay calm and move as little as possible.","emoji|🧘|float"],
+["Take off rings and watches before the area starts to swell.","emoji|💍|pop"],
+["And get to a hospital as fast as you can. Antivenom is what saves you.","alerta|🏥|Get help fast"]
 ]},
-{"id":"029","tema":"espacio","titulo":"El planeta que flotaría en el agua","descripcion":"Saturno es tan liviano para su tamaño que, en teoría, flotaría en una bañera gigante.","hashtags":["#espacio","#saturno","#astronomia","#curiosidades"],"escenas":[
-["Si tuvieras una bañera gigante, Saturno flotaría en ella.","emoji|🪐|float"],
-["Es casi diez veces más ancho que la Tierra.","escala|🌍|🪐"],
-["Pero está hecho casi todo de hidrógeno y helio, los gases más livianos.","lupa|🪐|🎈"],
-["Por eso su densidad es menor que la del agua.","par|🪐|💧|vs"],
-["Sus anillos miden cientos de miles de kilómetros de ancho.","numero|280.000|km de ancho|💫"],
-["Pero son finitos: en muchas partes, más delgados que un edificio.","escala|🏢|💫"],
-["Son trozos de hielo y roca, desde granitos hasta pedazos como casas.","grupo|🧊|20"],
-["Y un día ahí dura poco más de diez horas. El fin de semana pasaría volando.","reloj|10|horas por día"]
+{"id":"029","tema":"space","titulo":"The Planet That Could Float In Water 🪐","descripcion":"Saturn is so light for its size that, in theory, it would float in a giant bathtub.","hashtags":["#space","#saturn","#facts","#astronomy"],"escenas":[
+["This planet is so light for its size that it could float in water.","emoji|🪐|float"],
+["Saturn is huge. You could fit about 760 Earths inside it.","grupo|🌍|30"],
+["But it's mostly made of hydrogen and helium, the lightest gases there are.","lupa|🪐|🎈"],
+["On average, it's less dense than water.","par|🪐|💧|vs"],
+["So if you had a bathtub big enough, Saturn would float in it.","emoji|🛁|rebote"],
+["Of course, that bathtub would have to be bigger than the planet itself.","escala|🛁|🌍|🪐"],
+["And its rings are mostly chunks of ice, some as big as a house.","emoji|🧊|spin"]
 ]},
-{"id":"030","tema":"inventos","titulo":"La caja negra de los aviones no es negra","descripcion":"Es naranja brillante, y aguanta golpes y fuego que destruyen casi todo lo demás.","hashtags":["#aviones","#comofunciona","#curiosidades","#sabiasque"],"escenas":[
-["La famosa caja negra de los aviones en realidad es naranja.","par|⬛|🟧|vs"],
-["La pintan de naranja brillante para encontrarla rápido entre los restos.","lupa|🟧|🔎"],
-["Y no es una: son dos. Una graba los datos del vuelo y otra, las voces de la cabina.","par|📊|🎙️|mas"],
-["Están hechas para aguantar un choque miles de veces más fuerte que la gravedad.","emoji|💥|shake"],
-["Y fuego a más de mil grados durante una hora.","termometro|1.100|°C"],
-["Si cae al mar, emite una señal para que los buzos la encuentren.","emoji|📡|latido"],
-["Por eso suelen ir en la cola del avión, la parte que mejor resiste.","emoji|✈️|float"],
-["Así que si alguien te dice caja negra, ya sabés: buscá algo naranja.","emoji|🟧|zoom"]
+{"id":"030","tema":"inventions","titulo":"Why A Plane's Black Box Is Actually Orange ✈️","descripcion":"It's bright orange, and it survives crashes and fires that destroy almost everything else.","hashtags":["#aviation","#howitworks","#facts","#didyouknow"],"escenas":[
+["A plane's black box isn't black. It's bright orange.","emoji|📦|pop"],
+["The color makes it easier to find in the wreckage after a crash.","lupa|🟧|🔍"],
+["It records the pilots' voices and data from the plane's sensors.","par|🎙️|📊|mas"],
+["It's built to survive an impact of over 3,000 times the force of gravity.","numero|3,400|g impact|💥"],
+["And it can survive a fire of over 1,000 degrees Celsius for an hour.","termometro|1100|degrees Celsius"],
+["If it falls into the ocean, it sends out a signal for about a month.","emoji|📡|latido"],
+["So nobody really knows why it's called the black box.","emoji|🤷|float"]
 ]},
-{"id":"031","tema":"quepasaria","titulo":"¿Qué pasa si comés demasiadas zanahorias?","descripcion":"Tu piel se puede poner naranja. Y el mito de que mejoran la vista tiene una historia de guerra.","hashtags":["#cuerpohumano","#mitos","#comida","#curiosidades"],"escenas":[
-["Si comés muchas zanahorias, tu piel se puede poner naranja. De verdad.","emoji|🥕|rebote"],
-["Tienen betacaroteno, el pigmento que les da el color.","lupa|🥕|🟠"],
-["Si comés muchísimas por semanas, ese pigmento se junta en tu piel.","grupo|🥕|20"],
-["Se nota primero en las palmas de las manos y en las plantas de los pies.","emoji|🖐️|pop"],
-["No es peligroso: si comés menos, en unas semanas vuelve tu color normal.","check|🧑|si"],
-["Y lo de que te hacen ver en la oscuridad viene de la Segunda Guerra Mundial.","emoji|✈️|float"],
-["Los ingleses lo inventaron para esconder que sus pilotos usaban radar.","par|🥕|📡|vs"],
-["La zanahoria es sana. Pero visión nocturna, no te da.","check|🌙|no"]
+{"id":"031","tema":"whatif","titulo":"What Happens If You Eat Too Many Carrots 🥕","descripcion":"Your skin can turn orange. And the myth that carrots improve your eyesight came from a war.","hashtags":["#food","#body","#facts","#myths"],"escenas":[
+["If you eat too many carrots, your skin can actually turn orange.","emoji|🥕|pop"],
+["Carrots are packed with beta-carotene, an orange pigment.","lupa|🥕|🟠"],
+["If you eat a lot of it, it builds up in your skin, especially your palms.","emoji|🖐️|zoom"],
+["It's called carotenemia, and it's harmless. It fades when you eat less.","check|🧡|si"],
+["And carrots won't give you night vision. That myth came from World War Two.","check|👀|no"],
+["Britain spread the story to hide that its pilots were using a new secret radar.","par|✈️|📡|mas"],
+["So the carrot myth was actually war propaganda.","texto|TOP SECRET CARROTS"]
 ]},
-{"id":"032","tema":"animales","titulo":"Las vacas tienen mejores amigas","descripcion":"Estudios encontraron que las vacas se estresan menos cuando están con su compañera preferida.","hashtags":["#animales","#vacas","#ciencia","#curiosidades"],"escenas":[
-["Las vacas tienen mejores amigas. Y se estresan cuando las separan.","par|🐄|🐄|mas"],
-["Una investigadora en Inglaterra midió el ritmo cardíaco de vacas en distintas situaciones.","lupa|🐄|❤️"],
-["Cuando estaban solas, su corazón se aceleraba y mostraban señales de estrés.","emoji|💓|latido"],
-["Con una vaca cualquiera, se calmaban un poco.","emoji|😐|pop"],
-["Pero con su compañera preferida, se calmaban mucho más.","emoji|😌|float"],
-["También se lamen entre ellas, y eligen con quién hacerlo.","emoji|👅|pop"],
-["Y se acuerdan de caras: reconocen a otras vacas y también a personas.","emoji|🧠|zoom"],
-["Así que la próxima vez que veas dos vacas siempre juntas, ya sabés por qué.","emoji|🐮|float"]
+{"id":"032","tema":"animals","titulo":"Why Cows Have Best Friends 🐄","descripcion":"Research found that cows are less stressed when they're with their preferred partner.","hashtags":["#animals","#cows","#facts","#nature"],"escenas":[
+["Cows have best friends, and they get stressed when they're apart.","emoji|🐄|pop"],
+["Cows are social animals that live in herds.","grupo|🐄|9"],
+["But inside the herd, many cows have one favorite companion.","par|🐄|🐄|mas"],
+["A researcher measured cows' heart rates in different situations.","lupa|🐄|❤️"],
+["When they were with their preferred partner, their heart rate was lower.","emoji|❤️|latido"],
+["When they were with a random cow, they showed more signs of stress.","emoji|😟|temblor"],
+["So cows don't just tolerate each other. Some of them really are best friends.","emoji|🫶|float"]
 ]}
 ]

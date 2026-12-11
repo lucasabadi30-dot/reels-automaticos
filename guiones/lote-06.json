@@ -1,162 +1,146 @@
 [
-{"id":"081","tema":"cuerpo","titulo":"No todas las lágrimas son iguales","descripcion":"Tus ojos fabrican tres tipos de lágrimas distintas, y cada una tiene su función.","hashtags":["#cuerpohumano","#ojos","#curiosidades","#sabiasque"],"escenas":[
-["Tus ojos fabrican tres tipos de lágrimas distintas.","numero|3|tipos de lágrimas|😢"],
-["Las primeras están siempre: mantienen el ojo húmedo cada vez que parpadeás.","emoji|👁️|latido"],
-["Sin ellas, el ojo se secaría y se lastimaría en poco tiempo.","alerta|👁️|Ojo seco"],
-["Las segundas aparecen para defenderte: cuando entra tierra o cortás cebolla.","par|🧅|💧|flecha"],
-["Lavan rápido lo que te está irritando.","emoji|🚿|pop"],
-["Las terceras son las de emoción: cuando estás triste, feliz o muy aliviado.","emoji|🥹|float"],
-["Algunos estudios encontraron que esas tienen más proteínas que las otras.","lupa|💧|🧬"],
-["Así que llorar de emoción no es lo mismo que llorar por una cebolla. Ni químicamente.","par|🥹|🧅|vs"]
+{"id":"081","tema":"body","titulo":"Your Eyes Make Three Different Kinds Of Tears 😢","descripcion":"Your eyes produce three types of tears, and each one has its own job.","hashtags":["#body","#science","#facts","#didyouknow"],"escenas":[
+["Your eyes make three completely different kinds of tears.","numero|3|types of tears|😢"],
+["The first kind is always there. Every time you blink, a thin layer keeps your eyes wet and clean.","emoji|👁️|pop"],
+["The second kind shows up when something irritates your eyes, like smoke or onions.","emoji|🧅|shake"],
+["Those tears flood your eye to wash the irritation away.","emoji|🌊|float"],
+["The third kind is emotional tears, when you're sad, happy or overwhelmed.","emoji|🥹|latido"],
+["Some studies suggest they have a slightly different chemical makeup.","lupa|💧|🧪"],
+["So not every tear means you're crying.","texto|NOT ALL TEARS ARE SAD"]
 ]},
-{"id":"082","tema":"animales","titulo":"El cocodrilo no puede sacar la lengua","descripcion":"Y tiene la mordida más fuerte medida, pero músculos muy débiles para abrir la boca.","hashtags":["#animales","#cocodrilos","#naturaleza","#curiosidades"],"escenas":[
-["Un cocodrilo no puede sacar la lengua. La tiene pegada al piso de la boca.","emoji|🐊|pop"],
-["Atrás de la lengua tiene una especie de válvula que cierra la garganta.","lupa|🐊|🚪"],
-["Así puede abrir la boca debajo del agua sin tragar agua ni ahogarse.","emoji|🌊|float"],
-["Su mordida es una de las más fuertes que se midieron en un animal vivo.","emoji|💥|shake"],
-["Puede cerrar las mandíbulas con más fuerza que el peso de un auto.","par|🐊|🚗|igual"],
-["Pero los músculos que usa para abrir la boca son débiles.","emoji|💪|temblor"],
-["Tanto que, con la boca cerrada, se la pueden sujetar con cinta.","emoji|🩹|zoom"],
-["Igual, no lo intentes. El problema es llegar hasta ahí con las manos enteras.","alerta|🐊|No lo intentes"]
+{"id":"082","tema":"animals","titulo":"Why A Crocodile Can't Stick Out Its Tongue 🐊","descripcion":"It has one of the strongest bites ever measured, but very weak muscles to open its mouth.","hashtags":["#animals","#crocodile","#facts","#nature"],"escenas":[
+["A crocodile can't stick its tongue out.","emoji|🐊|pop"],
+["Its tongue is attached to the bottom of its mouth by a thick membrane.","lupa|🐊|👅"],
+["But it has one of the strongest bites ever measured in any animal.","emoji|💥|shake"],
+["A saltwater crocodile can bite with over 16,000 newtons of force.","numero|16,000|newtons|🦷"],
+["Here's the weird part: the muscles that open its mouth are very weak.","emoji|😮|zoom"],
+["A strong person can hold its jaws shut with their hands, or even with tape.","emoji|🩹|pop"],
+["Just don't be the one who has to test it.","alerta|⚠️|Don't try this"]
 ]},
-{"id":"083","tema":"historia","titulo":"El ketchup se vendía como remedio","descripcion":"En la década de 1830 se vendían pastillas de tomate como cura para casi todo.","hashtags":["#historia","#comida","#curiosidades","#raro"],"escenas":[
-["Hace casi doscientos años, el ketchup se vendía en la farmacia. Como remedio.","emoji|💊|pop"],
-["En la década de 1830, un médico de Estados Unidos empezó a decir que el tomate curaba enfermedades.","emoji|🍅|zoom"],
-["Según él, servía para problemas de digestión, diarrea y hasta otras dolencias.","grupo|🤢|5"],
-["Al poco tiempo aparecieron pastillas de extracto de tomate.","camino|🍅|🧪|💊"],
-["Se vendieron muchísimo, y aparecieron imitaciones por todos lados.","grupo|💊|20"],
-["Algunas de esas pastillas ni siquiera tenían tomate.","check|🍅|no"],
-["Cuando se descubrió que no curaban nada, el negocio se derrumbó.","emoji|📉|fall"],
-["Pero el ketchup sobrevivió. Ahora como lo que siempre fue: una salsa.","emoji|🍟|rebote"]
+{"id":"083","tema":"history","titulo":"Ketchup Was Once Sold As Medicine 🍅","descripcion":"In the 1830s, tomato pills were sold as a cure for almost everything.","hashtags":["#history","#food","#facts","#funny"],"escenas":[
+["Ketchup was once sold as medicine.","emoji|🍅|pop"],
+["In the 1830s, an American doctor claimed tomatoes could cure all kinds of illnesses.","emoji|🩺|float"],
+["Indigestion, diarrhea, even jaundice.","orbita|🍅|🤢|💊|🩺"],
+["Soon, companies were selling tomato extract in pill form.","emoji|💊|spin"],
+["Other sellers made fake pills with no tomato in them at all.","check|💊|no"],
+["After a few years, people realized the pills did nothing, and the craze died.","emoji|📉|fall"],
+["But ketchup survived, just as a sauce instead of a cure.","emoji|🍟|rebote"]
 ]},
-{"id":"084","tema":"supervivencia","titulo":"Si caés al agua helada, tenés que saber esta regla","descripcion":"La regla 1-10-1 explica qué pasa en tu cuerpo en el agua muy fría.","hashtags":["#supervivencia","#tips","#frio","#curiosidades"],"escenas":[
-["Si caés a agua helada, lo que te mata primero no es el frío. Es el pánico.","alerta|🥶|Agua helada"],
-["El agua te enfría unas veinticinco veces más rápido que el aire a la misma temperatura.","numero|x25|más rápido|💧"],
-["Por eso existe la regla del uno, diez, uno.","texto|1 · 10 · 1"],
-["Un minuto: el shock te hace jadear. Controlá la respiración y no tragues agua.","reloj|1|minuto para respirar"],
-["Diez minutos: es el tiempo en que tus brazos y piernas todavía responden bien.","reloj|10|minutos para moverte"],
-["Usalos para salir o agarrarte de algo que flote.","emoji|🛟|float"],
-["Una hora: más o menos lo que tarda la hipotermia en dejarte inconsciente.","reloj|1|hora"],
-["O sea: tenés más tiempo del que creés. Calmate primero, y después actuá.","emoji|🧠|zoom"]
+{"id":"084","tema":"survival","titulo":"The 1-10-1 Rule That Could Save You In Icy Water 🥶","descripcion":"The 1-10-1 rule explains what happens to your body in very cold water.","hashtags":["#survival","#safety","#winter","#facts"],"escenas":[
+["If you ever fall into icy water, remember this rule: 1, 10, 1.","texto|1 - 10 - 1"],
+["The first 1 is one minute. The cold shock makes you gasp and breathe fast.","reloj|1|minute to control breathing"],
+["Don't panic. Keep your head above water and focus on slowing your breathing.","emoji|😮‍💨|float"],
+["The 10 is ten minutes. That's about how long your arms and legs keep working well.","reloj|10|minutes to act"],
+["Use them to get out or grab onto something that floats.","emoji|🛟|pop"],
+["The last 1 is about one hour before the cold makes you pass out.","reloj|1|hour"],
+["So you have more time than you think. Stay calm and use it well.","check|🧊|si"]
 ]},
-{"id":"085","tema":"espacio","titulo":"En Marte los atardeceres son azules","descripcion":"Al revés que en la Tierra: el cielo es rojizo y el sol, al ponerse, se ve azulado.","hashtags":["#marte","#espacio","#astronomia","#curiosidades"],"escenas":[
-["En Marte, los atardeceres son azules.","emoji|🌅|zoom"],
-["Lo fotografiaron los robots que mandamos a explorar el planeta.","emoji|🤖|rebote"],
-["De día, el cielo de Marte tiene un color entre amarillo y anaranjado.","emoji|🟧|pop"],
-["Eso es por el polvo finísimo que flota en su atmósfera.","lupa|🌫️|🔴"],
-["Pero cuando el sol baja, ese mismo polvo deja pasar mejor la luz azul cerca del sol.","camino|☀️|🌫️|🔵"],
-["Entonces se forma un brillo azulado alrededor del sol que se pone.","emoji|🔵|latido"],
-["Es exactamente al revés que acá: cielo azul de día y atardecer rojo.","par|🌍|🔴|vs"],
-["Y el sol allá se ve más chiquito, porque Marte está más lejos.","escala|☀️|🌞"]
+{"id":"085","tema":"space","titulo":"Why Sunsets On Mars Are Blue 🌅","descripcion":"The opposite of Earth: the sky is reddish, and the setting Sun looks blue.","hashtags":["#space","#mars","#facts","#science"],"escenas":[
+["On Mars, sunsets are blue.","emoji|🌅|float"],
+["During the day, the Martian sky is a dusty, reddish color.","emoji|🔴|pop"],
+["That's because of the fine dust floating in its thin atmosphere.","lupa|🪐|💨"],
+["But that dust scatters blue light forward, in the direction the light is going.","camino|☀️|💨|🔵"],
+["So when the Sun is low, a blue glow forms around it.","emoji|🔵|latido"],
+["NASA's rovers have photographed these blue sunsets.","emoji|🤖|pop"],
+["Red skies by day, blue sunsets by night. The opposite of Earth.","par|🌍|🪐|vs"]
 ]},
-{"id":"086","tema":"inventos","titulo":"Por qué los barcos son rojos abajo","descripcion":"La parte sumergida de muchos barcos es roja por una pintura especial contra los bichos del mar.","hashtags":["#barcos","#comofunciona","#historia","#curiosidades"],"escenas":[
-["¿Te fijaste que muchos barcos son rojos en la parte de abajo? Tiene una razón.","emoji|🚢|float"],
-["Debajo del agua, el casco se llena de algas, mejillones y otros bichos.","grupo|🦪|12"],
-["Eso lo hace más pesado y más lento, y gasta mucho más combustible.","alerta|⛽|Más gasto"],
-["Hace siglos se descubrió que el cobre ahuyentaba a esos bichos.","lupa|🟤|🦠"],
-["Primero forraban los cascos con planchas de cobre.","emoji|🛡️|pop"],
-["Después inventaron pinturas con cobre, que tenían un color rojizo.","camino|🟤|🎨|🟥"],
-["Hoy las pinturas son distintas, pero el rojo quedó como tradición.","emoji|🟥|zoom"],
-["Así que ese rojo no es decoración: es un escudo contra el mar.","check|🚢|si"]
+{"id":"086","tema":"inventions","titulo":"Why The Bottom Of Ships Is Red 🚢","descripcion":"The underwater part of many ships is red because of a special paint against sea creatures.","hashtags":["#howitworks","#ships","#facts","#didyouknow"],"escenas":[
+["This is why the bottom of so many ships is painted red.","emoji|🚢|float"],
+["Underwater, a hull quickly gets covered with barnacles, algae and other sea life.","grupo|🐚|12"],
+["That extra growth slows the ship down and makes it burn a lot more fuel.","emoji|⛽|shake"],
+["So ships use a special paint that stops creatures from sticking.","emoji|🎨|pop"],
+["Many of these paints contain copper, which gives them that red color.","lupa|🎨|🟥"],
+["Sailors have been protecting hulls with copper for centuries.","emoji|⚓|spin"],
+["Today, the paint comes in other colors too, but red became the tradition.","check|🟥|si"]
 ]},
-{"id":"087","tema":"quepasaria","titulo":"¿Qué pasa si no te cortás las uñas nunca?","descripcion":"Una mujer dejó de cortárselas en 1997 y llegó a tener más de 13 metros de uñas.","hashtags":["#records","#cuerpohumano","#quepasaria","#curiosidades"],"escenas":[
-["¿Hasta dónde llegarían tus uñas si no las cortaras nunca? Alguien lo comprobó.","emoji|💅|pop"],
-["Las uñas de las manos crecen unos tres milímetros y medio por mes.","numero|3,5|milímetros por mes|📏"],
-["Parece poco, pero en un año son más de cuatro centímetros.","emoji|📏|zoom"],
-["Una mujer de Estados Unidos dejó de cortárselas en 1997.","emoji|📅|pop"],
-["Con el tiempo, empezaron a curvarse y a enroscarse como espirales.","emoji|🌀|spin"],
-["En 2022, sumando las diez, midieron más de trece metros.","numero|13|metros de uñas|💅"],
-["Es el récord mundial de uñas más largas en las dos manos.","texto|RÉCORD MUNDIAL"],
-["Para dormir sin romperlas, tenía que apoyarlas con cuidado sobre almohadas.","emoji|🛏️|float"]
+{"id":"087","tema":"whatif","titulo":"What Happens If You Never Cut Your Nails 💅","descripcion":"One woman stopped cutting them in 1997 and ended up with over 13 meters of nails.","hashtags":["#facts","#records","#body","#didyouknow"],"escenas":[
+["This is what happens if you never cut your fingernails.","emoji|💅|pop"],
+["Your fingernails grow about 3 millimeters every month.","numero|3|mm per month|📏"],
+["As they get longer, they start to curl and twist.","emoji|🌀|spin"],
+["A woman in the United States stopped cutting her nails in 1997.","numero|1997|last cut|✂️"],
+["Decades later, all her nails together measured over 13 meters.","numero|13|meters|📏"],
+["That's longer than a city bus.","par|💅|🚌|vs"],
+["Simple things become hard, like typing, cooking or getting dressed.","emoji|😬|temblor"]
 ]},
-{"id":"088","tema":"animales","titulo":"Por qué cuesta tanto matar una mosca","descripcion":"Para una mosca, tu mano se mueve en cámara lenta.","hashtags":["#animales","#insectos","#ciencia","#curiosidades"],"escenas":[
-["Para una mosca, tu mano se mueve en cámara lenta. Por eso se te escapa siempre.","emoji|🪰|temblor"],
-["Tus ojos procesan alrededor de sesenta imágenes por segundo.","numero|60|imágenes por segundo|👁️"],
-["Los de una mosca, cerca de doscientas cincuenta.","numero|250|imágenes por segundo|🪰"],
-["Entonces ve muchos más cuadros de tu movimiento, y le sobra tiempo para escapar.","emoji|🐢|float"],
-["Además ve casi todo alrededor suyo, sin girar la cabeza.","orbita|🪰|👁️|👁️"],
-["Y tiene un dato asqueroso: siente el sabor con las patas.","lupa|🪰|👅"],
-["Por eso camina sobre tu comida: está probándola.","emoji|🍔|shake"],
-["El truco: no apuntes adonde está, sino un poquito más adelante, adonde va a saltar.","texto|APUNTÁ ADELANTE"]
+{"id":"088","tema":"animals","titulo":"Why It's So Hard To Swat A Fly 🪰","descripcion":"To a fly, your hand is moving in slow motion.","hashtags":["#animals","#insects","#facts","#science"],"escenas":[
+["This is why it's so hard to swat a fly.","emoji|🪰|shake"],
+["To a fly, your hand is moving in slow motion.","emoji|✋|zoom"],
+["Its eyes see images several times faster than yours.","par|🪰|👁️|vs"],
+["And its brain plans an escape route in a fraction of a second.","reloj|0.1|seconds"],
+["It even adjusts its legs before jumping, so it takes off in the right direction.","emoji|🦵|pop"],
+["Researchers found a trick: aim a little in front of where the fly is sitting.","lupa|🪰|🎯"],
+["That's where it's likely to jump when it sees you coming.","check|🎯|si"]
 ]},
-{"id":"089","tema":"historia","titulo":"El panadero del Titanic que aguantó horas en el agua helada","descripcion":"Charles Joughin sobrevivió en el océano congelado mucho más de lo que cualquiera esperaba.","hashtags":["#titanic","#historia","#curiosidades","#supervivencia"],"escenas":[
-["Este hombre estuvo unas dos horas en el agua helada donde se hundió el Titanic. Y vivió.","emoji|🚢|fall"],
-["Era el jefe de panaderos del barco.","emoji|🥖|pop"],
-["Esa noche ayudó a subir gente a los botes y tiró sillas al agua para que otros flotaran.","grupo|🪑|8"],
-["Según contó él, se quedó en la popa hasta el último momento, mientras el barco se hundía.","emoji|🚢|temblor"],
-["Dijo que bajó al agua casi como si bajara de un ascensor, sin mojarse la cabeza.","lupa|🌊|🧑"],
-["El agua estaba a unos dos grados bajo cero. La mayoría no aguantó más de media hora.","termometro|-2|°C"],
-["Él nadó y flotó hasta que lo ayudaron a subir a un bote salvavidas.","emoji|🛟|float"],
-["Vivió hasta los setenta y ocho años. Y nunca se supo del todo cómo lo logró.","emoji|🤔|zoom"]
+{"id":"089","tema":"history","titulo":"The Titanic Baker Who Survived The Freezing Water 🚢","descripcion":"Charles Joughin survived in the icy ocean far longer than anyone expected.","hashtags":["#history","#titanic","#facts","#didyouknow"],"escenas":[
+["When the Titanic sank, one man survived in the freezing water for hours.","emoji|🚢|fall"],
+["His name was Charles Joughin, and he was the ship's chief baker.","emoji|🍞|pop"],
+["As the ship sank, he threw deck chairs into the water for people to hold on to.","grupo|🪑|8"],
+["He was one of the last people off the ship, riding the stern down into the sea.","emoji|🌊|shake"],
+["The water was below freezing. Most people survived only minutes.","termometro|-2|degrees Celsius"],
+["He stayed afloat for around two hours until he reached a lifeboat.","reloj|2|hours"],
+["He survived the sinking and lived to be 78.","emoji|🎂|pop"]
 ]},
-{"id":"090","tema":"cuerpo","titulo":"Por qué cerrás los ojos al estornudar","descripcion":"Es un reflejo automático. Y no, los ojos no se te salen si los abrís.","hashtags":["#cuerpohumano","#mitos","#curiosidades","#salud"],"escenas":[
-["Cuando estornudás, cerrás los ojos sin querer. Es un reflejo.","emoji|🤧|shake"],
-["El mismo circuito de nervios que dispara el estornudo hace que cierres los párpados.","camino|👃|⚡|👁️"],
-["Hay gente que puede estornudar con los ojos abiertos. Es difícil, pero se puede.","emoji|😳|zoom"],
-["Y no, los ojos no se te salen si los dejás abiertos. Eso es un mito.","check|👀|no"],
-["Lo que sí es real: un estornudo larga miles de gotitas.","grupo|💧|30"],
-["Algunas, las más chiquitas, pueden viajar varios metros por el aire.","numero|7|metros|💨"],
-["Por eso conviene estornudar en el pliegue del codo y no en la mano.","emoji|💪|pop"],
-["Así no llenás de gérmenes todo lo que tocás después.","emoji|🦠|temblor"]
+{"id":"090","tema":"body","titulo":"Why You Close Your Eyes When You Sneeze 🤧","descripcion":"It's an automatic reflex. And no, your eyes won't pop out if you keep them open.","hashtags":["#body","#myths","#facts","#science"],"escenas":[
+["Have you ever tried to sneeze with your eyes open?","emoji|🤧|shake"],
+["Closing your eyes when you sneeze is an automatic reflex.","emoji|😣|pop"],
+["The sneeze reflex triggers a chain of reactions in your body.","camino|👃|🧠|😣"],
+["The nerves controlling your eyelids are linked to that reflex.","lupa|🧠|👁️"],
+["There's a myth that your eyes could pop out if they stay open. They won't.","check|👀|no"],
+["Some people can keep their eyes open while sneezing. It's just harder.","emoji|😳|zoom"],
+["Scientists think it may protect your eyes from germs in the spray.","emoji|🦠|float"]
 ]},
-{"id":"091","tema":"ciencia","titulo":"La gallina es pariente del tiranosaurio","descripcion":"Las aves son dinosaurios que sobrevivieron. Y la ciencia lo confirmó hasta con proteínas.","hashtags":["#dinosaurios","#ciencia","#evolucion","#curiosidades"],"escenas":[
-["Los dinosaurios no se extinguieron todos. Algunos están en tu patio.","emoji|🐔|rebote"],
-["Las aves son descendientes directos de dinosaurios que caminaban en dos patas.","camino|🦖|⏳|🐦"],
-["Muchos dinosaurios tenían plumas, aunque las películas casi nunca las muestren.","lupa|🦖|🪶"],
-["En 2007, científicos analizaron proteínas de un hueso de tiranosaurio.","emoji|🦴|zoom"],
-["Y encontraron que se parecían más a las de la gallina que a las de los reptiles actuales.","par|🦖|🐔|igual"],
-["Así que la gallina tiene más en común con un tiranosaurio que con un cocodrilo.","par|🐔|🐊|vs"],
-["Cuando se extinguieron los dinosaurios grandes, los chiquitos con plumas sobrevivieron.","emoji|☄️|fall"],
-["La próxima vez que veas una paloma, mirala con respeto: es un dinosaurio.","emoji|🕊️|float"]
+{"id":"091","tema":"science","titulo":"Chickens Are Related To T. Rex 🐔","descripcion":"Birds are dinosaurs that survived. Science even confirmed it with proteins.","hashtags":["#science","#dinosaurs","#animals","#facts"],"escenas":[
+["The chicken on your plate is a distant relative of T. rex.","par|🐔|🦖|igual"],
+["Birds evolved from a group of meat-eating dinosaurs.","camino|🦖|🦅|🐔"],
+["In 2007, scientists studied proteins preserved in a T. rex fossil.","lupa|🦴|🔬"],
+["They compared them to many animals, and the closest matches were birds, like chickens and ostriches.","grupo|🐔|9"],
+["Many dinosaurs even had feathers.","emoji|🪶|float"],
+["So technically, dinosaurs didn't all go extinct.","check|🦖|no"],
+["They're outside your window right now, singing.","emoji|🐦|rebote"]
 ]},
-{"id":"092","tema":"supervivencia","titulo":"Si te perdés en el bosque, quedate quieto","descripcion":"Caminar sin rumbo es lo que más complica a los rescatistas.","hashtags":["#supervivencia","#montaña","#tips","#naturaleza"],"escenas":[
-["Si te perdés en el bosque, lo más difícil de hacer es lo más inteligente: quedarte quieto.","emoji|🌲|float"],
-["Los rescatistas empiezan a buscar desde el último lugar donde te vieron.","lupa|🗺️|📍"],
-["Si caminás sin rumbo, te alejás de esa zona y hacés la búsqueda mucho más grande.","alerta|🚶|No camines"],
-["Además, perdido, la gente tiende a caminar en círculos sin darse cuenta.","emoji|🔄|spin"],
-["Buscá un lugar abierto, cerca de donde estás, para que te vean desde lejos.","emoji|🏞️|zoom"],
-["Usá colores fuertes y armá señales en el suelo con piedras o ramas.","grupo|🪨|9"],
-["Si tenés silbato, tres silbidos seguidos es la señal universal de auxilio.","texto|3 SILBIDOS = AUXILIO"],
-["Y antes de salir, avisale siempre a alguien adónde vas y cuándo volvés.","emoji|📲|pop"]
+{"id":"092","tema":"survival","titulo":"What To Do If You Get Lost In The Woods 🌲","descripcion":"Walking around aimlessly is what makes it hardest for rescuers.","hashtags":["#survival","#hiking","#safety","#lifehacks"],"escenas":[
+["If you get lost in the woods, the best thing you can do is stay put.","emoji|🌲|pop"],
+["Most people keep walking, hoping to find the way out.","emoji|🚶|rebote"],
+["But that makes it much harder for rescuers to find you.","check|🚶|no"],
+["Remember STOP: stop, think, observe and plan.","texto|STOP"],
+["Find shelter, stay warm, and make yourself easy to see.","emoji|🏕️|pop"],
+["Three whistle blasts are a widely recognized signal for help.","grupo|📢|3"],
+["And always tell someone where you're going before a hike.","alerta|⚠️|Tell someone"]
 ]},
-{"id":"093","tema":"historia","titulo":"El tiranosaurio vivió más cerca de vos que del estegosaurio","descripcion":"Entre los dos dinosaurios más famosos hay más tiempo que entre el tiranosaurio y nosotros.","hashtags":["#dinosaurios","#historia","#ciencia","#curiosidades"],"escenas":[
-["El tiranosaurio vivió más cerca en el tiempo de vos que del estegosaurio.","par|🦖|🧑|igual"],
-["El estegosaurio vivió hace unos ciento cincuenta millones de años.","numero|150|millones de años|🦕"],
-["El tiranosaurio apareció hace unos sesenta y ocho millones.","numero|68|millones de años|🦖"],
-["Entre ellos hay más de ochenta millones de años de diferencia.","reloj|80|millones de años"],
-["Y entre el tiranosaurio y nosotros, unos sesenta y seis.","reloj|66|millones de años"],
-["O sea, cuando vivió el tiranosaurio, el estegosaurio ya era un fósil viejísimo.","emoji|🦴|fall"],
-["En las películas siempre los ponen juntos, peleando. Nunca se cruzaron.","check|🎬|no"],
-["La era de los dinosaurios duró tanto que tuvo su propia historia antigua.","emoji|⏳|zoom"]
+{"id":"093","tema":"history","titulo":"T. Rex Lived Closer To You Than To Stegosaurus 🦖","descripcion":"There's more time between the two most famous dinosaurs than between T. rex and us.","hashtags":["#dinosaurs","#history","#facts","#mindblown"],"escenas":[
+["T. rex lived closer in time to you than to Stegosaurus.","par|🦖|🦕|vs"],
+["Stegosaurus lived about 150 million years ago.","numero|150|million years ago|🦕"],
+["T. rex showed up around 68 million years ago.","numero|68|million years ago|🦖"],
+["That's a gap of more than 80 million years.","texto|80 MILLION YEARS"],
+["T. rex died out about 66 million years ago, when an asteroid hit the Earth.","emoji|☄️|fall"],
+["So there's less time between T. rex and you than between T. rex and Stegosaurus.","camino|🦕|🦖|🧍"],
+["The age of the dinosaurs was way longer than most people think.","emoji|⏳|spin"]
 ]},
-{"id":"094","tema":"inventos","titulo":"La primera foto de la historia tardó horas en sacarse","descripcion":"La foto más antigua que se conserva necesitó al menos ocho horas de exposición.","hashtags":["#fotografia","#historia","#inventos","#curiosidades"],"escenas":[
-["La foto más antigua que se conserva tardó, por lo menos, ocho horas en sacarse.","reloj|8|horas"],
-["Fue alrededor de 1827, en Francia, desde la ventana de una casa de campo.","emoji|🪟|pop"],
-["El inventor usó una placa de metal cubierta con una sustancia que se endurecía con la luz.","lupa|🟫|☀️"],
-["Donde llegaba más luz, se endurecía más. Así se formaba la imagen.","camino|☀️|🟫|🖼️"],
-["Como tardó tanto, el sol se movió durante la toma.","emoji|☀️|spin"],
-["Por eso en la foto parece que el sol ilumina los edificios de los dos lados a la vez.","par|🏚️|🏚️|mas"],
-["Hoy tu celular saca una foto en una milésima de segundo.","par|📷|📱|vs"],
-["Y esa primera imagen borrosa todavía se puede ver en un museo de Estados Unidos.","emoji|🏛️|zoom"]
+{"id":"094","tema":"inventions","titulo":"The First Photo Ever Took Hours To Take 📷","descripcion":"The oldest surviving photograph needed at least eight hours of exposure.","hashtags":["#history","#photography","#inventions","#facts"],"escenas":[
+["The oldest surviving photo took hours to take.","emoji|📷|pop"],
+["It was made in France around 1827 by Joseph Nicéphore Niépce.","numero|1827|France|🇫🇷"],
+["He pointed his camera out of a window on his estate.","emoji|🪟|float"],
+["The plate had to be exposed to light for at least eight hours.","reloj|8|hours"],
+["That's why the sun appears to light both sides of the buildings.","lupa|🏠|☀️"],
+["Today, your phone takes a picture in a fraction of a second.","par|📷|📱|vs"],
+["Every selfie exists thanks to one blurry photo of some rooftops.","emoji|🤳|rebote"]
 ]},
-{"id":"095","tema":"quepasaria","titulo":"¿Qué le pasa a tu cuerpo si no tomás agua?","descripcion":"Cerca del 60% de tu cuerpo es agua. Esto pasa cuando empieza a faltar.","hashtags":["#salud","#cuerpohumano","#quepasaria","#agua"],"escenas":[
-["Cerca del sesenta por ciento de tu cuerpo es agua. ¿Qué pasa si dejás de tomarla?","barra|60|de agua|💧"],
-["Con apenas un poco de agua perdida, ya sentís sed y te cuesta concentrarte.","emoji|🥵|temblor"],
-["Tu sangre se pone más espesa y el corazón tiene que trabajar más.","emoji|❤️|latido"],
-["Los riñones empiezan a ahorrar: el pis sale más oscuro y en menos cantidad.","lupa|🫘|🟨"],
-["Después llegan el dolor de cabeza, el mareo y la confusión.","emoji|😵|shake"],
-["Sin agua, una persona aguanta unos tres días. Con mucho calor, bastante menos.","reloj|3|días"],
-["Pero ojo: no todo tiene que ser agua. La fruta y la comida también te hidratan.","grupo|🍉|6"],
-["Si ya tenés sed, tu cuerpo te estaba avisando hace rato. Tomá un vaso ahora.","emoji|🥛|zoom"]
+{"id":"095","tema":"whatif","titulo":"What Happens To Your Body Without Water 💧","descripcion":"About 60% of your body is water. This is what happens when it starts running out.","hashtags":["#body","#health","#facts","#whatif"],"escenas":[
+["This is what happens to your body when you stop drinking water.","emoji|💧|pop"],
+["Around 60 percent of your body is water.","barra|60|water|🧍"],
+["Lose just 2 percent of it, and it gets harder to focus and think clearly.","emoji|🧠|temblor"],
+["You get headaches, dizziness, and your heart beats faster.","emoji|🤕|shake"],
+["Your kidneys hold on to every drop, and your pee gets darker.","lupa|🫘|🟡"],
+["After a few days, your organs start to fail.","reloj|3|days"],
+["So drink water, even when you don't feel thirsty.","check|🥤|si"]
 ]},
-{"id":"096","tema":"animales","titulo":"Las hormigas que inventaron la agricultura","descripcion":"Las hormigas cortadoras de hojas cultivan hongos desde hace millones de años.","hashtags":["#hormigas","#animales","#naturaleza","#curiosidades"],"escenas":[
-["Estas hormigas cultivan su propia comida desde mucho antes que los humanos.","emoji|🐜|rebote"],
-["Son las hormigas cortadoras: llevan pedacitos de hoja más grandes que ellas.","escala|🐜|🍃"],
-["Pero no se comen las hojas. Las usan como abono.","check|🍃|no"],
-["Dentro del hormiguero, mastican las hojas y cultivan un hongo sobre ellas.","lupa|🍄|🐜"],
-["Ese hongo es lo que comen. Lo cuidan, lo limpian y le sacan las plagas.","emoji|🍄|latido"],
-["Algunas especies hacen esto desde hace decenas de millones de años.","numero|50|millones de años|⏳"],
-["Una colonia puede tener millones de hormigas, cada una con su trabajo.","grupo|🐜|40"],
-["Nosotros inventamos la agricultura hace unos doce mil años. Ellas nos llevan mucha ventaja.","par|🧑‍🌾|🐜|vs"]
+{"id":"096","tema":"animals","titulo":"These Ants Invented Farming Before Humans 🐜","descripcion":"Leafcutter ants have been growing fungus for millions of years.","hashtags":["#animals","#ants","#nature","#facts"],"escenas":[
+["These ants were farmers millions of years before humans.","emoji|🐜|pop"],
+["Leafcutter ants cut pieces of leaves and carry them back to their nest.","camino|🌿|🐜|🏠"],
+["But they don't eat the leaves.","check|🌿|no"],
+["They use them to grow a fungus garden, and the fungus is their food.","lupa|🐜|🍄"],
+["They even weed their gardens and use bacteria to fight off pests.","emoji|🦠|float"],
+["Some colonies have millions of ants.","grupo|🐜|30"],
+["Ants have been farming fungus for tens of millions of years.","texto|THE FIRST FARMERS"]
 ]}
 ]

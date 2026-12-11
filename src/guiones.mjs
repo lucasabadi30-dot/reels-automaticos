@@ -52,10 +52,10 @@ export function parsearVisual(s) {
   return { tipo, args: partes };
 }
 
-/** Palabras narradas → segundos estimados (con lengthScale 0.9 la voz lee ~3,6 palabras por segundo). */
+/** Narrated words → estimated seconds (Kokoro am_michael at speed 1.15 reads ~2.65 words per second). */
 export function duracionEstimada(g) {
   const palabras = g.escenas.reduce((n, [t]) => n + t.split(/\s+/).filter(Boolean).length, 0);
-  return palabras / 3.6 + g.escenas.length * 0.22 + 0.8;
+  return palabras / 2.65 + g.escenas.length * 0.22 + 0.8;
 }
 
 export function validarGuion(g) {

@@ -1,162 +1,146 @@
 [
-{"id":"033","tema":"cuerpo","titulo":"El hombre que tuvo hipo durante 68 años","descripcion":"El ataque de hipo más largo registrado empezó en 1922 y duró casi siete décadas.","hashtags":["#cuerpohumano","#records","#curiosidades","#sabiasque"],"escenas":[
-["Este hombre tuvo hipo sin parar durante 68 años.","numero|68|años con hipo|😮"],
-["Empezó en 1922, en una granja de Estados Unidos, mientras levantaba un chancho para pesarlo.","par|🧑‍🌾|🐖|flecha"],
-["Se calcula que hipó más de 400 millones de veces.","numero|400.000.000|hipos|🔁"],
-["El hipo es un espasmo de tu diafragma, el músculo que usás para respirar.","lupa|🫁|⚡"],
-["Se contrae de golpe, entra aire y una tapita en la garganta se cierra. De ahí el sonido.","camino|🫁|💨|🔒"],
-["Él se casó, tuvo hijos y vivió una vida casi normal. Con hipo.","emoji|👨‍👩‍👧‍👦|pop"],
-["Un día de 1990, sin que nadie supiera por qué, el hipo se le fue.","emoji|🤐|pop"],
-["Murió al año siguiente. Por lo menos, el último año lo vivió en silencio.","emoji|🕊️|float"]
+{"id":"033","tema":"body","titulo":"This Man Had Hiccups For 68 Years 😮","descripcion":"The longest hiccup attack on record started in 1922 and lasted almost seven decades.","hashtags":["#body","#facts","#records","#didyouknow"],"escenas":[
+["This man had the hiccups for 68 years straight.","numero|68|years|😮"],
+["In 1922, Charles Osborne was lifting a heavy hog when he started hiccupping.","emoji|🐖|pop"],
+["Doctors think he damaged a tiny part of his brain that controls the reflex.","lupa|🧠|⚡"],
+["At first, he hiccupped up to 40 times a minute.","numero|40|per minute|⏱️"],
+["Over his life, that added up to an estimated 430 million hiccups.","numero|430|million hiccups|🫨"],
+["Even so, he got married, had eight kids and lived a fairly normal life.","grupo|👶|8"],
+["Then, in 1990, the hiccups just stopped. He died about a year later.","emoji|🤐|zoom"]
 ]},
-{"id":"034","tema":"animales","titulo":"El animal al que le vuelve a crecer casi todo","descripcion":"El ajolote regenera patas, médula, partes del corazón y hasta del cerebro.","hashtags":["#animales","#ajolote","#ciencia","#naturaleza"],"escenas":[
-["Si este animal pierde una pata, le vuelve a crecer. Entera.","emoji|🦎|pop"],
-["Es el ajolote, un anfibio que vive solo en los lagos de la Ciudad de México.","emoji|🇲🇽|float"],
-["No solo regenera patas. También la cola, la médula espinal y partes del corazón.","grupo|🦴|6"],
-["Hasta puede reparar partes de su cerebro.","lupa|🧠|✨"],
-["Y lo hace sin dejar cicatriz, como si nunca hubiera pasado nada.","check|🦎|si"],
-["Encima, vive toda su vida con cara de bebé: nunca termina de transformarse en adulto.","emoji|🥹|latido"],
-["Los científicos lo estudian para entender si algún día podríamos regenerar tejidos.","par|🦎|🧑|flecha"],
-["Lo triste: en libertad está en peligro crítico de extinción.","alerta|🦎|En peligro"]
+{"id":"034","tema":"animals","titulo":"This Animal Can Regrow Almost Anything 🤯","descripcion":"The axolotl can regrow legs, its spinal cord, and even parts of its heart and brain.","hashtags":["#animals","#science","#axolotl","#nature"],"escenas":[
+["If this animal loses a leg, it just grows a new one.","emoji|🦎|float"],
+["It's called an axolotl, a salamander from the lakes of Mexico City.","emoji|🇲🇽|pop"],
+["It can regrow its legs, its tail and even its spinal cord.","camino|🦎|✂️|🦎"],
+["It can even repair parts of its heart and brain.","orbita|🦎|❤️|🧠"],
+["And the new parts grow back perfectly, with no scars.","check|🩹|no"],
+["Scientists study it hoping to one day help humans heal like this.","lupa|🦎|🔬"],
+["But in the wild, it's critically endangered. Almost all of them live in labs and aquariums.","alerta|⚠️|Endangered"]
 ]},
-{"id":"035","tema":"historia","titulo":"El ejército que perdió una guerra contra pájaros","descripcion":"En 1932 Australia mandó soldados con ametralladoras contra los emús. No salió bien.","hashtags":["#historia","#animales","#curiosidades","#raro"],"escenas":[
-["En 1932, un ejército le declaró la guerra a unos pájaros. Y perdió.","par|🪖|🦤|vs"],
-["Fue en Australia. Unos veinte mil emús estaban arrasando los campos de trigo.","grupo|🦤|20"],
-["El gobierno mandó soldados con dos ametralladoras.","emoji|🪖|shake"],
-["Pero los emús corrían a casi cincuenta kilómetros por hora, en zigzag.","numero|50|km/h|💨"],
-["Cuando los soldados se acercaban, se separaban en grupitos y desaparecían.","emoji|💨|zoom"],
-["Una vez montaron la ametralladora en un camión. Pero el camión no los alcanzaba.","emoji|🚚|temblor"],
-["Después de un mes, se gastaron miles de balas y los emús seguían ahí.","grupo|🦤|12"],
-["Los diarios de la época se burlaron: los pájaros habían ganado.","texto|GANARON LOS EMÚS"]
+{"id":"035","tema":"history","titulo":"How Australia Lost A War Against Birds 😂","descripcion":"In 1932, Australia sent soldiers with machine guns against emus. It did not go well.","hashtags":["#history","#australia","#facts","#funny"],"escenas":[
+["In 1932, Australia sent the army to fight a war against birds. And lost.","par|🪖|🐦|vs"],
+["About 20,000 emus invaded farmland in Western Australia, destroying the crops.","grupo|🐦|20"],
+["So the army sent soldiers armed with machine guns.","emoji|🔫|shake"],
+["But emus can run at 50 kilometers per hour and they split up into small groups.","numero|50|km/h|💨"],
+["The soldiers fired thousands of bullets and barely made a dent.","numero|10,000|bullets|🎯"],
+["After about a month, the army gave up and pulled out.","emoji|🏳️|float"],
+["It's known as the Great Emu War. And the emus won.","texto|THE EMUS WON"]
 ]},
-{"id":"036","tema":"supervivencia","titulo":"¿Sirve saltar si se cae el ascensor?","descripcion":"Spoiler: no. Pero lo más importante es que los ascensores casi no pueden caer.","hashtags":["#supervivencia","#mitos","#ciencia","#curiosidades"],"escenas":[
-["Si un ascensor se cae, saltar justo antes del golpe no te salva.","check|🦘|no"],
-["Tendrías que saltar tan rápido como cae el ascensor, y nadie puede.","par|🦘|🛗|vs"],
-["Pero tranquilo: un ascensor moderno prácticamente no puede caer en caída libre.","emoji|🛗|pop"],
-["En 1854, un inventor subió a una plataforma frente a una multitud y mandó cortar la soga.","emoji|✂️|shake"],
-["La plataforma cayó unos centímetros y se frenó sola. La gente aplaudió.","emoji|👏|rebote"],
-["Ese freno de seguridad sigue existiendo: si el ascensor va muy rápido, se traba en los rieles.","lupa|🛗|🔒"],
-["Además cuelgan de varios cables, y cada uno solo aguanta el peso completo.","grupo|🔗|6"],
-["Así que si te quedás encerrado, lo mejor es tocar la alarma y esperar.","emoji|🔔|latido"]
+{"id":"036","tema":"survival","titulo":"Should You Jump If An Elevator Falls 🤔","descripcion":"Spoiler: no. But the more important thing is that elevators almost can't fall.","hashtags":["#survival","#physics","#myths","#facts"],"escenas":[
+["If an elevator is falling, should you jump right before it hits the ground?","emoji|🛗|fall"],
+["No. You'd be falling at the same speed as the elevator.","par|🧍|🛗|igual"],
+["Your jump would only slow you down by a tiny fraction.","texto|BARELY HELPS"],
+["And timing it perfectly without seeing the ground is impossible.","check|⏱️|no"],
+["The good news is that elevators almost never free fall.","emoji|😮‍💨|float"],
+["They hang from several steel cables, and each one can hold the whole elevator.","grupo|🔗|6"],
+["Plus, automatic safety brakes grab the rails if it starts to go too fast.","emoji|🛑|pop"]
 ]},
-{"id":"037","tema":"espacio","titulo":"Las huellas en la Luna pueden durar millones de años","descripcion":"Sin viento ni lluvia, las pisadas de los astronautas siguen casi intactas.","hashtags":["#espacio","#luna","#astronautas","#curiosidades"],"escenas":[
-["Las huellas que dejaron los astronautas en la Luna siguen ahí. Y pueden durar millones de años.","emoji|👣|pop"],
-["En la Tierra, una pisada en la arena la borra el viento o la lluvia en horas.","par|🌬️|👣|vs"],
-["Pero la Luna no tiene viento, ni lluvia, ni ríos.","grupo|❌|3"],
-["Lo único que la va gastando es una lluvia lentísima de polvo y meteoritos diminutos.","emoji|☄️|fall"],
-["El polvo lunar, además, es filoso como vidrio molido, y guarda la forma muy bien.","lupa|🌕|🔍"],
-["Doce personas caminaron sobre la Luna entre 1969 y 1972.","numero|12|personas|🧑‍🚀"],
-["Y dejaron banderas, vehículos y hasta pelotas de golf.","grupo|⛳|3"],
-["Es posible que esas huellas duren más que cualquier cosa que construimos acá.","orbita|🌕|👣"]
+{"id":"037","tema":"space","titulo":"Why Footprints On The Moon Will Last Millions Of Years 👣","descripcion":"With no wind or rain, the astronauts' footprints are still almost untouched.","hashtags":["#space","#moon","#facts","#astronomy"],"escenas":[
+["The footprints astronauts left on the Moon are probably still there.","emoji|👣|pop"],
+["On Earth, wind and rain erase a footprint in days.","par|💨|🌧️|mas"],
+["But the Moon has almost no atmosphere. No wind and no water.","check|🌕|no"],
+["Moon dust is also sharp and jagged, so it holds its shape like wet sand.","lupa|🌕|🪨"],
+["The only thing that slowly wears them down is tiny meteorites hitting the surface.","emoji|☄️|fall"],
+["That's so slow that the footprints could last millions of years.","numero|1,000,000|years|👣"],
+["The same goes for the flags, the rovers and the trash the astronauts left behind.","emoji|🇺🇸|float"]
 ]},
-{"id":"038","tema":"inventos","titulo":"Para qué es el bolsillito de los jeans","descripcion":"Ese bolsillo chiquito dentro del bolsillo tiene casi 150 años y no era para monedas.","hashtags":["#inventos","#historia","#ropa","#curiosidades"],"escenas":[
-["Ese bolsillito diminuto de tus jeans no fue pensado para monedas.","lupa|👖|🔍"],
-["Los jeans nacieron en el siglo diecinueve como ropa de trabajo para mineros y vaqueros.","par|⛏️|🤠|mas"],
-["En esa época no había relojes de pulsera. Se usaban relojes de bolsillo, con cadena.","emoji|⏱️|spin"],
-["Si lo llevabas en un bolsillo grande, se rayaba o se rompía mientras trabajabas.","alerta|⏱️|Se rompía"],
-["Así que agregaron un bolsillo chiquito, a la medida justa del reloj.","emoji|👖|pop"],
-["Y esos remachitos de metal en las esquinas también tienen su porqué.","lupa|👖|🔩"],
-["Refuerzan las costuras que más se rompían cuando los mineros cargaban herramientas.","grupo|🔩|6"],
-["Hoy casi nadie usa reloj de bolsillo. Pero el bolsillito sigue ahí.","emoji|🪙|rebote"]
+{"id":"038","tema":"inventions","titulo":"What That Tiny Pocket On Your Jeans Is For 🤔","descripcion":"That small pocket inside the front pocket dates back to the 1870s, and it wasn't for coins.","hashtags":["#howitworks","#history","#facts","#fashion"],"escenas":[
+["This is what that tiny pocket on your jeans was actually made for.","lupa|👖|🔍"],
+["Most people think it's for coins or a lighter.","check|🪙|no"],
+["But it dates back to the 1870s, when jeans were work pants for miners and cowboys.","emoji|🤠|pop"],
+["Back then, there were no wristwatches. Men carried pocket watches on a chain.","emoji|⏱️|spin"],
+["In a big pocket, a watch could break or fall out while working.","emoji|💥|shake"],
+["So they added a small pocket just to protect it.","par|⏱️|👖|flecha"],
+["Watches moved to wrists, but the pocket never left.","emoji|⌚|float"]
 ]},
-{"id":"039","tema":"quepasaria","titulo":"¿Qué pasa si saltás a un pozo que atraviesa la Tierra?","descripcion":"En teoría, llegarías al otro lado del planeta en unos 40 minutos.","hashtags":["#ciencia","#fisica","#quepasaria","#curiosidades"],"escenas":[
-["Imaginate un túnel que atraviesa la Tierra de punta a punta. Y saltás adentro.","emoji|🕳️|zoom"],
-["Al principio caés cada vez más rápido, atraído por la gravedad.","emoji|🧑|fall"],
-["Cuando llegás al centro, vas a casi treinta mil kilómetros por hora.","numero|30.000|km/h|💨"],
-["Pero desde ahí la gravedad te empieza a frenar, porque ahora tira hacia atrás.","par|🧲|🧑|vs"],
-["Llegás al otro lado justo con velocidad cero, en unos cuarenta minutos.","reloj|40|minutos"],
-["Si no te agarrás de algo, volvés a caer. Y vas y venís para siempre, como un péndulo.","emoji|🔄|spin"],
-["En la vida real, el aire te frenaría y el calor del centro te derretiría.","termometro|5.000|°C"],
-["Pero en papel, desde Buenos Aires sería el viaje más rápido a China.","camino|🇦🇷|🕳️|🇨🇳"]
+{"id":"039","tema":"whatif","titulo":"What If You Jumped Into A Hole Through The Earth 😱","descripcion":"In theory, you'd reach the other side of the planet in about 40 minutes.","hashtags":["#physics","#whatif","#earth","#science"],"escenas":[
+["What if you dug a hole straight through the Earth and jumped in?","emoji|🕳️|spin"],
+["First, ignoring the heat and the lava, you'd fall faster and faster.","emoji|🌋|shake"],
+["By the center, you'd be going over 28,000 kilometers per hour.","numero|28,000|km/h|💨"],
+["Then gravity would start pulling you back, slowing you down.","par|🌍|🧍|flecha"],
+["You'd reach the other side of the planet in about 40 minutes.","reloj|40|minutes"],
+["You'd stop right at the surface. If no one grabbed you, you'd fall back again.","emoji|🔄|spin"],
+["Without air, you'd bounce back and forth forever, like a giant pendulum.","emoji|🌍|float"]
 ]},
-{"id":"040","tema":"animales","titulo":"Los delfines duermen con medio cerebro","descripcion":"Para no ahogarse, los delfines apagan una mitad del cerebro por vez.","hashtags":["#animales","#delfines","#mar","#curiosidades"],"escenas":[
-["Los delfines no pueden dormirse del todo. Si lo hicieran, se ahogarían.","emoji|🐬|float"],
-["A diferencia de nosotros, ellos tienen que decidir cada vez que respiran.","lupa|🐬|💨"],
-["Entonces duermen con una mitad del cerebro, mientras la otra sigue despierta.","par|🧠|💤|mas"],
-["La mitad despierta se encarga de subir a respirar y de vigilar.","emoji|👁️|latido"],
-["Y hasta duermen con un ojo abierto: el del lado del cerebro que está despierto.","emoji|😉|pop"],
-["Después de un rato, cambian: duerme la otra mitad.","emoji|🔄|spin"],
-["Algunos pájaros hacen lo mismo para dormir en pleno vuelo.","emoji|🕊️|float"],
-["Imaginate poder dormir la siesta y seguir mirando la serie al mismo tiempo.","emoji|😴|zoom"]
+{"id":"040","tema":"animals","titulo":"Dolphins Sleep With Half Their Brain 🐬","descripcion":"To avoid drowning, dolphins shut down one half of their brain at a time.","hashtags":["#animals","#ocean","#dolphins","#facts"],"escenas":[
+["Dolphins sleep with only half of their brain at a time.","emoji|🐬|float"],
+["Unlike us, dolphins have to think to breathe.","emoji|🫁|latido"],
+["If they fell completely asleep, they could drown.","alerta|⚠️|No full sleep"],
+["So one half of the brain sleeps while the other stays awake.","par|🧠|💤|mas"],
+["They even keep one eye open, the one connected to the awake side.","lupa|🐬|👁️"],
+["That way they can keep breathing and watch for sharks.","emoji|🦈|shake"],
+["After a while, they switch sides. Like sleeping in shifts.","emoji|🔄|spin"]
 ]},
-{"id":"041","tema":"historia","titulo":"El hombre que sobrevivió a dos bombas atómicas","descripcion":"Tsutomu Yamaguchi estaba en Hiroshima y, tres días después, en Nagasaki.","hashtags":["#historia","#curiosidades","#sabiasque","#segundaguerra"],"escenas":[
-["Este hombre sobrevivió a las dos bombas atómicas de la historia.","numero|2|bombas atómicas|🧑"],
-["En agosto de 1945, estaba de viaje de trabajo en Hiroshima.","emoji|💼|pop"],
-["La bomba explotó a unos tres kilómetros de él.","numero|3|kilómetros|💥"],
-["Sufrió quemaduras graves y le reventaron los tímpanos. Pero sobrevivió.","emoji|🩹|temblor"],
-["Al día siguiente, herido, volvió a su ciudad: Nagasaki.","camino|🏙️|🚆|🏙️"],
-["Tres días después, mientras le contaba a su jefe lo que había pasado, explotó la segunda bomba.","alerta|💥|Otra vez"],
-["Volvió a sobrevivir. Y vivió hasta los 93 años.","numero|93|años|🕊️"],
-["Dedicó sus últimos años a hablar contra las armas nucleares.","emoji|☮️|zoom"]
+{"id":"041","tema":"history","titulo":"The Man Who Survived Two Atomic Bombs 😨","descripcion":"Tsutomu Yamaguchi was in Hiroshima, and three days later, in Nagasaki.","hashtags":["#history","#facts","#ww2","#didyouknow"],"escenas":[
+["This man survived not one, but two atomic bombs.","numero|2|atomic bombs|😨"],
+["In August 1945, Tsutomu Yamaguchi was on a business trip in Hiroshima.","emoji|💼|pop"],
+["When the bomb exploded, he was about 3 kilometers away. He was badly burned.","numero|3|km away|💥"],
+["The next day, he went back home, to the city of Nagasaki.","camino|🏙️|🚆|🏠"],
+["Three days later, he was telling his boss about the explosion when a second bomb hit.","reloj|3|days later"],
+["He survived again. And he lived until the age of 93.","emoji|🕊️|float"],
+["He spent his later years speaking out against nuclear weapons.","texto|NEVER AGAIN"]
 ]},
-{"id":"042","tema":"cuerpo","titulo":"Ni los gemelos idénticos tienen la misma huella","descripcion":"El ADN igual no alcanza: las huellas se forman de manera única en el útero.","hashtags":["#cuerpohumano","#ciencia","#gemelos","#curiosidades"],"escenas":[
-["Los gemelos idénticos tienen el mismo ADN. Pero sus huellas digitales son distintas.","par|👯|☝️|vs"],
-["Las huellas se forman antes de nacer, más o menos entre el tercer y cuarto mes de embarazo.","emoji|🤰|float"],
-["Las define el ADN, pero también cómo te movés y te apretás dentro de la panza.","lupa|☝️|🌀"],
-["Esos detalles mínimos son distintos para cada bebé, aunque sean gemelos.","grupo|☝️|10"],
-["Y tus diez dedos tienen huellas diferentes entre sí.","emoji|🖐️|pop"],
-["Ahora, el dato más raro: los koalas tienen huellas casi iguales a las humanas.","emoji|🐨|rebote"],
-["Son tan parecidas que hasta con microscopio cuesta distinguirlas.","lupa|🐨|☝️"],
-["Así que si un koala comete un robo, la policía va a tener un problema.","texto|SOSPECHOSO: KOALA"]
+{"id":"042","tema":"body","titulo":"Why Identical Twins Don't Have The Same Fingerprints 🤔","descripcion":"The same DNA isn't enough: fingerprints form in a unique way inside the womb.","hashtags":["#body","#science","#facts","#twins"],"escenas":[
+["Identical twins have the same DNA, but not the same fingerprints.","par|🧒|🧒|igual"],
+["Your fingerprints form before you're born, around the third month of pregnancy.","emoji|🤰|pop"],
+["DNA decides the general shape: loops, whorls or arches.","lupa|👆|🌀"],
+["But the tiny details depend on what's happening in the womb.","emoji|🫧|float"],
+["Your position, the pressure, how fast your fingers grow, even the fluid around you.","orbita|👆|🫧|📏|🌡️"],
+["Twins are in different spots, so every ridge ends up different.","check|👆|no"],
+["That's why fingerprints can tell apart even two people with the same DNA.","emoji|🕵️|zoom"]
 ]},
-{"id":"043","tema":"ciencia","titulo":"Un rayo es más caliente que el Sol","descripcion":"Durante una fracción de segundo, el aire de un rayo llega a unos 30.000 grados.","hashtags":["#ciencia","#tormenta","#rayos","#curiosidades"],"escenas":[
-["Un rayo es unas cinco veces más caliente que la superficie del Sol.","par|⚡|☀️|vs"],
-["La superficie del Sol está a unos cinco mil quinientos grados.","termometro|5.500|°C"],
-["El aire que atraviesa un rayo llega a unos treinta mil.","termometro|30.000|°C"],
-["Ese calor es tan brutal que el aire se expande de golpe, como una explosión.","emoji|💥|shake"],
-["Esa explosión es el trueno que escuchás.","emoji|🔊|latido"],
-["Y como la luz viaja más rápido que el sonido, primero ves el rayo y después escuchás el trueno.","camino|⚡|⏱️|🔊"],
-["Contá los segundos entre los dos y dividí por tres: son los kilómetros a los que cayó.","reloj|3|segundos = 1 km"],
-["En todo el planeta caen unos cuarenta rayos por segundo.","grupo|⚡|40"]
+{"id":"043","tema":"science","titulo":"Why Lightning Is Hotter Than The Sun ⚡","descripcion":"For a split second, the air in a lightning bolt reaches around 30,000 degrees.","hashtags":["#science","#weather","#lightning","#facts"],"escenas":[
+["A lightning bolt is hotter than the surface of the Sun.","par|⚡|☀️|vs"],
+["The surface of the Sun is about 5,500 degrees Celsius.","termometro|5500|degrees Celsius"],
+["A lightning bolt can heat the air to around 30,000 degrees.","numero|30,000|degrees|⚡"],
+["That's about five times hotter, but it only lasts a fraction of a second.","emoji|🔥|latido"],
+["The air heats up so fast that it explodes outward.","emoji|💥|shake"],
+["That explosion is the thunder you hear.","emoji|🔊|latido"],
+["And since light is faster than sound, you always see the flash first.","camino|⚡|👀|👂"]
 ]},
-{"id":"044","tema":"supervivencia","titulo":"Si te ataca un oso, depende de qué oso","descripcion":"Hacerse el muerto puede salvarte con un oso pardo, pero no con un oso negro.","hashtags":["#supervivencia","#animales","#tips","#curiosidades"],"escenas":[
-["Si te ataca un oso, lo que tenés que hacer depende del color del oso.","emoji|🐻|shake"],
-["Primero, lo que vale para todos: nunca corras. Un oso es mucho más rápido que vos.","alerta|🏃|Nunca corras"],
-["Si es un oso pardo y te ataca para defenderse, hacete el muerto.","emoji|🐻|temblor"],
-["Tirate boca abajo, con las manos detrás de la nuca y las piernas abiertas para que no te dé vuelta.","lupa|🧍|🛡️"],
-["Generalmente, cuando deja de sentirse amenazado, se va.","emoji|🐾|fall"],
-["Pero si es un oso negro, hacerte el muerto puede ser lo peor.","check|🐻|no"],
-["Con ese, hay que defenderse con todo lo que tengas, apuntando a la cara.","emoji|🥊|shake"],
-["Y lo mejor de todo: hacer ruido al caminar, para no sorprenderlos nunca.","emoji|📣|zoom"]
+{"id":"044","tema":"survival","titulo":"What To Do If A Bear Attacks You 🐻","descripcion":"Playing dead can save you from a brown bear, but not from a black bear.","hashtags":["#survival","#bears","#safety","#nature"],"escenas":[
+["If a bear attacks you, what you should do depends on the type of bear.","emoji|🐻|shake"],
+["First, never run. A bear can run faster than any human.","check|🏃|no"],
+["If it's a brown bear or a grizzly, play dead.","emoji|🐻|pop"],
+["Lie face down, cover the back of your neck and spread your legs so it can't flip you.","emoji|🛌|float"],
+["If it's a black bear, it's the opposite. Fight back with everything you have.","emoji|👊|shake"],
+["Hit its face and its nose. Black bears often give up when you fight.","lupa|🐻|👃"],
+["And the best defense of all is bear spray. Carry it in bear country.","alerta|⚠️|Carry bear spray"]
 ]},
-{"id":"045","tema":"espacio","titulo":"Una cucharadita de esta estrella pesa mil millones de toneladas","descripcion":"Las estrellas de neutrones son lo más denso que se conoce, después de los agujeros negros.","hashtags":["#espacio","#astronomia","#ciencia","#curiosidades"],"escenas":[
-["Una cucharadita de esta estrella pesaría unos mil millones de toneladas.","emoji|🥄|temblor"],
-["Es una estrella de neutrones: lo que queda cuando una estrella gigante explota.","emoji|💥|zoom"],
-["Tiene más masa que el Sol, pero comprimida en una bola de unos veinte kilómetros.","par|☀️|⚪|flecha"],
-["Más o menos el tamaño de una ciudad.","escala|⚪|🏙️"],
-["La materia está tan apretada que los átomos se aplastan entre sí.","lupa|⚪|⚛️"],
-["Algunas giran cientos de veces por segundo, como un lavarropas en centrifugado.","emoji|🌀|spin"],
-["Su gravedad es tan fuerte que una montaña ahí mediría unos pocos milímetros.","escala|⛰️|📏"],
-["Y hay millones de estas estrellas solo en nuestra galaxia.","grupo|⚪|24"]
+{"id":"045","tema":"space","titulo":"A Teaspoon Of This Star Weighs A Billion Tons 😱","descripcion":"Neutron stars are the densest things we know of, after black holes.","hashtags":["#space","#stars","#facts","#astronomy"],"escenas":[
+["A single teaspoon of this star would weigh about a billion tons.","emoji|🥄|pop"],
+["It's called a neutron star, the collapsed core of a giant star that exploded.","emoji|💥|shake"],
+["A neutron star has more mass than our Sun, squeezed into a ball the size of a city.","par|☀️|🏙️|igual"],
+["It's only about 20 kilometers across.","numero|20|km wide|⭐"],
+["The atoms are crushed so tight that there's almost no empty space left.","lupa|⭐|⚛️"],
+["Some of them spin hundreds of times every second.","emoji|🌀|spin"],
+["And their gravity is so strong that if you dropped something, it would hit at millions of kilometers per hour.","alerta|⚠️|Extreme gravity"]
 ]},
-{"id":"046","tema":"inventos","titulo":"El primer semáforo de la historia explotó","descripcion":"Londres, 1868: funcionaba a gas, lo manejaba un policía y duró menos de un mes.","hashtags":["#inventos","#historia","#curiosidades","#transito"],"escenas":[
-["El primer semáforo de la historia explotó a menos de un mes de instalarse.","emoji|🚦|shake"],
-["Fue en Londres, en 1868, frente al Parlamento.","emoji|🇬🇧|pop"],
-["No había autos todavía. Era para ordenar los carruajes con caballos.","par|🐎|🚦|mas"],
-["De día usaba unos brazos que subían y bajaban. De noche, una lámpara a gas roja y verde.","par|🔴|🟢|vs"],
-["Y lo manejaba un policía a mano, con una palanca.","emoji|👮|rebote"],
-["Un día se escapó gas y la lámpara explotó en la cara del policía.","alerta|💥|Explotó"],
-["Lo sacaron, y Londres tardó décadas en volver a probar con semáforos.","reloj|50|años después"],
-["Hoy hay millones. Y por suerte, ya no explotan.","grupo|🚦|16"]
+{"id":"046","tema":"inventions","titulo":"The First Traffic Light Exploded 💥","descripcion":"London, 1868: it ran on gas, a police officer operated it, and it lasted less than a month.","hashtags":["#inventions","#history","#facts","#london"],"escenas":[
+["The world's first traffic light blew up in a policeman's face.","emoji|🚦|shake"],
+["It was installed in London in 1868, outside the Houses of Parliament.","emoji|🇬🇧|pop"],
+["Back then, the streets were full of horses and carriages.","grupo|🐎|6"],
+["It had arms that moved up and down during the day, and gas lamps at night.","par|☀️|🌙|mas"],
+["A police officer had to operate it by hand.","emoji|👮|pop"],
+["Less than a month later, a gas leak made it explode, injuring the officer.","emoji|💥|shake"],
+["The project was abandoned, and the electric traffic light came decades later.","camino|🔥|⚡|🚦"]
 ]},
-{"id":"047","tema":"quepasaria","titulo":"¿Qué te pasa si salís a la Luna sin traje?","descripcion":"No explotás como en las películas. Pero tenés unos 15 segundos.","hashtags":["#espacio","#luna","#quepasaria","#ciencia"],"escenas":[
-["Si salieras a la Luna sin traje, no explotarías como en las películas.","check|💥|no"],
-["Pero tendrías unos quince segundos antes de desmayarte.","reloj|15|segundos"],
-["Sin aire afuera, el oxígeno sale de tu sangre hacia el vacío.","camino|🫁|🩸|🌑"],
-["La saliva de tu lengua empezaría a hervir, aunque no esté caliente.","lupa|👅|🫧"],
-["Eso pasa porque sin presión, el agua hierve a temperatura ambiente.","termometro|20|°C"],
-["Tu cuerpo se hincharía bastante, pero tu piel es fuerte y te mantiene en una pieza.","emoji|🎈|zoom"],
-["Al sol, la superficie lunar supera los cien grados. A la sombra, baja de menos cien.","par|🔥|🧊|vs"],
-["Si te rescatan en un minuto o dos, hasta podrías sobrevivir.","emoji|🧑‍🚀|float"]
+{"id":"047","tema":"whatif","titulo":"What Happens If You Step On The Moon Without A Suit 😱","descripcion":"You wouldn't explode like in the movies. But you'd have about 15 seconds.","hashtags":["#space","#whatif","#moon","#science"],"escenas":[
+["This is what happens if you step onto the Moon without a spacesuit.","emoji|🌕|pop"],
+["First, you wouldn't explode like in the movies. Your skin holds you together.","check|💥|no"],
+["But never hold your breath. The air in your lungs would expand and tear them.","alerta|⚠️|Breathe out"],
+["With no air pressure, the saliva on your tongue would start to boil.","emoji|👅|temblor"],
+["You'd have about 15 seconds of consciousness before passing out.","reloj|15|seconds"],
+["In the sun, your skin would burn. In the shade, you'd face extreme cold.","par|🔥|🧊|vs"],
+["So astronauts don't wear spacesuits for style.","emoji|🧑‍🚀|float"]
 ]},
-{"id":"048","tema":"animales","titulo":"Tu gato no sabe qué es el sabor dulce","descripcion":"A los gatos les falta el receptor que detecta el azúcar.","hashtags":["#gatos","#animales","#curiosidades","#mascotas"],"escenas":[
-["Tu gato no puede sentir el sabor dulce. Ni un poquito.","emoji|🐱|pop"],
-["Nosotros tenemos receptores en la lengua para lo dulce, lo salado, lo ácido, lo amargo y lo umami.","grupo|👅|5"],
-["Pero los gatos tienen dañado el gen que arma el receptor del dulce.","lupa|🧬|❌"],
-["Como solo comen carne, en algún momento dejaron de necesitarlo.","par|🐱|🥩|igual"],
-["Por eso un gato no se vuelve loco por una torta como un perro.","par|🐶|🎂|vs"],
-["Si se acerca al helado, probablemente sea por la grasa de la leche, no por el azúcar.","emoji|🍦|float"],
-["Igual, la leche les cae mal a muchos gatos adultos.","alerta|🥛|Mejor no"],
-["Así que si tu gato te roba comida, no es por golosina: es por carne.","emoji|😼|zoom"]
+{"id":"048","tema":"animals","titulo":"Why Your Cat Can't Taste Sweet Things 🐱","descripcion":"Cats are missing the working receptor that detects sugar.","hashtags":["#animals","#cats","#facts","#pets"],"escenas":[
+["Your cat has no idea what sweet tastes like.","emoji|🐱|pop"],
+["To taste sweetness, your tongue uses a receptor made from two genes.","lupa|👅|🍬"],
+["In cats, one of those genes is broken.","check|🧬|no"],
+["So for a cat, a piece of cake tastes like nothing special.","emoji|🍰|float"],
+["It makes sense. Cats are pure carnivores, and meat isn't sweet.","par|🐱|🥩|flecha"],
+["But they can taste things we can't, like some compounds in meat.","emoji|🍗|pop"],
+["So if your cat steals your ice cream, it's probably after the fat.","emoji|🍦|rebote"]
 ]}
 ]

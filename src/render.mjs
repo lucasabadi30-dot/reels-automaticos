@@ -2,7 +2,7 @@
 // capturada cuadro a cuadro con Playwright → ffmpeg (H.264 + AAC, 1080×1920, 30 fps, +faststart).
 import { spawn } from 'node:child_process';
 import { createWriteStream, existsSync } from 'node:fs';
-import { mkdir, readFile, writeFile, rm } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, rm, rename } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pipeline } from 'node:stream/promises';
 import { Readable } from 'node:stream';
@@ -10,19 +10,21 @@ import { chromium } from 'playwright';
 import { RAIZ, parsearVisual } from './guiones.mjs';
 
 const CONFIG = JSON.parse(await readFile(join(RAIZ, 'config.json'), 'utf8'));
+const DIR_EMOJI = join(RAIZ, 'assets', 'emoji3d');
+const EMOJIS3D = existsSync(join(DIR_EMOJI, 'manifest.json'))
+  ? Object.fromEntries(Object.entries(JSON.parse(await readFile(join(DIR_EMOJI, 'manifest.json'), 'utf8'))).map(([k, f]) => [k, 'file://' + join(DIR_EMOJI, f)]))
+  : {};
 
-/** Paletas oscuras (para que el emoji y el subtítulo resalten). Se rotan por id. */
+/** Studio backdrops. Turquoise most of the time (the look of the channel), with some variety. */
 export const PALETAS = [
-  { bg1: '#0b1d3a', bg2: '#05070f', acento: '#ffd23f', acento2: '#3fa9ff' },
-  { bg1: '#2a0b3d', bg2: '#0a0312', acento: '#7cff6b', acento2: '#b14dff' },
-  { bg1: '#3a0b14', bg2: '#100306', acento: '#ffcf33', acento2: '#ff4d6d' },
-  { bg1: '#05332e', bg2: '#020f0d', acento: '#ffe14d', acento2: '#21d4b4' },
-  { bg1: '#1c1c1c', bg2: '#050505', acento: '#ff8a1f', acento2: '#ffd23f' },
-  { bg1: '#0d2a4d', bg2: '#03101f', acento: '#55f0ff', acento2: '#ff5fa2' },
-  { bg1: '#3b2405', bg2: '#120a01', acento: '#ffe066', acento2: '#ff7b1f' },
-  { bg1: '#14113d', bg2: '#05040f', acento: '#ff6bd6', acento2: '#6b8cff' },
-  { bg1: '#0f3311', bg2: '#030f04', acento: '#d4ff3f', acento2: '#3fffa0' },
-  { bg1: '#33140b', bg2: '#0f0503', acento: '#3fe0ff', acento2: '#ff6b3f' },
+  { bg1: '#5fe0d8', bg2: '#169aa0', acento: '#ffd84a', acento2: '#ff8a3d', tinta: '#0b3b44' },
+  { bg1: '#6fd9f0', bg2: '#1c8fb8', acento: '#ffd84a', acento2: '#ff6b6b', tinta: '#0b3048' },
+  { bg1: '#5fe0d8', bg2: '#169aa0', acento: '#ffd84a', acento2: '#ff8a3d', tinta: '#0b3b44' },
+  { bg1: '#8be3b8', bg2: '#2a9c74', acento: '#fff35c', acento2: '#ff7a59', tinta: '#0c3a2a' },
+  { bg1: '#5fe0d8', bg2: '#169aa0', acento: '#ffd84a', acento2: '#ff8a3d', tinta: '#0b3b44' },
+  { bg1: '#f6c27a', bg2: '#d07c2c', acento: '#fff3a0', acento2: '#ff4f4f', tinta: '#4a2408' },
+  { bg1: '#5fe0d8', bg2: '#169aa0', acento: '#ffd84a', acento2: '#ff8a3d', tinta: '#0b3b44' },
+  { bg1: '#c0a8f5', bg2: '#7353c8', acento: '#ffe45c', acento2: '#5ce1ff', tinta: '#2a1650' },
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -39,41 +41,43 @@ function correr(cmd, args, { entrada } = {}) {
   });
 }
 
-/** Baja la voz de Piper si no está en voces/ (en Actions queda en caché). */
+/** Downloads the Kokoro model files into voces/ if missing (cached in Actions). */
 export async function asegurarVoz() {
   const dir = join(RAIZ, 'voces');
   await mkdir(dir, { recursive: true });
-  const base = CONFIG.voz.modelo;
-  for (const f of [`${base}.onnx`, `${base}.onnx.json`]) {
+  for (const f of [CONFIG.voz.modelo, CONFIG.voz.voces]) {
     const destino = join(dir, f);
     if (existsSync(destino)) continue;
     const r = await fetch(CONFIG.voz.url + f);
-    if (!r.ok) throw new Error(`no pude bajar la voz ${f}: HTTP ${r.status}`);
-    await pipeline(Readable.fromWeb(r.body), createWriteStream(destino));
+    if (!r.ok) throw new Error(`could not download the voice model ${f}: HTTP ${r.status}`);
+    await pipeline(Readable.fromWeb(r.body), createWriteStream(destino + '.part'));
+    await rename(destino + '.part', destino);
   }
-  return join(dir, `${base}.onnx`);
+  return { modelo: join(dir, CONFIG.voz.modelo), voces: join(dir, CONFIG.voz.voces) };
 }
 
-/** Texto para la voz: lo que se lee en voz alta (los subtítulos muestran el original). */
+/** What the voice reads aloud (captions show the original text). */
 export function textoParaVoz(t) {
   return t
-    .replace(/(\d)\.(?=\d{3}\b)/g, '$1')
-    .replace(/(\d),(\d)/g, '$1 coma $2')
-    .replace(/(\d)\s*%/g, '$1 por ciento')
-    .replace(/(\d)\s*°C/g, '$1 grados')
-    .replace(/(\d)\s*°/g, '$1 grados')
-    .replace(/(\d)\s*km\/h\b/g, '$1 kilómetros por hora')
-    .replace(/(\d)\s*km\b/g, '$1 kilómetros')
-    .replace(/(\d)\s*kg\b/g, '$1 kilos')
-    .replace(/(\d)\s*cm\b/g, '$1 centímetros')
-    .replace(/(\d)\s*m\b/g, '$1 metros')
-    .replace(/\bx(\d)/g, 'por $1')
+    .replace(/(\d),(?=\d{3}\b)/g, '$1')
+    .replace(/(\d)\s*%/g, '$1 percent')
+    .replace(/(\d)\s*°C/g, '$1 degrees Celsius')
+    .replace(/(\d)\s*°F/g, '$1 degrees Fahrenheit')
+    .replace(/(\d)\s*°/g, '$1 degrees')
+    .replace(/(\d)\s*km\/h\b/g, '$1 kilometers per hour')
+    .replace(/(\d)\s*mph\b/g, '$1 miles per hour')
+    .replace(/(\d)\s*km\b/g, '$1 kilometers')
+    .replace(/(\d)\s*kg\b/g, '$1 kilograms')
+    .replace(/(\d)\s*cm\b/g, '$1 centimeters')
+    .replace(/(\d)\s*mm\b/g, '$1 millimeters')
+    .replace(/\bT\. rex\b/g, 'T rex')
     .replace(/[“”«»"]/g, '');
 }
 
-async function sintetizar(textos, dir, modelo, lengthScale) {
+async function sintetizar(textos, dir, rutas, velocidad) {
   const pedido = join(dir, 'pedido-tts.json');
-  await writeFile(pedido, JSON.stringify({ modelo, lengthScale, textos: textos.map(textoParaVoz), dir }));
+  const { voz, idioma } = CONFIG.voz;
+  await writeFile(pedido, JSON.stringify({ ...rutas, voz, idioma, velocidad, textos: textos.map(textoParaVoz), dir }));
   const out = await correr(process.env.PYTHON || 'python3', [join(RAIZ, 'src', 'tts.py'), pedido]);
   return JSON.parse(out.trim().split('\n').pop()).duraciones;
 }
@@ -118,11 +122,11 @@ function semillaDe(id) {
 
 function htmlDe(datos) {
   const fuentes = join(RAIZ, 'assets', 'fuentes');
-  return `<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
 @font-face{font-family:'Montserrat';src:url('file://${fuentes}/Montserrat.ttf');font-weight:100 900;}
 @font-face{font-family:'Emoji';src:url('file://${fuentes}/NotoColorEmoji.ttf');}
 </style><link rel="stylesheet" href="file://${join(RAIZ, 'src', 'plantilla', 'estilos.css')}"></head><body>
-<div id="fondo"></div><div id="camara"></div><div id="tituloCaja"><div id="titulo"></div></div><div id="subs"></div><div id="marca"></div>
+<div id="fondo"></div><div id="camara"></div><div id="subs"></div><div id="marca"></div>
 <script>window.__DATA=${JSON.stringify(datos).replace(/</g, '\\u003c')};</script>
 <script src="file://${join(RAIZ, 'src', 'plantilla', 'runtime.js')}"></script></body></html>`;
 }
@@ -158,16 +162,16 @@ export async function renderizar(guion, { dirSalida, conservar = false } = {}) {
   const dir = join(dirSalida, `trabajo-${guion.id}`);
   await rm(dir, { recursive: true, force: true });
   await mkdir(dir, { recursive: true });
-  const modelo = await asegurarVoz();
+  const rutas = await asegurarVoz();
 
-  // 1) Voz. Si se pasa del máximo, se acelera un poco (sin bajar de lengthScaleMinimo).
+  // 1) Voice. If it runs over the maximum, speed it up a little (up to velocidadMax).
   const textos = guion.escenas.map(([t]) => t);
-  let ls = CONFIG.voz.lengthScale, duraciones, tl;
+  let vel = CONFIG.voz.velocidad, duraciones, tl;
   for (;;) {
-    duraciones = await sintetizar(textos, dir, modelo, ls);
+    duraciones = await sintetizar(textos, dir, rutas, vel);
     tl = lineaDeTiempo(guion, duraciones);
-    if (tl.duracion <= v.segundosMax - 0.3 || ls <= CONFIG.voz.lengthScaleMinimo) break;
-    ls = Math.max(CONFIG.voz.lengthScaleMinimo, ls * ((v.segundosMax - 1) / tl.duracion));
+    if (tl.duracion <= v.segundosMax - 0.3 || vel >= CONFIG.voz.velocidadMax) break;
+    vel = Math.min(CONFIG.voz.velocidadMax, vel * (tl.duracion / (v.segundosMax - 1)));
   }
   if (tl.duracion > v.segundosMax) throw new Error(`el guion ${guion.id} dura ${tl.duracion.toFixed(1)} s, más que ${v.segundosMax}`);
   if (tl.duracion < v.segundosMin) tl.duracion = v.segundosMin; // se estira la cola
@@ -178,8 +182,8 @@ export async function renderizar(guion, { dirSalida, conservar = false } = {}) {
   // 2) Cuadros.
   const n = Number(guion.id);
   const datos = {
-    titulo: guion.titulo, marca: CONFIG.marca, semilla: semillaDe(guion.id),
-    paleta: PALETAS[(n * 7) % PALETAS.length], estiloSubs: n % 2 ? 'mayus' : 'normal',
+    marca: CONFIG.marca, semilla: semillaDe(guion.id),
+    paleta: PALETAS[n % PALETAS.length], emojis: EMOJIS3D,
     escenas: tl.escenas.map(({ ini, fin, tipo, args }) => ({ ini, fin, tipo, args })), chunks: tl.chunks,
   };
   const htmlPath = join(dir, 'video.html');
@@ -222,5 +226,5 @@ export async function renderizar(guion, { dirSalida, conservar = false } = {}) {
   const dur = Number((await correr('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4])).trim());
   if (!conservar) await rm(dir, { recursive: true, force: true });
   await sleep(0);
-  return { mp4, duracion: dur, lengthScale: ls };
+  return { mp4, duracion: dur, velocidad: vel };
 }

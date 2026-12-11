@@ -1,16 +1,32 @@
 {
   "zonaHoraria": "America/Argentina/Buenos_Aires",
   "voz": {
-    "modelo": "es_AR-daniela-high",
-    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_AR/daniela/high/",
-    "lengthScale": 0.9,
-    "lengthScaleMinimo": 0.78
+    "motor": "kokoro",
+    "voz": "am_michael",
+    "velocidad": 1.15,
+    "velocidadMax": 1.35,
+    "idioma": "en-us",
+    "modelo": "kokoro-v1.0.onnx",
+    "voces": "voices-v1.0.bin",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
   },
-  "video": { "ancho": 1080, "alto": 1920, "fps": 30, "segundosMin": 15, "segundosMax": 45 },
+  "video": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30,
+    "segundosMin": 15,
+    "segundosMax": 45
+  },
   "avisoGuionesRestantes": 15,
   "diasSeguidosParaAlerta": 3,
-  "instagram": { "apiVersion": "v26.0", "compartirEnFeed": true },
-  "youtube": { "categoria": "27", "privacidad": "public" },
-  "creditoVoz": "Voz sintética: Piper, voz es_AR daniela (CC BY-SA 4.0).",
+  "instagram": {
+    "apiVersion": "v26.0",
+    "compartirEnFeed": true
+  },
+  "youtube": {
+    "categoria": "27",
+    "privacidad": "public"
+  },
+  "creditoVoz": "Narration: synthetic voice (Kokoro TTS). 3D emoji art: Microsoft Fluent Emoji (MIT).",
   "marca": ""
 }

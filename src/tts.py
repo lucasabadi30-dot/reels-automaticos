@@ -1,25 +1,25 @@
-"""Sintetiza una lista de textos con Piper (TTS libre, corre local) y escribe un WAV por texto.
+"""Synthesizes each scene's narration with Kokoro (free TTS, Apache-2.0, runs on the CPU).
 
-Uso: python src/tts.py pedido.json   (el JSON trae modelo, lengthScale, textos y dir)
-Imprime un JSON con la duración de cada WAV.
+Usage: python src/tts.py request.json
+The JSON holds modelo (path to the .onnx file), voces (path to voices .bin), voz, velocidad,
+idioma, textos and dir. Writes voz_NN.wav for each text and prints the durations as JSON.
 """
 import json
 import sys
-import wave
 from pathlib import Path
 
-from piper_tts import PiperVoice, SynthesisConfig
+import soundfile as sf
+from kokoro_onnx import Kokoro
 
 pedido = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-voz = PiperVoice.load(pedido["modelo"])
-config = SynthesisConfig(length_scale=pedido.get("lengthScale", 1.0))
+kokoro = Kokoro(pedido["modelo"], pedido["voces"])
 salida = Path(pedido["dir"])
 salida.mkdir(parents=True, exist_ok=True)
 duraciones = []
 for i, texto in enumerate(pedido["textos"]):
-    archivo = salida / f"voz_{i:02d}.wav"
-    with wave.open(str(archivo), "wb") as wav:
-        voz.synthesize_wav(texto, wav, syn_config=config)
-    with wave.open(str(archivo), "rb") as wav:
-        duraciones.append(wav.getnframes() / wav.getframerate())
+    muestras, sr = kokoro.create(
+        texto, voice=pedido["voz"], speed=pedido.get("velocidad", 1.0), lang=pedido.get("idioma", "en-us")
+    )
+    sf.write(str(salida / f"voz_{i:02d}.wav"), muestras, sr)
+    duraciones.append(len(muestras) / sr)
 print(json.dumps({"duraciones": duraciones}))

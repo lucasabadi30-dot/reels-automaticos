@@ -1,162 +1,147 @@
 [
-{"id":"001","tema":"cuerpo","titulo":"¿Qué le pasa a tu cerebro si no dormís 11 días?","descripcion":"En 1964 un chico de 17 años estuvo 264 horas sin dormir. Esto es lo que le pasó.","hashtags":["#curiosidades","#sabiasque","#cerebro","#sueño"],"escenas":[
-["En 1964, un chico de 17 años decidió no dormir. Nada. Durante 11 días seguidos.","numero|11|días sin dormir|😳"],
-["Al segundo día, ya no podía enfocar la vista.","lupa|👁️|🌫️"],
-["Al cuarto día empezó a alucinar: creía que era un jugador de fútbol americano famoso.","par|🧑|🏈|flecha"],
-["Su cerebro se apagaba de a pedacitos, con microsueños de segundos que él ni notaba.","reloj|2|segundos"],
-["Se olvidaba de lo que estaba diciendo en el medio de una frase.","emoji|😵‍💫|temblor"],
-["Cuando por fin se acostó, durmió catorce horas de un tirón.","emoji|😴|float"],
-["Y se recuperó. Pero hoy ningún médico permitiría repetir ese experimento.","alerta|⚠️|No lo intentes"],
-["Así que la próxima vez que digas que no dormiste nada, acordate de este chico.","emoji|🥱|zoom"]
+{"id":"001","tema":"body","titulo":"What Happens If You Stay Awake For 11 Days 😨","descripcion":"In 1963 a 17-year-old stayed awake for 264 hours. This is what it did to his brain.","hashtags":["#facts","#didyouknow","#brain","#sleep"],"escenas":[
+["This is what happens to your brain if you don't sleep for 11 days.","numero|11|days awake|😳"],
+["In 1963, a 17-year-old named Randy Gardner tried it for a science fair.","emoji|🧑|pop"],
+["By day two, his eyes could no longer focus.","lupa|👁️|🌫️"],
+["By day four, he was hallucinating that he was a famous football player.","par|🧑|🏈|flecha"],
+["His brain started taking microsleeps, shutting off for seconds without him noticing.","reloj|2|seconds"],
+["He would forget what he was saying in the middle of a sentence.","emoji|😖|temblor"],
+["When it was over, he slept for about 14 hours straight.","emoji|😴|float"],
+["He recovered. But today, no doctor would ever let anyone repeat it.","alerta|⚠️|Don't try this"]
 ]},
-{"id":"002","tema":"animales","titulo":"El animal con tres corazones y sangre azul","descripcion":"El pulpo es, probablemente, lo más parecido a un extraterrestre que tenemos en la Tierra.","hashtags":["#curiosidades","#animales","#pulpo","#naturaleza"],"escenas":[
-["Este animal tiene tres corazones, sangre azul y puede pensar con los brazos.","emoji|🐙|float"],
-["Dos corazones bombean sangre a las branquias. El tercero, al resto del cuerpo.","numero|3|corazones|❤️"],
-["Y cuando nada, ese tercer corazón deja de latir. Por eso prefiere arrastrarse.","emoji|💔|latido"],
-["Su sangre es azul porque usa cobre en vez de hierro para llevar oxígeno.","par|🩸|🔵|flecha"],
-["Dos tercios de sus neuronas no están en la cabeza: están repartidas en sus ocho brazos.","grupo|🦾|8"],
-["Cada brazo puede tocar, saborear y decidir qué hacer casi por su cuenta.","lupa|🐙|👅"],
-["Además cambia de color en menos de un segundo, aunque no distingue colores como nosotros.","texto|CAMUFLAJE PERFECTO"],
-["Tres corazones, nueve centros de control y ni un solo hueso. Y vive en nuestro planeta.","orbita|🐙|❤️|🧠|🌊"]
+{"id":"002","tema":"animals","titulo":"This Animal Has Three Hearts And Blue Blood 😮","descripcion":"The octopus is probably the closest thing to an alien living on Earth.","hashtags":["#facts","#animals","#octopus","#nature"],"escenas":[
+["This animal has three hearts, blue blood, and it can think with its arms.","emoji|🐙|float"],
+["Two hearts pump blood through the gills. The third pumps it to the rest of the body.","numero|3|hearts|❤️"],
+["When it swims, that third heart stops beating. That's why it prefers to crawl.","emoji|💔|latido"],
+["Its blood is blue because it carries oxygen with copper instead of iron.","par|🩸|🔵|flecha"],
+["Two thirds of its neurons aren't in its head. They're spread across its eight arms.","grupo|🦾|8"],
+["Each arm can touch, taste and react almost on its own.","lupa|🐙|👅"],
+["Three hearts, no bones, and a brain in every arm. And it lives on our planet.","orbita|🐙|❤️|🧠|🌊"]
 ]},
-{"id":"003","tema":"historia","titulo":"La guerra que duró 38 minutos","descripcion":"La guerra anglo-zanzibariana de 1896 es la más corta de la que se tenga registro.","hashtags":["#historia","#curiosidades","#sabiasque","#guerra"],"escenas":[
-["La guerra más corta de la historia duró menos que un partido de fútbol.","texto|38 MINUTOS"],
-["Fue en 1896, entre el Imperio Británico y Zanzíbar, una isla frente a África.","par|🇬🇧|🏝️|vs"],
-["El sultán que se llevaba bien con los británicos murió de golpe.","emoji|👑|fall"],
-["Su primo tomó el poder sin pedirles permiso, y los británicos dieron un ultimátum.","reloj|1|hora de plazo"],
-["Cuando venció el plazo, cinco barcos de guerra abrieron fuego contra el palacio.","grupo|🚢|5"],
-["En menos de 40 minutos, el palacio estaba destruido y la bandera, bajada.","emoji|💥|shake"],
-["El nuevo sultán escapó, y Zanzíbar perdió la guerra antes de la hora del almuerzo.","emoji|🏃|rebote"],
-["Treinta y ocho minutos. Menos de lo que tardás en ver un capítulo de tu serie.","numero|38|minutos|⏱️"]
+{"id":"003","tema":"history","titulo":"The Shortest War In History Lasted 38 Minutes 😮","descripcion":"The Anglo-Zanzibar War of 1896 is the shortest war ever recorded.","hashtags":["#history","#facts","#didyouknow","#war"],"escenas":[
+["The shortest war in history was over faster than a soccer match.","texto|38 MINUTES"],
+["In 1896, the British Empire went to war with Zanzibar, an island off the coast of Africa.","par|🇬🇧|🏝️|vs"],
+["The sultan who was friendly with the British suddenly died.","emoji|👑|fall"],
+["His cousin took the throne without British approval, so Britain gave him an ultimatum.","reloj|1|hour to leave"],
+["When the deadline passed, five British warships opened fire on the palace.","grupo|🚢|5"],
+["Within 40 minutes, the palace was in ruins and the flag came down.","emoji|💥|shake"],
+["The new sultan escaped, and the war was over before lunch.","emoji|🏃|rebote"]
 ]},
-{"id":"004","tema":"supervivencia","titulo":"Si te atrapa una corriente en el mar, NO hagas esto","descripcion":"Las corrientes de resaca son una de las principales causas de rescates en playas. Así se sale.","hashtags":["#supervivencia","#playa","#tips","#sabiasque"],"escenas":[
-["Si estás en el mar y de repente sentís que te arrastra hacia adentro, no nades hacia la orilla.","alerta|🌊|No nades contra"],
-["Eso es una corriente de resaca: un río de agua que vuelve al mar a toda velocidad.","camino|🏖️|🌊|➡️"],
-["Puede ir más rápido que un nadador olímpico. Si peleás contra ella, te agotás en minutos.","par|🏊|🌊|vs"],
-["El truco es nadar en paralelo a la playa, de costado.","emoji|🏊|float"],
-["Estas corrientes suelen ser angostas. En unos metros salís de la franja que te arrastra.","numero|20|metros de ancho, más o menos|📏"],
-["Si no podés, flotá, levantá un brazo y pedí ayuda. La corriente no te hunde, solo te aleja.","emoji|🙋|rebote"],
-["Se reconocen porque el agua se ve más oscura y sin olas que rompan.","lupa|🌊|👀"],
-["Mandáselo a esa persona que siempre se mete más allá de la bandera.","emoji|🚩|shake"]
+{"id":"004","tema":"survival","titulo":"What To Do If A Rip Current Pulls You Out 😨","descripcion":"Rip currents cause a huge share of beach rescues. This is how you get out of one.","hashtags":["#survival","#beach","#safety","#lifehacks"],"escenas":[
+["This is what you should do if a rip current starts pulling you out to sea.","emoji|🌊|shake"],
+["A rip current is a narrow channel of water rushing away from the shore.","camino|🏖️|🌊|➡️"],
+["Your instinct is to swim straight back to the beach. That's the mistake.","check|🏊|no"],
+["Even Olympic swimmers can't beat it, and you'll burn all your energy.","emoji|😮‍💨|temblor"],
+["Instead, swim parallel to the shore until you feel the pull stop.","par|🏊|↔️|flecha"],
+["If you can't, float on your back, stay calm and wave for help.","emoji|🙋|float"],
+["The current won't pull you under. It just carries you out. Don't fight it.","alerta|⚠️|Don't fight it"]
 ]},
-{"id":"005","tema":"espacio","titulo":"El planeta donde un día dura más que un año","descripcion":"Venus gira tan lento que su día es más largo que su año.","hashtags":["#espacio","#venus","#astronomia","#curiosidades"],"escenas":[
-["Existe un planeta donde un día dura más que un año entero.","texto|UN DÍA MÁS LARGO QUE UN AÑO"],
-["Es Venus. Tarda 243 días terrestres en dar una vuelta sobre sí mismo.","numero|243|días por vuelta|🪐"],
-["Pero da la vuelta completa al Sol en solo 225.","orbita|☀️|🪐"],
-["O sea, en Venus festejarías tu cumpleaños antes de que termine el día.","emoji|🎂|pop"],
-["Y encima gira al revés: allá el Sol sale por el oeste.","emoji|🌅|spin"],
-["Su superficie está a más de 460 grados. Lo suficiente para derretir plomo.","termometro|460|°C"],
-["Y llueve ácido sulfúrico, aunque se evapora antes de tocar el suelo.","emoji|🌧️|float"],
-["Es el planeta más parecido a la Tierra en tamaño. Y el más infernal del sistema solar.","par|🌍|🪐|vs"]
+{"id":"005","tema":"space","titulo":"Why A Day On Venus Is Longer Than A Year 🤯","descripcion":"Venus spins so slowly that one day there lasts longer than its whole year.","hashtags":["#space","#venus","#facts","#astronomy"],"escenas":[
+["On this planet, a single day lasts longer than an entire year.","emoji|🪐|spin"],
+["Venus takes 243 Earth days to spin around once.","numero|243|days to spin once|🌀"],
+["But it only takes 225 days to go all the way around the Sun.","numero|225|days to orbit the sun|☀️"],
+["So one full spin lasts longer than one full orbit.","par|🌀|☀️|vs"],
+["And it spins backwards. On Venus, the Sun rises in the west.","emoji|🌅|float"],
+["The surface is hot enough to melt lead, about 465 degrees Celsius.","termometro|465|degrees Celsius"],
+["So if you ever complain that your day is too long, at least you don't live on Venus.","emoji|😮‍💨|pop"]
 ]},
-{"id":"006","tema":"inventos","titulo":"Por qué la puerta del microondas tiene esa rejilla","descripcion":"No es decoración: esa malla con agujeritos es lo que te protege.","hashtags":["#ciencia","#comofunciona","#curiosidades","#cocina"],"escenas":[
-["¿Te preguntaste alguna vez para qué está esa rejilla en la puerta del microondas?","lupa|🚪|🔍"],
-["El microondas calienta con ondas parecidas a las del wifi, pero muchísimo más potentes.","par|📶|🔥|flecha"],
-["Esas ondas miden unos 12 centímetros de largo.","numero|12|centímetros|📏"],
-["Y los agujeritos de la rejilla miden apenas un par de milímetros.","escala|🕳️|〰️"],
-["Una onda tan grande no entra por un agujero tan chico. Rebota y se queda adentro.","emoji|↩️|rebote"],
-["Pero la luz visible, que es miles de veces más chiquita, pasa sin problema.","emoji|💡|pop"],
-["Por eso podés mirar tu comida sin que las microondas te alcancen.","check|👀|si"],
-["Esa malla se llama jaula de Faraday. La misma idea protege a los aviones de los rayos.","par|⚡|✈️|vs"]
+{"id":"006","tema":"inventions","titulo":"Why Your Microwave Door Has Those Little Holes 🤔","descripcion":"That metal mesh isn't decoration. It's what keeps the microwaves inside.","hashtags":["#howitworks","#science","#facts","#kitchen"],"escenas":[
+["This is why your microwave door is covered in tiny holes.","lupa|🚪|🔍"],
+["Inside, the microwave fires waves that make water molecules in your food vibrate.","emoji|〰️|temblor"],
+["That vibration creates heat, and that's what cooks your food.","emoji|🔥|latido"],
+["The mesh on the door is a metal shield. It works like a cage for the waves.","emoji|🛡️|pop"],
+["Microwaves are about 12 centimeters long, way too big to fit through those holes.","par|〰️|🕳️|vs"],
+["But light waves are tiny, so they pass through and you can watch your food.","check|💡|si"],
+["So those little holes let you see in, but keep the microwaves locked inside.","emoji|🍿|rebote"]
 ]},
-{"id":"007","tema":"quepasaria","titulo":"¿Qué pasa si te tragás un chicle?","descripcion":"El mito de que queda siete años en el estómago no es cierto. Esto es lo que pasa en realidad.","hashtags":["#mitos","#cuerpohumano","#curiosidades","#sabiasque"],"escenas":[
-["Seguro alguien te dijo que si te tragás un chicle, se queda siete años en tu estómago.","numero|7|años|😱"],
-["Es mentira. Esto es lo que pasa en realidad.","check|🍬|no"],
-["La goma base del chicle es una de las pocas cosas que tu estómago no puede deshacer.","emoji|🫃|temblor"],
-["Pero tu intestino no la necesita digerir: la empuja con movimientos como olas.","camino|👄|🫃|🌀|🚽"],
-["En pocos días sale del cuerpo, casi igual que como entró.","reloj|3|días"],
-["El problema es solo si tragás muchísimos juntos, sobre todo en chicos chiquitos.","alerta|🍬|Muchos juntos, no"],
-["Hubo casos de bolas de chicle que bloquearon el intestino y hubo que operar.","grupo|🍬|20"],
-["Así que tranquilo: uno no pasa nada. Lo de los siete años fue para asustarte.","emoji|😮‍💨|float"]
+{"id":"007","tema":"whatif","titulo":"What Happens If You Swallow Gum 😮","descripcion":"The myth says it stays in your stomach for seven years. This is what really happens.","hashtags":["#facts","#body","#myths","#didyouknow"],"escenas":[
+["This is what really happens when you swallow a piece of gum.","emoji|😮|pop"],
+["You've probably heard it stays in your stomach for seven years. It doesn't.","check|📅|no"],
+["Gum base is made of polymers that your stomach can't break down.","lupa|🫃|🧪"],
+["But your digestive system doesn't need to digest it. It just keeps it moving.","camino|👄|🫃|🚽"],
+["In a few days, the gum leaves your body, mostly in one piece.","reloj|3|days"],
+["The only real danger is swallowing lots of gum at once, especially for small kids.","alerta|⚠️|Not too much"],
+["So relax. One piece of gum isn't moving in for seven years.","emoji|😅|float"]
 ]},
-{"id":"008","tema":"animales","titulo":"La medusa que nunca muere de vieja","descripcion":"Turritopsis dohrnii puede volver a ser joven cuando está en peligro.","hashtags":["#animales","#ciencia","#mar","#curiosidades"],"escenas":[
-["Este animal puede volver a ser bebé cada vez que algo sale mal.","emoji|🪼|float"],
-["Es una medusa más chica que una uña, y los científicos la llaman inmortal.","escala|🪼|💅"],
-["Cuando está herida, enferma o pasa hambre, en vez de morir, se transforma.","alerta|🪼|Modo reinicio"],
-["Se encoge, se pega al fondo del mar y vuelve a su etapa de pólipo, como un bebé.","camino|🪼|🔄|🌱"],
-["Desde ahí crecen medusas nuevas, con exactamente el mismo ADN.","grupo|🪼|9"],
-["En teoría, puede repetir ese ciclo una y otra vez, sin límite.","emoji|♾️|spin"],
-["Igual en la naturaleza muere: se la comen peces o la matan las infecciones.","par|🐟|🪼|vs"],
-["Pero de vieja, por lo que sabemos, nunca. Y nadie entiende del todo cómo lo hace.","emoji|🤯|zoom"]
+{"id":"008","tema":"animals","titulo":"This Jellyfish Can't Die Of Old Age 🤯","descripcion":"Turritopsis dohrnii can turn back into a baby when it's in danger.","hashtags":["#animals","#ocean","#facts","#nature"],"escenas":[
+["This tiny jellyfish has found a way to cheat death.","emoji|🪼|float"],
+["It's called Turritopsis dohrnii, and it's smaller than your fingernail.","lupa|🪼|💅"],
+["When it gets hurt, sick or starving, it doesn't die. It turns back into a baby.","camino|🪼|🔄|🌱"],
+["Its body shrinks into a blob that sticks to the seafloor and becomes a polyp again.","emoji|🔄|spin"],
+["Then it grows back into an adult, and it can repeat this again and again.","emoji|♾️|latido"],
+["It can still be eaten by a fish or killed by disease.","check|🐟|si"],
+["But in theory, it could keep going forever.","texto|BIOLOGICALLY IMMORTAL"]
 ]},
-{"id":"009","tema":"historia","titulo":"Cleopatra vivió más cerca del iPhone que de las pirámides","descripcion":"Las pirámides de Guiza ya eran antiquísimas cuando nació Cleopatra.","hashtags":["#historia","#egipto","#curiosidades","#sabiasque"],"escenas":[
-["Cleopatra vivió más cerca en el tiempo del primer iPhone que de la construcción de las pirámides.","par|👑|📱|igual"],
-["La Gran Pirámide de Guiza se terminó alrededor del año 2560 antes de Cristo.","emoji|🔺|zoom"],
-["Cleopatra nació en el año 69 antes de Cristo. Casi 2.500 años después.","numero|2.500|años de diferencia|⏳"],
-["El primer iPhone salió en 2007. Unos 2.070 años después de ella.","numero|2.070|años|📱"],
-["O sea que para Cleopatra, las pirámides ya eran ruinas antiquísimas.","emoji|🏚️|temblor"],
-["Y otro dato: ella ni siquiera era egipcia de origen. Su familia venía de Grecia.","par|🇬🇷|👑|flecha"],
-["Fue la primera de su dinastía que se tomó el trabajo de aprender a hablar egipcio.","texto|HABLABA EGIPCIO"],
-["La historia es tan larga que hasta los antiguos tenían su propia antigüedad.","orbita|⏳|🔺|📱"]
+{"id":"009","tema":"history","titulo":"Cleopatra Lived Closer To The iPhone Than The Pyramids 🤯","descripcion":"The Great Pyramid of Giza was already ancient when Cleopatra was born.","hashtags":["#history","#egypt","#facts","#didyouknow"],"escenas":[
+["Cleopatra lived closer in time to the iPhone than to the building of the Great Pyramid.","par|👑|📱|flecha"],
+["The Great Pyramid of Giza was built around 2560 BC.","numero|2560|BC|🔺"],
+["Cleopatra was born about 2,500 years later, in 69 BC.","numero|69|BC|👑"],
+["The first iPhone came out in 2007, about 2,000 years after her birth.","numero|2007|AD|📱"],
+["So for Cleopatra, the pyramids were already ancient ruins.","emoji|🏛️|zoom"],
+["She could have visited them as a tourist, just like you can today.","emoji|📸|pop"],
+["Ancient Egypt lasted so long that it had its own ancient history.","texto|ANCIENT TO THE ANCIENTS"]
 ]},
-{"id":"010","tema":"supervivencia","titulo":"Si caés en arenas movedizas, hacé esto","descripcion":"Las películas mienten: no te traga entero. Pero salir requiere técnica.","hashtags":["#supervivencia","#mitos","#tips","#curiosidades"],"escenas":[
-["Si alguna vez caés en arenas movedizas, lo peor que podés hacer es patalear.","alerta|🦵|No patalees"],
-["La buena noticia: no te va a tragar entero como en las películas.","check|🎬|no"],
-["Tu cuerpo es menos denso que la arena mojada. Como mucho, te hundís hasta la cintura.","barra|50|hasta la cintura|🧍"],
-["El problema es que moverte rápido la vuelve líquida, y después se endurece alrededor tuyo.","emoji|🌀|spin"],
-["Sacar una pierna de golpe requiere una fuerza parecida a levantar un auto.","par|🦵|🚗|igual"],
-["Así que tirate hacia atrás, como si flotaras, para repartir el peso.","emoji|🛌|float"],
-["Y mové las piernas despacito, en círculos, para que entre agua y se afloje la arena.","emoji|🦵|rebote"],
-["Con calma y paciencia, salís. El pánico es lo único que te deja atrapado.","emoji|😌|pop"]
+{"id":"010","tema":"survival","titulo":"How To Escape Quicksand 😨","descripcion":"Movies lie: quicksand won't swallow you whole. But getting out takes the right moves.","hashtags":["#survival","#lifehacks","#facts","#safety"],"escenas":[
+["This is how you escape quicksand, and it's not what the movies show you.","emoji|🏜️|pop"],
+["Quicksand is just sand mixed with so much water that it can't hold your weight.","par|🏖️|💧|mas"],
+["The good news: it's denser than your body, so you'll only sink to about your waist.","texto|WAIST DEEP"],
+["The bad news: if you struggle, it grips your legs like cement.","emoji|😱|temblor"],
+["So stop moving. Lean back and spread your arms to float on the surface.","emoji|🙆|float"],
+["Then wiggle your legs slowly to let water flow in and loosen the sand.","emoji|🦵|temblor"],
+["And slowly slide out sideways. Patience is what gets you out.","check|🐢|si"]
 ]},
-{"id":"011","tema":"ciencia","titulo":"La comida que nunca se pudre","descripcion":"Encontraron frascos de miel en tumbas egipcias de miles de años y todavía era comestible.","hashtags":["#ciencia","#comida","#curiosidades","#sabiasque"],"escenas":[
-["Este alimento puede durar miles de años sin pudrirse.","emoji|🍯|zoom"],
-["Arqueólogos encontraron miel en tumbas egipcias de hace unos 3.000 años. Y seguía comestible.","numero|3.000|años|🏺"],
-["El secreto es que casi no tiene agua libre. Y las bacterias necesitan agua para vivir.","barra|17|de agua|💧"],
-["Si una bacteria cae en la miel, el azúcar le chupa el agua y se seca.","par|🦠|🍯|vs"],
-["Además es ácida, y las abejas le agregan una enzima que produce agua oxigenada.","lupa|🐝|🧪"],
-["Por eso en la antigüedad se usaba miel para cubrir heridas.","emoji|🩹|pop"],
-["Si se pone dura y blanca no se pudrió: se cristalizó. Con un poco de calor vuelve.","termometro|40|°C"],
-["Así que esa miel olvidada en tu alacena probablemente esté perfecta.","emoji|🍯|latido"]
+{"id":"011","tema":"science","titulo":"Why Honey Never Goes Bad 🍯","descripcion":"Archaeologists found honey in ancient Egyptian tombs that was still edible.","hashtags":["#science","#food","#facts","#didyouknow"],"escenas":[
+["This is the only food that can last for thousands of years without going bad.","emoji|🍯|pop"],
+["Archaeologists have found pots of honey in ancient Egyptian tombs.","emoji|⚱️|float"],
+["They were thousands of years old, and the honey was still edible.","numero|3000|years old|📜"],
+["Honey has very little water, so bacteria trying to live in it dry out and die.","check|🦠|no"],
+["It's also acidic, and bees add an enzyme that produces hydrogen peroxide.","lupa|🐝|🧪"],
+["If your honey turns hard and cloudy, it's not spoiled. It just crystallized.","emoji|💎|spin"],
+["Warm the jar in hot water and it's good as new.","emoji|♨️|float"]
 ]},
-{"id":"012","tema":"cuerpo","titulo":"Por qué se te arrugan los dedos en el agua","descripcion":"No es que la piel absorbe agua: es tu sistema nervioso haciendo algo a propósito.","hashtags":["#cuerpohumano","#ciencia","#curiosidades","#sabiasque"],"escenas":[
-["Esas arrugas que te salen en los dedos después de un rato en el agua no son lo que pensás.","lupa|🖐️|💧"],
-["No es que la piel se hincha de agua. Es tu cerebro que da la orden.","emoji|🧠|latido"],
-["Tus nervios achican los vasos sanguíneos de la punta de los dedos.","camino|🧠|⚡|🖐️"],
-["La piel de arriba queda floja y se arruga, como una sábana sobre una cama más chica.","emoji|🛏️|pop"],
-["La prueba: a las personas con ciertos nervios de la mano dañados, no se les arrugan.","check|🖐️|no"],
-["Una teoría dice que sirve para agarrar mejor las cosas mojadas, como el dibujo de una cubierta.","par|🖐️|🛞|igual"],
-["En experimentos, la gente movió objetos mojados más rápido con los dedos arrugados.","reloj|12|% más rápido"],
-["O sea, tu cuerpo se pone cubiertas para lluvia solito.","emoji|🌧️|float"]
+{"id":"012","tema":"body","titulo":"Why Your Fingers Wrinkle In Water 🤔","descripcion":"It's not your skin soaking up water. It's your nervous system doing it on purpose.","hashtags":["#body","#science","#facts","#didyouknow"],"escenas":[
+["This is why your fingers get wrinkly after a long bath.","emoji|🖐️|pop"],
+["For years, people thought your skin was just soaking up water like a sponge.","check|🧽|no"],
+["But doctors noticed that people with damaged finger nerves don't get wrinkles.","lupa|🖐️|⚡"],
+["That's because the wrinkles are made by your nervous system.","emoji|🧠|latido"],
+["When your hands are wet, it squeezes the blood vessels under your skin.","emoji|🩸|temblor"],
+["The skin pulls inward and forms channels, like the tread on a tire.","par|🖐️|🛞|igual"],
+["Some studies suggest it helps you grip wet objects, like rocks in a river.","emoji|🪨|rebote"]
 ]},
-{"id":"013","tema":"espacio","titulo":"La luz del Sol que ves ya es del pasado","descripcion":"Cada vez que mirás el Sol, estás viendo cómo era hace 8 minutos.","hashtags":["#espacio","#ciencia","#sol","#curiosidades"],"escenas":[
-["El Sol que ves en el cielo no es el Sol de ahora. Es el de hace 8 minutos.","reloj|8|minutos"],
-["La luz viaja a casi 300.000 kilómetros por segundo.","numero|300.000|km por segundo|💡"],
-["Y aun así, tarda unos 8 minutos y 20 segundos en llegar desde el Sol hasta acá.","camino|☀️|💡|🌍"],
-["Si el Sol desapareciera ahora mismo, seguirías viéndolo brillar durante 8 minutos.","emoji|😶|zoom"],
-["Con las estrellas es peor: algunas luces que ves salieron hace miles de años.","grupo|⭐|16"],
-["Puede que alguna de esas estrellas ya ni exista, y vos sigas viendo su luz.","emoji|💫|fall"],
-["Mirar el cielo de noche es, literalmente, mirar el pasado.","texto|MIRÁS EL PASADO"],
-["Y si alguien te mira desde allá, ve la Tierra de hace siglos.","orbita|🌍|🔭"]
+{"id":"013","tema":"space","titulo":"The Sun You See Is 8 Minutes Old 😮","descripcion":"Every time you look at the Sun, you see how it looked eight minutes ago.","hashtags":["#space","#sun","#facts","#astronomy"],"escenas":[
+["The Sun you see in the sky isn't the Sun as it is right now.","emoji|☀️|latido"],
+["It's about 150 million kilometers away from Earth.","numero|150|million km|🌍"],
+["Even moving at the speed of light, its light takes about 8 minutes to reach you.","reloj|8|minutes"],
+["So you're always seeing the Sun as it was 8 minutes ago.","camino|☀️|💡|👀"],
+["If the Sun disappeared right now, you wouldn't notice for 8 minutes.","emoji|😶|zoom"],
+["And the stars at night are even worse. Some of that light left them thousands of years ago.","emoji|🌌|float"],
+["Looking at the sky is literally looking into the past.","texto|A WINDOW TO THE PAST"]
 ]},
-{"id":"014","tema":"inventos","titulo":"El chocolate derretido que inventó el microondas","descripcion":"Uno de los electrodomésticos más usados nació de un accidente en 1945.","hashtags":["#inventos","#historia","#curiosidades","#ciencia"],"escenas":[
-["El microondas se inventó porque a un ingeniero se le derritió un chocolate en el bolsillo.","par|🍫|🔥|flecha"],
-["Fue en 1945. Percy Spencer trabajaba con equipos de radar.","emoji|📡|spin"],
-["Un día, parado cerca de uno de esos equipos, sintió que algo se ablandaba en su bolsillo.","lupa|👖|🍫"],
-["Era su barra de chocolate, derretida sin que hubiera fuego cerca.","emoji|🫠|temblor"],
-["Curioso, probó con granos de maíz. Y se hicieron pochoclo.","grupo|🍿|12"],
-["Después probó con un huevo, que terminó explotándole cerca de la cara.","emoji|🥚|shake"],
-["El primer microondas medía casi dos metros y pesaba más de 300 kilos.","numero|300|kilos|🏋️"],
-["Hoy está en casi todas las cocinas. Gracias a un chocolate arruinado.","emoji|🍫|pop"]
+{"id":"014","tema":"inventions","titulo":"How A Melted Chocolate Bar Invented The Microwave 🍫","descripcion":"One of the most used appliances in the world was born from an accident in 1945.","hashtags":["#inventions","#history","#facts","#didyouknow"],"escenas":[
+["The microwave oven was invented because of a melted chocolate bar.","emoji|🍫|pop"],
+["In 1945, an engineer named Percy Spencer was working on radar equipment.","emoji|📡|float"],
+["He was standing next to a magnetron, a tube that makes microwaves.","lupa|📡|〰️"],
+["Then he noticed the chocolate bar in his pocket had melted.","emoji|🫠|temblor"],
+["So he tried popcorn kernels, and they started popping all over the lab.","grupo|🍿|9"],
+["Two years later, the first microwave oven went on sale. It was almost 6 feet tall.","escala|🍫|🍿|📦"],
+["Today it's in almost every kitchen, all thanks to a ruined snack.","emoji|🍲|rebote"]
 ]},
-{"id":"015","tema":"quepasaria","titulo":"¿Qué pasa si tomás agua de mar?","descripcion":"Rodeado de agua y muriendo de sed: por qué el agua salada te deshidrata.","hashtags":["#supervivencia","#cuerpohumano","#ciencia","#curiosidades"],"escenas":[
-["Si estás perdido en el mar y tenés sed, tomar agua salada es la peor idea.","alerta|🌊|No la tomes"],
-["El agua de mar es unas cuatro veces más salada que tu sangre.","numero|35|gramos de sal por litro|🧂"],
-["Tus riñones tienen que sacar toda esa sal, y para eso necesitan agua.","emoji|🫘|latido"],
-["El problema: para eliminarla, gastan más agua de la que tomaste.","par|💧|🧂|vs"],
-["Entonces, cuanto más tomás, más sed tenés. Es un círculo que te deshidrata.","emoji|🔄|spin"],
-["Te duele la cabeza, te confundís y el corazón empieza a fallar.","emoji|😵|temblor"],
-["Por eso los náufragos juntan agua de lluvia o usan el sol para evaporar el agua.","camino|☀️|🌊|💧"],
-["Agua por todos lados, y ni una gota para tomar. Literalmente.","emoji|🏝️|zoom"]
+{"id":"015","tema":"whatif","titulo":"What Happens If You Drink Seawater 😨","descripcion":"Surrounded by water and dying of thirst: why salt water dehydrates you.","hashtags":["#survival","#ocean","#body","#facts"],"escenas":[
+["This is what happens to your body if you drink seawater.","emoji|🌊|pop"],
+["Seawater is about 3.5 percent salt, much saltier than your blood.","numero|3.5%|salt|🧂"],
+["To get rid of that extra salt, your kidneys need to make urine.","lupa|🫘|💧"],
+["But your kidneys can't make urine as salty as seawater.","check|🫘|no"],
+["So to flush out the salt from one glass, you lose more water than you drank.","par|🥛|💧|vs"],
+["The more you drink, the thirstier and more dehydrated you get.","emoji|🥵|temblor"],
+["That's why castaways can die of thirst while surrounded by water.","emoji|🏝️|float"]
 ]},
-{"id":"016","tema":"animales","titulo":"Este bichito sobrevive en el espacio","descripcion":"El tardígrado aguanta el vacío, la radiación y temperaturas extremas.","hashtags":["#animales","#ciencia","#espacio","#curiosidades"],"escenas":[
-["Este animal mide medio milímetro y sobrevivió al vacío del espacio.","lupa|🔬|🐻"],
-["Se llama tardígrado, o oso de agua. Tiene ocho patas y camina como un osito.","grupo|🐾|8"],
-["En 2007 los mandaron al espacio, afuera de una nave, sin ninguna protección.","emoji|🚀|rebote"],
-["Muchos volvieron y siguieron vivos. Hasta tuvieron crías.","check|🐻|si"],
-["Su truco: se secan, se hacen una bolita y apagan casi todo su cuerpo.","emoji|⚪|zoom"],
-["Así aguantan cerca del cero absoluto y más de cien grados de calor.","termometro|150|°C"],
-["Pueden pasar años así. Con un poco de agua, se despiertan como si nada.","camino|⚪|💧|🐻"],
-["Viven en el musgo de tu vereda. Probablemente haya uno a pocos metros tuyo.","emoji|🌿|float"]
+{"id":"016","tema":"animals","titulo":"This Tiny Animal Survived Outer Space 🤯","descripcion":"The tardigrade can survive vacuum, radiation and extreme temperatures.","hashtags":["#animals","#science","#space","#facts"],"escenas":[
+["This animal is smaller than a grain of sand, and it survived outer space.","lupa|🐛|🔬"],
+["It's called a tardigrade, or water bear.","emoji|🐻|float"],
+["When conditions get bad, it dries itself out and curls into a tiny ball.","emoji|🟤|spin"],
+["In that state, its body almost completely stops.","texto|ALMOST ZERO"],
+["In 2007, scientists sent tardigrades into space, fully exposed.","emoji|🚀|rebote"],
+["Many of them came back, rehydrated, and some even had babies.","check|🐻|si"],
+["Radiation, freezing cold, no air. And this little guy just takes a nap.","emoji|😴|float"]
 ]}
 ]

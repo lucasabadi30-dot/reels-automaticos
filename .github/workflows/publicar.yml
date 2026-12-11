@@ -1,11 +1,13 @@
 name: Publicar reel
 
 # Argentina es UTC−3 todo el año. Los horarios usan el minuto 7 porque GitHub demora más
-# las corridas programadas en punto. 13:07 UTC = 10:07 AR · 18:07 UTC = 15:07 AR · 00:07 UTC = 21:07 AR.
+# las corridas programadas en punto. 5 por día: 09:07, 12:07, 15:07, 18:07 y 21:07 AR (UTC−3).
 on:
   schedule:
-    - cron: '7 13 * * *'
+    - cron: '7 12 * * *'
+    - cron: '7 15 * * *'
     - cron: '7 18 * * *'
+    - cron: '7 21 * * *'
     - cron: '7 0 * * *'
   workflow_dispatch:
     inputs:
@@ -93,13 +95,13 @@ jobs:
       - name: Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Caché de la voz (Piper)
+      - name: Caché de la voz (Kokoro)
         uses: actions/cache@v4
         with:
           path: |
             voces/*.onnx
-            voces/*.onnx.json
-          key: voz-es_AR-daniela-high
+            voces/*.bin
+          key: voz-kokoro-v1.0
 
       - name: Renderizar y publicar
         id: run

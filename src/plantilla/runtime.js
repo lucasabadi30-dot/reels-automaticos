@@ -16,23 +16,21 @@
   };
   const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-  const emo = (e, px) => { const x = el('div', 'emo', esc(e)); x.style.fontSize = px + 'px'; return x; };
+  const EMO = D.emojis || {};
+  // 3D emoji (Fluent, MIT) as an image; Noto Color Emoji font if there is no 3D version.
+  const emo = (e, px) => {
+    const f = EMO[String(e).replace(/\uFE0F/g, '')];
+    if (f) { const x = el('div', 'emo emo3d'); const img = document.createElement('img'); img.src = f; x.appendChild(img); x.style.width = x.style.height = px + 'px'; return x; }
+    const x = el('div', 'emo', esc(e)); x.style.fontSize = px * 0.86 + 'px'; return x;
+  };
   // Pseudoaleatorio determinístico (mulberry32) a partir de la semilla del guion.
   let s = D.semilla >>> 0;
   const rnd = () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 
-  // ---------- Fondo ----------
+  // ---------- Background: plain studio backdrop with a soft floor shadow ----------
   const fondo = document.getElementById('fondo');
-  fondo.style.background = `linear-gradient(165deg, ${P.bg1}, ${P.bg2})`;
-  const blobs = [P.acento, P.acento2, P.bg1].map((c, i) => {
-    const b = el('div', 'blob'); b.style.background = c; b.style.opacity = i === 2 ? '.8' : '.32'; fondo.appendChild(b);
-    return { b, x: rnd() * 700 - 200, y: rnd() * 1500, f: 0.15 + rnd() * 0.2, ph: rnd() * 6 };
-  });
-  const parts = Array.from({ length: 26 }, () => {
-    const p = el('div', 'part'); const sz = 4 + rnd() * 10; p.style.width = p.style.height = sz + 'px';
-    p.style.opacity = String(0.08 + rnd() * 0.25); fondo.appendChild(p);
-    return { p, x: rnd() * 1080, y: rnd() * 1920, v: 20 + rnd() * 60, w: rnd() * 6 };
-  });
+  fondo.style.background = `radial-gradient(ellipse 120% 80% at 50% 40%, ${P.bg1} 0%, ${P.bg2} 100%)`;
+  const piso = el('div'); piso.id = 'piso'; fondo.appendChild(piso);
   fondo.appendChild(el('div', '', '')).id = 'vineta';
 
   // ---------- Escenas ----------
@@ -40,14 +38,14 @@
   const fmtNum = (txt) => {
     const m = /^([^\d-]*)(-?[\d.,]+)(.*)$/.exec(txt);
     if (!m) return null;
-    const crudo = m[2].replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.');
+    const crudo = m[2].replace(/,/g, '');
     const valor = Number(crudo);
     if (!Number.isFinite(valor)) return null;
     const dec = (crudo.split('.')[1] || '').length;
-    const agrupar = /\d\.\d{3}/.test(m[2]) || Math.abs(valor) >= 10000; // los años (1096) van sin punto
-    return { pre: m[1], post: m[3], valor, f: (v) => v.toLocaleString('es-AR', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: agrupar }) };
+    const agrupar = /\d,\d{3}/.test(m[2]) || Math.abs(valor) >= 10000; // years (1096) stay without a comma
+    return { pre: m[1], post: m[3], valor, f: (v) => v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: agrupar }) };
   };
-  const arrowSvg = (w) => `<svg width="${w}" height="90" viewBox="0 0 ${w} 90"><path d="M8 45 H${w - 50}" stroke="${P.acento}" stroke-width="22" stroke-linecap="round"/><path d="M${w - 70} 12 L${w - 10} 45 L${w - 70} 78" fill="none" stroke="${P.acento}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const arrowSvg = (w) => `<svg width="${w}" height="90" viewBox="0 0 ${w} 90"><path d="M8 45 H${w - 50}" stroke="#fff" stroke-width="22" stroke-linecap="round"/><path d="M${w - 70} 12 L${w - 10} 45 L${w - 70} 78" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
   const TIPOS = {
     emoji([e, anim = 'pop']) {
@@ -69,7 +67,7 @@
       const f = el('div', 'fila'); const A = emo(a, 360), B = emo(b, 360);
       let M;
       if (modo === 'flecha') { M = el('div', '', arrowSvg(220)); }
-      else { M = el('div', 'chapa', modo === 'vs' ? 'VS' : modo === 'igual' ? '=' : '+'); M.style.background = P.acento; }
+      else { M = el('div', 'chapa', modo === 'vs' ? 'VS' : modo === 'igual' ? '=' : '+'); M.style.background = '#fff'; M.style.color = P.tinta; }
       f.append(A, M, B);
       return { el: f, up(lt) {
         const ia = ease(lt / 0.4), ib = ease((lt - 0.3) / 0.4), im = back((lt - 0.55) / 0.35);
@@ -84,7 +82,7 @@
       const c = el('div', 'col'); let E;
       if (e) { E = emo(e, 230); c.appendChild(E); }
       const n = el('div', 'num sombra'); n.style.color = '#fff'; c.appendChild(n);
-      const u = el('div', 'unidad', esc(unidad)); u.style.color = P.acento; c.appendChild(u);
+      const u = el('div', 'unidad', esc(unidad)); u.style.color = '#fff'; c.appendChild(u);
       const nf = fmtNum(valor);
       return { el: c, up(lt, d) {
         const k = ease(lt / Math.min(1.3, d * 0.55));
@@ -155,7 +153,7 @@
       const ticks = Array.from({ length: 12 }, (_, i) => `<line x1="250" y1="40" x2="250" y2="${i % 3 ? 70 : 90}" stroke="#222" stroke-width="${i % 3 ? 8 : 14}" stroke-linecap="round" transform="rotate(${i * 30} 250 250)"/>`).join('');
       const svg = el('div', '', `<svg width="500" height="500" viewBox="0 0 500 500"><circle cx="250" cy="250" r="232" fill="#fff" stroke="${P.acento}" stroke-width="22"/>${ticks}<line id="hh" x1="250" y1="250" x2="250" y2="135" stroke="#111" stroke-width="20" stroke-linecap="round"/><line id="mm" x1="250" y1="250" x2="250" y2="70" stroke="${P.acento2}" stroke-width="13" stroke-linecap="round"/><circle cx="250" cy="250" r="18" fill="#111"/></svg>`);
       const n = el('div', 'num sombra', esc(cant)); n.style.fontSize = '170px';
-      const u = el('div', 'unidad', esc(unidad)); u.style.color = P.acento;
+      const u = el('div', 'unidad', esc(unidad)); u.style.color = '#fff';
       c.append(svg, n, u);
       const hh = svg.querySelector('#hh'), mm = svg.querySelector('#mm');
       return { el: c, up(lt) {
@@ -218,7 +216,7 @@
       const bulbo = el('div'); bulbo.style.cssText = 'position:absolute;left:0;bottom:0;width:200px;height:200px;border-radius:50%;border:10px solid #fff;box-sizing:border-box';
       t.append(tubo, bulbo);
       const c = el('div', 'col'); const n = el('div', 'num sombra'); n.style.fontSize = '210px';
-      const u = el('div', 'unidad', esc(unidad)); u.style.color = P.acento; c.append(n, u);
+      const u = el('div', 'unidad', esc(unidad)); u.style.color = '#fff'; c.append(n, u);
       f.append(t, c);
       const nf = fmtNum(valor); const v = nf ? nf.valor : 0;
       const nivel = clamp((v + 50) / 150, 0.05, 1);
@@ -253,21 +251,15 @@
     return { ...e, cont, up: r.up };
   });
 
-  // ---------- Título (primeros segundos) y subtítulos ----------
-  const titulo = document.getElementById('titulo');
-  titulo.textContent = D.titulo; titulo.style.background = P.acento;
+  // ---------- Captions: small white words, 3 at a time, no highlight ----------
   const subs = document.getElementById('subs');
   const marca = document.getElementById('marca'); marca.textContent = D.marca || '';
-  const mayus = D.estiloSubs === 'mayus';
-  let chunkActual = -1, spans = [];
+  let chunkActual = -1;
 
   window.__frame = (t) => {
-    for (const b of blobs) b.b.style.transform = `translate(${b.x + Math.sin(t * b.f + b.ph) * 160}px,${b.y + Math.cos(t * b.f * 0.8 + b.ph) * 200}px)`;
-    for (const p of parts) p.p.style.transform = `translate(${p.x + Math.sin(t + p.w) * 20}px,${((p.y - t * p.v) % 1920 + 1920) % 1920}px)`;
-
     let golpe = 0;
     for (const e of escenas) if (t >= e.ini) golpe = Math.max(golpe, Math.exp(-(t - e.ini) * 7));
-    camara.style.transform = `scale(${1 + 0.055 * golpe + 0.012 * Math.sin(t * 0.7)}) rotate(${golpe * 0.8}deg)`;
+    camara.style.transform = `scale(${1.0 + 0.06 * golpe + 0.03 * ((t % 6) / 6)}) translateY(${Math.sin(t * 0.5) * 6}px)`;
 
     for (const e of escenas) {
       const lt = t - e.ini, dur = e.fin - e.ini;
@@ -279,22 +271,13 @@
       e.up(Math.max(0, lt), dur);
     }
 
-    const finTitulo = D.escenas[0].fin;
-    titulo.style.opacity = String(clamp(t / 0.15) * (1 - clamp((t - finTitulo + 0.25) / 0.25)));
-    titulo.style.transform = `scale(${back(t / 0.4)})`;
-
     let c = -1;
     for (let i = 0; i < D.chunks.length; i++) if (t >= D.chunks[i].ini && t < D.chunks[i].fin) c = i;
     if (c !== chunkActual) {
-      chunkActual = c; subs.innerHTML = '';
-      spans = c < 0 ? [] : D.chunks[c].palabras.map((p) => { const s = el('span', 'pal', esc(mayus ? p.txt.toUpperCase() : p.txt)); subs.appendChild(s); return { s, p }; });
+      chunkActual = c;
+      subs.textContent = c < 0 ? '' : D.chunks[c].palabras.map((p) => p.txt).join(' ');
     }
-    if (c >= 0) {
-      const k = clamp((t - D.chunks[c].ini) / 0.12);
-      subs.style.transform = `scale(${0.82 + 0.18 * back(k)})`;
-      let activa = -1; spans.forEach((x, i) => { if (t >= x.p.ini) activa = i; });
-      spans.forEach((x, i) => { x.s.style.color = i === activa ? P.acento : '#fff'; x.s.style.transform = i === activa ? 'scale(1.05)' : 'none'; });
-    }
+    subs.style.opacity = c < 0 ? '0' : String(clamp((t - D.chunks[c].ini) / 0.06));
   };
   window.__frame(0);
 })();

@@ -2,6 +2,7 @@ node_modules/
 salida/
 voces/*.onnx
 voces/*.onnx.json
+voces/*.bin
 .venv/
 venv/
 *.log

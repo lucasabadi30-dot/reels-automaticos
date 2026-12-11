@@ -25,7 +25,7 @@ export async function subirShort(mp4, { titulo, descripcion, tags = [], categori
   const token = await accessToken(env);
   const { size } = await stat(mp4);
   const meta = {
-    snippet: { title: titulo.slice(0, 100), description: descripcion.slice(0, 4900), tags: tags.slice(0, 15), categoryId: categoria, defaultLanguage: 'es', defaultAudioLanguage: 'es' },
+    snippet: { title: titulo.slice(0, 100), description: descripcion.slice(0, 4900), tags: tags.slice(0, 15), categoryId: categoria, defaultLanguage: 'en', defaultAudioLanguage: 'en' },
     status: { privacyStatus: privacidad, selfDeclaredMadeForKids: false, embeddable: true },
   };
   const ini = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
