@@ -1,0 +1,162 @@
+[
+{"id":"065","tema":"cuerpo","titulo":"Por qué se te pone la piel de gallina","descripcion":"Es un reflejo que heredamos de cuando nuestros antepasados tenían mucho más pelo.","hashtags":["#cuerpohumano","#evolucion","#curiosidades","#sabiasque"],"escenas":[
+["La piel de gallina es un resto de cuando nuestros antepasados estaban cubiertos de pelo.","emoji|🦍|pop"],
+["Cada pelito de tu cuerpo tiene un músculo diminuto pegado en la base.","lupa|🫲|💪"],
+["Con frío o con miedo, esos músculos se contraen y paran el pelo.","emoji|🥶|temblor"],
+["En un animal peludo, el pelo parado atrapa aire caliente, como un abrigo.","par|🐱|🧥|igual"],
+["Y además lo hace ver más grande, para asustar a quien lo amenaza.","emoji|🙀|zoom"],
+["A nosotros ya no nos sirve para nada: tenemos muy poco pelo.","check|🧑|no"],
+["Pero el reflejo quedó. Y hasta se activa con una canción que te emociona.","emoji|🎵|float"],
+["O sea que cuando una canción te pone la piel de gallina, tu cuerpo intenta inflarse para asustar a alguien.","emoji|😆|rebote"]
+]},
+{"id":"066","tema":"animales","titulo":"La jirafa tiene las mismas vértebras del cuello que vos","descripcion":"Siete vértebras, igual que vos. Solo que cada una mide como una regla.","hashtags":["#animales","#jirafas","#naturaleza","#curiosidades"],"escenas":[
+["Tu cuello y el de una jirafa tienen la misma cantidad de huesos.","par|🧑|🦒|igual"],
+["Los dos tenemos siete vértebras cervicales.","numero|7|vértebras|🦴"],
+["La diferencia es que cada vértebra de la jirafa puede medir unos veinticinco centímetros.","escala|🦴|📏"],
+["Su corazón tiene que bombear con muchísima fuerza para que la sangre llegue a la cabeza.","emoji|❤️|latido"],
+["Y en libertad duerme muy poco: a veces menos de una hora por día, en siestas cortitas.","reloj|1|hora de sueño"],
+["Dormir mucho tiempo en el suelo es peligroso cuando hay leones cerca.","alerta|🦁|Peligro"],
+["Su lengua es oscura y mide cerca de medio metro.","lupa|🦒|👅"],
+["La usa para arrancar hojas entre espinas sin lastimarse.","emoji|🌿|float"]
+]},
+{"id":"067","tema":"historia","titulo":"El primer bug informático fue un bicho de verdad","descripcion":"En 1947, una polilla trabada en una computadora quedó pegada en el cuaderno de registros.","hashtags":["#historia","#tecnologia","#programacion","#curiosidades"],"escenas":[
+["El primer bug de computadora de la historia fue un bicho real.","emoji|🦋|float"],
+["En 1947, una de las primeras computadoras dejó de funcionar en una universidad de Estados Unidos.","emoji|🖥️|temblor"],
+["Era enorme: ocupaba una habitación entera.","escala|🖥️|🏠"],
+["Los técnicos la revisaron por dentro, buscando la falla.","lupa|🖥️|🔍"],
+["Encontraron una polilla trabada entre las piezas.","emoji|🦋|shake"],
+["La sacaron y la pegaron con cinta en el cuaderno, con una nota: primer caso real de bicho encontrado.","emoji|📓|pop"],
+["La palabra bug ya se usaba para fallas. Pero desde ahí quedó para siempre en la informática.","texto|BUG = BICHO"],
+["Ese cuaderno, con la polilla pegada, todavía se guarda en un museo.","emoji|🏛️|zoom"]
+]},
+{"id":"068","tema":"supervivencia","titulo":"Si te pica una medusa, NO te hagan pis","descripcion":"El remedio de las películas no sirve y puede empeorar la picadura.","hashtags":["#playa","#primerosauxilios","#mitos","#verano"],"escenas":[
+["Si te pica una medusa, que nadie te haga pis encima. No sirve.","check|🚽|no"],
+["La orina puede hacer que los aguijones que quedaron en la piel suelten más veneno.","lupa|🪼|💉"],
+["Lo primero es salir del agua y no frotarte la zona.","alerta|✋|No frotes"],
+["Enjuagate con agua de mar, no con agua dulce.","par|🌊|🚰|vs"],
+["Sacá los restos de tentáculos con una pinza o con guantes, nunca con la mano.","emoji|🧤|pop"],
+["Para algunas especies, el vinagre ayuda. Y el agua caliente, que no queme, alivia el dolor.","termometro|42|°C"],
+["Si te cuesta respirar o te sentís mal, andá a la guardia ya.","camino|🪼|🚑|🏥"],
+["Mandáselo a quien te acompaña a la playa este verano.","emoji|🏖️|zoom"]
+]},
+{"id":"069","tema":"ciencia","titulo":"Hay más árboles en la Tierra que estrellas en la galaxia","descripcion":"Unos tres billones de árboles contra unos cientos de miles de millones de estrellas.","hashtags":["#naturaleza","#espacio","#arboles","#curiosidades"],"escenas":[
+["En la Tierra hay más árboles que estrellas en toda nuestra galaxia.","par|🌳|⭐|vs"],
+["Un estudio de 2015 contó, con satélites y mediciones, unos tres billones de árboles.","numero|3.000.000.000.000|árboles|🌳"],
+["La Vía Láctea tiene entre cien mil y cuatrocientos mil millones de estrellas.","numero|400.000.000.000|estrellas|⭐"],
+["O sea que los árboles ganan por varias veces.","grupo|🌳|24"],
+["Toca a casi cuatrocientos árboles por cada persona del planeta.","numero|400|árboles por persona|🧑"],
+["Pero cada año se pierden miles de millones de árboles.","emoji|🪓|shake"],
+["Desde que empezó la agricultura, la cantidad de árboles se redujo casi a la mitad.","barra|46|menos árboles|📉"],
+["Así que sí, son más que las estrellas. Pero no para siempre.","emoji|🌍|float"]
+]},
+{"id":"070","tema":"inventos","titulo":"El pegamento fallido que terminó en todas las oficinas","descripcion":"Un adhesivo que pegaba poco parecía un fracaso. Años después fue un éxito mundial.","hashtags":["#inventos","#historia","#curiosidades","#emprendedores"],"escenas":[
+["Estos papelitos que se pegan y se despegan nacieron de un error.","emoji|🟨|rebote"],
+["En 1968, un químico intentaba crear un pegamento súper fuerte.","emoji|🧪|pop"],
+["Le salió todo lo contrario: uno que pegaba poquito y se despegaba sin dejar marca.","check|🧴|no"],
+["Durante años nadie supo para qué podía servir.","reloj|6|años en un cajón"],
+["Hasta que un compañero, que cantaba en un coro, tuvo un problema.","emoji|🎶|float"],
+["Los señaladores de papel se le caían del libro de canciones todo el tiempo.","emoji|📖|shake"],
+["Les puso un poco de ese pegamento fallido y funcionaron perfecto.","camino|🧴|📄|📖"],
+["Hoy se venden miles de millones por año. Un fracaso, bien mirado, puede ser un invento.","grupo|🟨|20"]
+]},
+{"id":"071","tema":"quepasaria","titulo":"¿Qué pasa si la Tierra deja de girar de golpe?","descripcion":"Todo lo que no esté atornillado al suelo seguiría viajando a cientos de kilómetros por hora.","hashtags":["#ciencia","#tierra","#quepasaria","#fisica"],"escenas":[
+["Si la Tierra dejara de girar de golpe, vos seguirías moviéndote. A toda velocidad.","emoji|🌍|spin"],
+["En el ecuador, la superficie gira a unos mil seiscientos setenta kilómetros por hora.","numero|1.670|km/h|💨"],
+["El suelo frenaría, pero el aire, el agua y vos, no.","par|🌍|🧑|vs"],
+["Habría vientos más fuertes que cualquier huracán de la historia.","emoji|🌪️|temblor"],
+["Los océanos se moverían hacia los polos y cambiaría el mapa entero.","camino|🌊|➡️|🧊"],
+["Y un día duraría un año: seis meses de sol y seis meses de noche.","par|☀️|🌙|mas"],
+["La buena noticia: no hay nada que pueda frenar la Tierra de golpe.","check|🌍|si"],
+["Está frenando, sí, pero tan despacito que el día se alarga apenas milésimas de segundo por siglo.","reloj|2|milisegundos"]
+]},
+{"id":"072","tema":"animales","titulo":"Tu perro huele en 3D","descripcion":"Su nariz tiene cientos de millones de receptores y puede detectar hasta algunas enfermedades.","hashtags":["#perros","#animales","#mascotas","#curiosidades"],"escenas":[
+["La nariz de tu perro es miles de veces más sensible que la tuya.","emoji|🐶|zoom"],
+["Vos tenés alrededor de seis millones de receptores de olor. Él, cientos de millones.","par|👃|🐶|vs"],
+["Cada fosa nasal huele por separado, así sabe de qué lado viene el olor.","lupa|🐽|↔️"],
+["Y mientras respira, una parte del aire va directo a una zona especial solo para oler.","camino|💨|👃|🧠"],
+["Puede oler lo que pasó hace horas en una vereda, como si leyera un diario.","emoji|📰|pop"],
+["Hay perros entrenados para detectar algunas enfermedades por el olor.","emoji|🩺|latido"],
+["Y el dibujo de su nariz es único, como nuestras huellas digitales.","lupa|🐶|☝️"],
+["Así que cuando olfatea todo en el paseo, no está perdiendo el tiempo: está leyendo las noticias.","emoji|🐕|rebote"]
+]},
+{"id":"073","tema":"historia","titulo":"El emperador que cobraba impuesto al pis","descripcion":"En la antigua Roma, la orina era un negocio. Y un emperador le puso impuesto.","hashtags":["#historia","#roma","#curiosidades","#raro"],"escenas":[
+["En la antigua Roma, el pis era un negocio. Tanto que tenía impuesto.","emoji|🏛️|pop"],
+["La orina guardada se convierte en amoníaco, que sirve para limpiar.","lupa|🫙|🧪"],
+["Las lavanderías romanas la usaban para sacar la grasa y las manchas de la ropa.","emoji|👕|spin"],
+["Había recipientes en la calle donde la gente dejaba su pis para que lo juntaran.","grupo|🏺|9"],
+["El emperador Vespasiano vio el negocio y le cobró un impuesto.","emoji|👑|zoom"],
+["Su hijo le dijo que era un asco. Él le hizo oler una moneda y le respondió que no olía.","par|🪙|👃|vs"],
+["De ahí viene una frase en latín que todavía se usa: el dinero no tiene olor.","texto|EL DINERO NO HUELE"],
+["Y en Italia, a los baños públicos durante siglos los llamaron vespasianos.","emoji|🚻|rebote"]
+]},
+{"id":"074","tema":"cuerpo","titulo":"Despertarte y no poder moverte: qué es","descripcion":"La parálisis del sueño asusta, pero tiene una explicación bastante simple.","hashtags":["#sueño","#cerebro","#cuerpohumano","#curiosidades"],"escenas":[
+["Te despertás, tenés los ojos abiertos y no podés mover ni un dedo. ¿Te pasó?","emoji|😨|temblor"],
+["Se llama parálisis del sueño, y le pasa a muchísima gente alguna vez.","texto|PARÁLISIS DEL SUEÑO"],
+["Cuando soñás, tu cerebro apaga casi todos tus músculos a propósito.","lupa|🧠|🔌"],
+["Así no te levantás a actuar tus sueños, como pelear o correr dormido.","emoji|🏃|float"],
+["A veces tu mente se despierta antes de que se termine ese apagado.","par|🧠|💤|vs"],
+["Por eso estás consciente, pero tu cuerpo sigue en modo sueño.","emoji|🛌|zoom"],
+["Mucha gente siente una presencia en la habitación. Es tu cerebro mezclando sueño y realidad.","emoji|👤|float"],
+["Dura de segundos a un par de minutos, y no es peligrosa. Tratá de mover un dedo del pie.","reloj|1|minuto"]
+]},
+{"id":"075","tema":"ciencia","titulo":"En el espacio nadie te escucha gritar","descripcion":"El sonido necesita algo que vibre. En el vacío no hay nada.","hashtags":["#espacio","#ciencia","#fisica","#curiosidades"],"escenas":[
+["Si gritaras en el espacio, nadie te escucharía. Ni a un metro.","emoji|😱|shake"],
+["El sonido es una vibración que viaja empujando partículas, como en una fila de dominó.","camino|🗣️|〰️|👂"],
+["En el aire, esas partículas son las moléculas que lo forman.","lupa|💨|⚛️"],
+["Pero en el espacio casi no hay nada: es vacío.","emoji|🌌|float"],
+["Sin nada que vibre, el sonido no tiene por dónde viajar.","check|🔊|no"],
+["Por eso las explosiones de las películas espaciales, en realidad, serían silenciosas.","emoji|💥|zoom"],
+["Los astronautas se hablan por radio, que usa ondas que sí viajan por el vacío.","emoji|📻|pop"],
+["Y si tocás los cascos entre sí, el sonido pasa por el contacto y te escucha.","par|🧑‍🚀|🧑‍🚀|mas"]
+]},
+{"id":"076","tema":"supervivencia","titulo":"Si te pica una abeja, apurate con esto","descripcion":"El aguijón sigue largando veneno después de la picadura. Lo importante es sacarlo rápido.","hashtags":["#primerosauxilios","#abejas","#tips","#verano"],"escenas":[
+["Si te pica una abeja, el reloj empieza a correr.","reloj|30|segundos"],
+["La abeja deja el aguijón clavado, con una bolsita de veneno pegada.","lupa|🐝|💉"],
+["Y esa bolsita sigue bombeando veneno durante unos segundos.","emoji|💉|latido"],
+["Lo más importante es sacarlo rápido, de cualquier forma: con la uña o con una tarjeta.","emoji|💳|pop"],
+["Después lavá la zona y poné frío para bajar la hinchazón.","par|🧼|🧊|mas"],
+["Si te cuesta respirar, se te hincha la cara o te mareás, es una urgencia.","alerta|🫁|Andá a la guardia"],
+["Dato triste: la abeja muere después de picar, porque el aguijón le queda enganchado.","emoji|🐝|fall"],
+["Las avispas, en cambio, pueden picar varias veces. Ojo con esas.","grupo|🐝|5"]
+]},
+{"id":"077","tema":"espacio","titulo":"La Luna se está escapando","descripcion":"Cada año se aleja unos 4 centímetros de la Tierra. Lo medimos con láser.","hashtags":["#luna","#espacio","#ciencia","#curiosidades"],"escenas":[
+["La Luna se está alejando de la Tierra. Un poquito cada año.","orbita|🌍|🌕"],
+["Se va casi cuatro centímetros por año. Más o menos lo que te crecen las uñas.","numero|3,8|centímetros por año|💅"],
+["¿Cómo lo sabemos? Los astronautas dejaron espejos especiales en la Luna.","emoji|🪞|pop"],
+["Desde la Tierra les disparan un láser y miden cuánto tarda en volver la luz.","camino|🔦|🌕|🪞"],
+["La culpa la tienen las mareas, que funcionan como un freno entre los dos.","emoji|🌊|float"],
+["Por eso los días en la Tierra se van alargando, muy de a poco.","reloj|24|horas y un poquito"],
+["Hace cientos de millones de años, un día duraba bastante menos que ahora.","emoji|🦖|rebote"],
+["Disfrutala mientras tanto. Igual, se va a quedar muchísimo tiempo más.","emoji|🌕|zoom"]
+]},
+{"id":"078","tema":"inventos","titulo":"Por qué el teclado no está en orden alfabético","descripcion":"El teclado QWERTY viene de las máquinas de escribir del siglo XIX.","hashtags":["#tecnologia","#historia","#inventos","#curiosidades"],"escenas":[
+["¿Por qué las letras del teclado están así de desordenadas?","texto|Q W E R T Y"],
+["La culpa es de las máquinas de escribir de hace ciento cincuenta años.","emoji|⌨️|pop"],
+["Cada letra estaba en una varilla de metal que golpeaba el papel.","lupa|⌨️|🔩"],
+["Si escribías rápido letras que estaban juntas, las varillas se trababan.","alerta|🔩|Trabado"],
+["La explicación más aceptada es que separaron las combinaciones más comunes.","par|🔠|↔️|mas"],
+["Hoy no hay varillas, pero ya todos aprendimos así, y nadie quiere cambiar.","emoji|🤷|float"],
+["Un dato: en inglés, la palabra máquina de escribir se escribe solo con la fila de arriba.","texto|TYPEWRITER"],
+["Probá en tu teclado. Es real.","emoji|💻|zoom"]
+]},
+{"id":"079","tema":"quepasaria","titulo":"Comiste algo muy picante: no tomes agua","descripcion":"El picante engaña a tu cerebro. Y el agua solo lo desparrama.","hashtags":["#comida","#ciencia","#picante","#tips"],"escenas":[
+["Si comés algo muy picante, el agua no te va a salvar.","check|💧|no"],
+["El picante viene de una sustancia llamada capsaicina.","lupa|🌶️|⚛️"],
+["Se pega a los mismos sensores de tu boca que detectan el calor.","emoji|🔥|shake"],
+["Tu cerebro cree, literalmente, que tu boca se está quemando.","emoji|🥵|temblor"],
+["La capsaicina no se mezcla con el agua: tomar agua solo la desparrama más.","par|💧|🌶️|vs"],
+["Lo que funciona es la leche, porque tiene proteínas y grasa que la atrapan y la arrastran.","check|🥛|si"],
+["Un poco de pan o de arroz también ayuda a limpiar la boca.","par|🍞|🍚|mas"],
+["Y no hay daño real: tu boca no se está quemando, solo está engañada.","emoji|😮‍💨|float"]
+]},
+{"id":"080","tema":"animales","titulo":"El animal más grande que existió jamás","descripcion":"La ballena azul supera en tamaño a cualquier dinosaurio conocido.","hashtags":["#ballenas","#animales","#mar","#curiosidades"],"escenas":[
+["Este es el animal más grande que existió en toda la historia de la Tierra.","emoji|🐋|float"],
+["La ballena azul mide hasta unos treinta metros y pesa más que cualquier dinosaurio conocido.","escala|🦖|🐋"],
+["Su corazón pesa cerca de ciento ochenta kilos.","numero|180|kilos|❤️"],
+["Y su lengua sola puede pesar tanto como un elefante.","par|👅|🐘|igual"],
+["Cuando bucea, su corazón puede bajar a solo dos latidos por minuto.","reloj|2|latidos por minuto"],
+["Y aun así, come casi solo unos bichitos diminutos llamados krill.","escala|🦐|🐋"],
+["Puede tragarse varias toneladas de krill en un solo día.","numero|4|toneladas por día|🦐"],
+["El gigante más grande de la historia se alimenta de lo más chiquito del mar.","emoji|🐳|zoom"]
+]}
+]

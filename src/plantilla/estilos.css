@@ -1,0 +1,21 @@
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+body { position: relative; font-family: 'Montserrat', sans-serif; color: #fff; }
+#fondo { position: absolute; inset: 0; overflow: hidden; }
+.blob { position: absolute; width: 760px; height: 760px; border-radius: 50%; filter: blur(90px); opacity: .55; }
+.part { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff; }
+#vineta { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+#camara { position: absolute; inset: 0; transform-origin: 50% 38%; }
+.escena { position: absolute; left: 0; right: 0; top: 270px; height: 1000px; display: flex; align-items: center; justify-content: center; }
+.emo { font-family: 'Emoji'; line-height: 1; display: inline-block; filter: drop-shadow(0 28px 36px rgba(0,0,0,.45)); }
+.col { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; }
+.fila { display: flex; align-items: center; justify-content: center; gap: 40px; }
+.num { font-weight: 900; font-size: 250px; line-height: 1; letter-spacing: -.02em; }
+.unidad { font-weight: 800; font-size: 76px; text-transform: uppercase; letter-spacing: .04em; text-align: center; max-width: 960px; }
+.etiqueta { font-weight: 800; font-size: 66px; text-transform: uppercase; text-align: center; max-width: 940px; }
+.chapa { font-weight: 900; font-size: 92px; border-radius: 999px; padding: 8px 46px; color: #111; }
+.sombra { text-shadow: 0 10px 0 rgba(0,0,0,.35), 0 0 40px rgba(0,0,0,.35); }
+#tituloCaja { position: absolute; left: 60px; right: 60px; top: 110px; display: flex; justify-content: center; }
+#titulo { font-weight: 900; font-size: 64px; line-height: 1.12; color: #111; padding: 22px 36px; border-radius: 22px; text-align: center; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+#subs { position: absolute; left: 50px; right: 50px; top: 1330px; text-align: center; font-weight: 900; font-size: 92px; line-height: 1.14; }
+#subs .pal { display: inline-block; margin: 0 .2em; color: #fff; -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 0 12px 24px rgba(0,0,0,.5); }
+#marca { position: absolute; left: 0; right: 0; top: 1790px; text-align: center; font-weight: 700; font-size: 38px; opacity: .6; letter-spacing: .08em; }

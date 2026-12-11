@@ -1,0 +1,20 @@
+name: Validar guiones
+
+on:
+  push:
+    paths: ['guiones/**', 'src/guiones.mjs', 'scripts/validar.mjs']
+  pull_request:
+    paths: ['guiones/**']
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validar.mjs

@@ -1,0 +1,162 @@
+[
+{"id":"017","tema":"cuerpo","titulo":"Naciste con casi 100 huesos más que ahora","descripcion":"Un bebé tiene alrededor de 300 huesos. Un adulto, 206. ¿Adónde se fueron?","hashtags":["#cuerpohumano","#curiosidades","#sabiasque","#huesos"],"escenas":[
+["Cuando naciste, tenías casi 100 huesos más que ahora.","numero|300|huesos al nacer|👶"],
+["Un bebé tiene alrededor de 300. Un adulto, 206.","par|👶|🧑|flecha"],
+["No se pierden: se van soldando entre sí mientras crecés.","camino|🦴|🦴|🔗"],
+["El cráneo de un bebé, por ejemplo, son varias placas separadas.","lupa|👶|🧩"],
+["Por eso tiene esa parte blandita en la cabeza: ahí los huesos todavía no se unieron.","emoji|🫶|latido"],
+["Esas placas flexibles dejan que la cabeza pase por el parto sin romperse.","emoji|🧠|zoom"],
+["Y un dato más: más de la mitad de tus huesos están en tus manos y tus pies.","grupo|🖐️|4"],
+["Así que sí: técnicamente, de grande tenés menos huesos que de bebé.","numero|206|huesos hoy|🦴"]
+]},
+{"id":"018","tema":"animales","titulo":"El animal que pega como una bala","descripcion":"El camarón mantis tiene el golpe más rápido del reino animal.","hashtags":["#animales","#mar","#curiosidades","#naturaleza"],"escenas":[
+["Este bicho de pocos centímetros puede romper el vidrio de un acuario de una piña.","emoji|🦐|shake"],
+["Es el camarón mantis, y tiene uno de los golpes más rápidos de la naturaleza.","texto|EL GOLPE MÁS RÁPIDO"],
+["Su brazo acelera tan rápido como una bala chica al salir del arma.","par|🦐|💨|igual"],
+["El golpe es tan veloz que hace hervir el agua por un instante y forma una burbuja.","lupa|🌊|🫧"],
+["Cuando esa burbuja revienta, larga calor y hasta un destello de luz.","emoji|✨|zoom"],
+["Así que si falla la piña, la burbuja le pega igual a su presa.","emoji|🦀|temblor"],
+["Y sus ojos detectan muchos más tipos de color que los nuestros.","par|👁️|🦐|vs"],
+["Nosotros tenemos tres tipos de receptores de color. Él tiene entre doce y dieciséis.","numero|16|receptores de color|🌈"]
+]},
+{"id":"019","tema":"historia","titulo":"La ola gigante de melaza que arrasó una ciudad","descripcion":"En 1919, en Boston, explotó un tanque de melaza y creó una ola de varios metros.","hashtags":["#historia","#curiosidades","#sabiasque","#raro"],"escenas":[
+["En 1919, una ola de melaza arrasó un barrio entero de Boston.","emoji|🌊|zoom"],
+["La melaza es un jarabe espeso y dulce que sale de la caña de azúcar.","emoji|🍯|float"],
+["Un tanque con más de ocho millones de litros reventó de golpe.","numero|8.000.000|litros|🛢️"],
+["La ola llegó a tener hasta siete metros de alto.","escala|🧍|🏠|🌊"],
+["Y avanzaba a más de cincuenta kilómetros por hora.","numero|50|km/h|💨"],
+["Arrastró carros, aplastó casas y hasta movió las vías del tren.","grupo|🏚️|6"],
+["Lo peor: a la gente atrapada le costaba moverse, como moscas en almíbar.","alerta|🪰|Atrapados"],
+["Murieron veintiuna personas. Y dicen que el barrio olió a dulce durante años.","emoji|👃|temblor"]
+]},
+{"id":"020","tema":"supervivencia","titulo":"Por qué el auto te protege de un rayo (y no son las gomas)","descripcion":"Todos creen que son los neumáticos. La razón real es otra.","hashtags":["#supervivencia","#ciencia","#tormenta","#mitos"],"escenas":[
+["Si te agarra una tormenta eléctrica, el auto es uno de los lugares más seguros.","emoji|🚗|pop"],
+["Pero no por las gomas, como cree casi todo el mundo.","check|🛞|no"],
+["Un rayo atraviesa kilómetros de aire. Unos centímetros de goma no lo frenan.","par|⚡|🛞|vs"],
+["Lo que te salva es la carrocería de metal.","lupa|🚗|🔩"],
+["La electricidad corre por afuera del metal y baja al suelo, rodeándote sin tocarte.","camino|⚡|🚗|🌍"],
+["Por eso un descapotable o un auto de fibra no sirven igual.","alerta|🏎️|No protege"],
+["Y si estás afuera, nunca te refugies debajo de un árbol solo.","emoji|🌳|shake"],
+["Regla fácil: si escuchás el trueno, el rayo te puede alcanzar. Metete adentro.","emoji|🏠|rebote"]
+]},
+{"id":"021","tema":"espacio","titulo":"Doblá un papel 42 veces y llegás a la Luna","descripcion":"El crecimiento exponencial es tan loco que un papel doblado 42 veces superaría la distancia a la Luna.","hashtags":["#matematica","#espacio","#curiosidades","#sabiasque"],"escenas":[
+["Si pudieras doblar una hoja de papel 42 veces, llegaría hasta la Luna.","camino|📄|🚀|🌕"],
+["Una hoja mide más o menos un décimo de milímetro de grosor.","lupa|📄|📏"],
+["Cada vez que la doblás, el grosor se duplica.","numero|x2|por cada doblez|📄"],
+["A los 10 dobleces mide como un dedo. A los 20, más de cien metros.","escala|☝️|🏢"],
+["A los 30, pasa los cien kilómetros: ya está en el borde del espacio.","emoji|🛰️|float"],
+["Y a los 42, supera los 400.000 kilómetros. Más que la distancia a la Luna.","numero|439.804|kilómetros|🌕"],
+["El problema: en la vida real, el récord está en 13 dobleces, y con un papel de kilómetros.","alerta|📄|Récord: 13"],
+["Probá con cualquier hoja que tengas a mano. A la séptima ya no podés.","texto|PROBALO AHORA"]
+]},
+{"id":"022","tema":"inventos","titulo":"El velcro lo inventó un perro (casi)","descripcion":"Un paseo por el campo en 1941 terminó en uno de los inventos más usados del mundo.","hashtags":["#inventos","#historia","#curiosidades","#naturaleza"],"escenas":[
+["Uno de los inventos más usados del mundo salió de un paseo con un perro.","emoji|🐕|rebote"],
+["En 1941, un ingeniero suizo volvió del campo con su perro lleno de abrojos.","par|🐕|🌰|flecha"],
+["En vez de enojarse, puso uno bajo el microscopio.","lupa|🌰|🔬"],
+["Vio que el abrojo estaba cubierto de ganchitos diminutos.","grupo|🪝|16"],
+["Y que se enganchaban en cualquier cosa con rulitos, como el pelo o la tela.","emoji|🧶|pop"],
+["Tardó años en copiarlo, pero lo logró: una cinta con ganchos y otra con rulos.","par|🪝|🧶|mas"],
+["Hoy está en zapatillas, mochilas y hasta en los trajes de los astronautas.","grupo|👟|6"],
+["Todo porque a alguien le dio curiosidad lo que tenía pegado su perro.","emoji|🐶|latido"]
+]},
+{"id":"023","tema":"quepasaria","titulo":"¿Qué te pasa si caés en un agujero negro?","descripcion":"Espaguetización: el nombre real de lo que le haría la gravedad a tu cuerpo.","hashtags":["#espacio","#agujeronegro","#ciencia","#curiosidades"],"escenas":[
+["Si cayeras en un agujero negro, te convertirías en un fideo. Literalmente.","emoji|🍝|zoom"],
+["Primero, la gravedad te tiraría de los pies mucho más fuerte que de la cabeza.","par|🦶|🧠|vs"],
+["Esa diferencia te estiraría como un chicle, cada vez más largo y más finito.","emoji|🫠|temblor"],
+["Los científicos lo llaman, en serio, espaguetización.","texto|ESPAGUETIZACIÓN"],
+["Pero desde afuera, alguien que te mire vería otra cosa.","lupa|🕳️|👀"],
+["Te vería moverte cada vez más lento, hasta quedar casi congelado en el borde.","reloj|∞|tiempo congelado"],
+["Y tu imagen se iría poniendo roja y oscura hasta desaparecer.","emoji|🔴|fall"],
+["Vos no saldrías. Pero tu foto quedaría ahí, casi para siempre.","orbita|🕳️|🧑"]
+]},
+{"id":"024","tema":"animales","titulo":"El papá que pasa dos meses sin comer","descripcion":"El pingüino emperador cuida el huevo sobre sus patas en pleno invierno antártico.","hashtags":["#animales","#pinguinos","#naturaleza","#curiosidades"],"escenas":[
+["Este papá pasa más de dos meses parado en la nieve, sin comer nada.","reloj|2|meses sin comer"],
+["Es el pingüino emperador. La mamá pone el huevo y se va al mar a comer.","par|🐧|🥚|flecha"],
+["El macho lo sostiene sobre sus patas y lo tapa con un pliegue de piel.","lupa|🐧|🥚"],
+["Si el huevo toca el hielo, aunque sea un ratito, el pichón muere congelado.","alerta|🥚|No puede caer"],
+["Afuera hace hasta cuarenta grados bajo cero, con vientos tremendos.","termometro|-40|°C"],
+["Para aguantar, miles de machos se apretujan y van rotando: los de afuera pasan al centro.","grupo|🐧|30"],
+["Cuando vuelve la mamá, el papá perdió casi la mitad de su peso.","barra|45|del peso perdido|⚖️"],
+["Y recién ahí se va caminando hasta el mar a buscar comida.","emoji|🐧|rebote"]
+]},
+{"id":"025","tema":"historia","titulo":"Los vikingos nunca usaron cascos con cuernos","descripcion":"La imagen más famosa de los vikingos nació en una ópera del siglo XIX.","hashtags":["#historia","#vikingos","#mitos","#curiosidades"],"escenas":[
+["Los vikingos nunca usaron cascos con cuernos. Eso se lo inventó una ópera.","check|🪖|no"],
+["En una pelea, un cuerno en la cabeza es un problema: el enemigo te lo agarra.","alerta|🐂|Mala idea"],
+["El único casco vikingo casi completo que se encontró es redondo y sin cuernos.","emoji|⛑️|pop"],
+["Entonces, ¿de dónde salió la idea?","emoji|🤔|float"],
+["En 1876, en Alemania, se estrenó una ópera sobre mitos del norte.","emoji|🎭|spin"],
+["El diseñador del vestuario les puso cuernos y alas a los cascos para que se vieran salvajes.","par|🎨|🪖|flecha"],
+["Al público le encantó, y la imagen se copió en libros, dibujos y películas.","grupo|🎬|9"],
+["Así que si los vieras en persona, probablemente no los reconocerías.","emoji|🧔|zoom"]
+]},
+{"id":"026","tema":"cuerpo","titulo":"Por qué te duele la cabeza al tomar algo helado","descripcion":"El famoso congelamiento cerebral y el truco para que se pase más rápido.","hashtags":["#cuerpohumano","#ciencia","#helado","#tips"],"escenas":[
+["Ese dolor de cabeza cuando tomás algo muy frío tiene nombre y explicación.","emoji|🍦|temblor"],
+["Arriba de tu boca, en el paladar, pasan vasos sanguíneos muy sensibles.","lupa|👄|🩸"],
+["Cuando llega algo helado, se achican de golpe por el frío.","emoji|🥶|shake"],
+["Y enseguida se vuelven a abrir para calentar la zona, muy rápido.","camino|🧊|🩸|🔥"],
+["Ese cambio brusco lo detecta un nervio que también llega a la frente.","camino|👄|⚡|🧠"],
+["Tu cerebro se confunde y siente que el dolor está en la cabeza.","emoji|🤯|zoom"],
+["El truco: apretá la lengua contra el paladar para calentarlo.","emoji|👅|pop"],
+["En unos segundos se pasa. Y no, tu cerebro no se congela de verdad.","reloj|30|segundos"]
+]},
+{"id":"027","tema":"ciencia","titulo":"Las bananas son un poco radiactivas","descripcion":"Y vos también. No te asustes: esto es lo que significa.","hashtags":["#ciencia","#curiosidades","#sabiasque","#comida"],"escenas":[
+["Las bananas son radiactivas. En serio.","emoji|🍌|temblor"],
+["Tienen mucho potasio, y una parte muy chiquita del potasio natural es radiactiva.","lupa|🍌|☢️"],
+["Hay tan poquito que los científicos usan la banana como unidad de broma para medir radiación.","texto|DOSIS BANANA"],
+["Una radiografía de tórax equivale a comerte unas doscientas bananas.","par|🩻|🍌|igual"],
+["Y un vuelo largo en avión, a varios cientos.","grupo|🍌|30"],
+["Tu cuerpo, además, elimina el potasio que le sobra. No se acumula.","emoji|🔄|spin"],
+["Y adivinás qué: vos también sos un poco radiactivo, por el mismo potasio.","emoji|🧍|latido"],
+["Así que comé bananas tranquilo. La radiactividad está en todos lados.","check|🍌|si"]
+]},
+{"id":"028","tema":"supervivencia","titulo":"Si te muerde una víbora, NO hagas lo de las películas","descripcion":"Chupar el veneno, cortar o hacer un torniquete pueden empeorar todo.","hashtags":["#supervivencia","#primerosauxilios","#mitos","#tips"],"escenas":[
+["Si te muerde una víbora, olvidate de todo lo que viste en las películas.","alerta|🐍|Esto no"],
+["No chupes el veneno: no sale, y podés lastimarte la boca.","check|👄|no"],
+["No cortes la herida ni hagas un torniquete: dañás más el tejido.","check|🔪|no"],
+["Y nada de hielo ni alcohol.","par|🧊|🍺|mas"],
+["Quedate lo más quieto posible: moverte hace que el veneno circule más rápido.","emoji|🧘|float"],
+["Sacate anillos y relojes, porque la zona se puede hinchar mucho.","emoji|💍|pop"],
+["Y andá urgente a un hospital, que es donde está el antídoto.","camino|🐍|🚑|🏥"],
+["Si podés, sacale una foto a la víbora de lejos. Ayuda a elegir el tratamiento.","emoji|📸|zoom"]
+]},
+{"id":"029","tema":"espacio","titulo":"El planeta que flotaría en el agua","descripcion":"Saturno es tan liviano para su tamaño que, en teoría, flotaría en una bañera gigante.","hashtags":["#espacio","#saturno","#astronomia","#curiosidades"],"escenas":[
+["Si tuvieras una bañera gigante, Saturno flotaría en ella.","emoji|🪐|float"],
+["Es casi diez veces más ancho que la Tierra.","escala|🌍|🪐"],
+["Pero está hecho casi todo de hidrógeno y helio, los gases más livianos.","lupa|🪐|🎈"],
+["Por eso su densidad es menor que la del agua.","par|🪐|💧|vs"],
+["Sus anillos miden cientos de miles de kilómetros de ancho.","numero|280.000|km de ancho|💫"],
+["Pero son finitos: en muchas partes, más delgados que un edificio.","escala|🏢|💫"],
+["Son trozos de hielo y roca, desde granitos hasta pedazos como casas.","grupo|🧊|20"],
+["Y un día ahí dura poco más de diez horas. El fin de semana pasaría volando.","reloj|10|horas por día"]
+]},
+{"id":"030","tema":"inventos","titulo":"La caja negra de los aviones no es negra","descripcion":"Es naranja brillante, y aguanta golpes y fuego que destruyen casi todo lo demás.","hashtags":["#aviones","#comofunciona","#curiosidades","#sabiasque"],"escenas":[
+["La famosa caja negra de los aviones en realidad es naranja.","par|⬛|🟧|vs"],
+["La pintan de naranja brillante para encontrarla rápido entre los restos.","lupa|🟧|🔎"],
+["Y no es una: son dos. Una graba los datos del vuelo y otra, las voces de la cabina.","par|📊|🎙️|mas"],
+["Están hechas para aguantar un choque miles de veces más fuerte que la gravedad.","emoji|💥|shake"],
+["Y fuego a más de mil grados durante una hora.","termometro|1.100|°C"],
+["Si cae al mar, emite una señal para que los buzos la encuentren.","emoji|📡|latido"],
+["Por eso suelen ir en la cola del avión, la parte que mejor resiste.","emoji|✈️|float"],
+["Así que si alguien te dice caja negra, ya sabés: buscá algo naranja.","emoji|🟧|zoom"]
+]},
+{"id":"031","tema":"quepasaria","titulo":"¿Qué pasa si comés demasiadas zanahorias?","descripcion":"Tu piel se puede poner naranja. Y el mito de que mejoran la vista tiene una historia de guerra.","hashtags":["#cuerpohumano","#mitos","#comida","#curiosidades"],"escenas":[
+["Si comés muchas zanahorias, tu piel se puede poner naranja. De verdad.","emoji|🥕|rebote"],
+["Tienen betacaroteno, el pigmento que les da el color.","lupa|🥕|🟠"],
+["Si comés muchísimas por semanas, ese pigmento se junta en tu piel.","grupo|🥕|20"],
+["Se nota primero en las palmas de las manos y en las plantas de los pies.","emoji|🖐️|pop"],
+["No es peligroso: si comés menos, en unas semanas vuelve tu color normal.","check|🧑|si"],
+["Y lo de que te hacen ver en la oscuridad viene de la Segunda Guerra Mundial.","emoji|✈️|float"],
+["Los ingleses lo inventaron para esconder que sus pilotos usaban radar.","par|🥕|📡|vs"],
+["La zanahoria es sana. Pero visión nocturna, no te da.","check|🌙|no"]
+]},
+{"id":"032","tema":"animales","titulo":"Las vacas tienen mejores amigas","descripcion":"Estudios encontraron que las vacas se estresan menos cuando están con su compañera preferida.","hashtags":["#animales","#vacas","#ciencia","#curiosidades"],"escenas":[
+["Las vacas tienen mejores amigas. Y se estresan cuando las separan.","par|🐄|🐄|mas"],
+["Una investigadora en Inglaterra midió el ritmo cardíaco de vacas en distintas situaciones.","lupa|🐄|❤️"],
+["Cuando estaban solas, su corazón se aceleraba y mostraban señales de estrés.","emoji|💓|latido"],
+["Con una vaca cualquiera, se calmaban un poco.","emoji|😐|pop"],
+["Pero con su compañera preferida, se calmaban mucho más.","emoji|😌|float"],
+["También se lamen entre ellas, y eligen con quién hacerlo.","emoji|👅|pop"],
+["Y se acuerdan de caras: reconocen a otras vacas y también a personas.","emoji|🧠|zoom"],
+["Así que la próxima vez que veas dos vacas siempre juntas, ya sabés por qué.","emoji|🐮|float"]
+]}
+]

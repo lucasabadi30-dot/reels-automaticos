@@ -1,0 +1,162 @@
+[
+{"id":"049","tema":"cuerpo","titulo":"El órgano más glotón de tu cuerpo","descripcion":"Tu cerebro pesa un 2% de tu cuerpo, pero se come cerca del 20% de tu energía.","hashtags":["#cerebro","#cuerpohumano","#ciencia","#curiosidades"],"escenas":[
+["Este órgano pesa casi nada, pero se come una de cada cinco calorías que gastás.","emoji|🧠|latido"],
+["Tu cerebro pesa más o menos el dos por ciento de tu cuerpo.","barra|2|del peso|⚖️"],
+["Pero usa cerca del veinte por ciento de toda tu energía.","barra|20|de la energía|⚡"],
+["Incluso cuando dormís, sigue trabajando casi igual de fuerte.","emoji|😴|float"],
+["Tiene alrededor de ochenta y seis mil millones de neuronas.","numero|86.000.000.000|neuronas|🧠"],
+["Y cada una se conecta con miles de otras, todo el tiempo.","grupo|⚡|24"],
+["Pensar mucho cansa de verdad: tu cerebro gasta combustible como un músculo.","emoji|🥵|temblor"],
+["Así que la próxima vez que estudies y te dé hambre, no es excusa: es biología.","emoji|🍕|zoom"]
+]},
+{"id":"050","tema":"animales","titulo":"El corazón que late 1.200 veces por minuto","descripcion":"El colibrí vive acelerado: su corazón y sus alas rompen todos los récords.","hashtags":["#animales","#aves","#naturaleza","#curiosidades"],"escenas":[
+["El corazón de este pájaro puede latir más de mil veces por minuto.","numero|1.200|latidos por minuto|❤️"],
+["El tuyo, en reposo, late entre sesenta y cien.","par|🧑|🐦|vs"],
+["Es el colibrí. Mueve las alas decenas de veces por segundo, tan rápido que zumban.","emoji|🐦|temblor"],
+["Por eso puede quedarse quieto en el aire, como un helicóptero.","emoji|🚁|float"],
+["Y es casi el único pájaro que puede volar hacia atrás.","emoji|⏪|pop"],
+["Gasta tanta energía que tiene que comer cada pocos minutos.","reloj|15|minutos"],
+["De noche entra en una especie de hibernación: su corazón baja a unos cincuenta latidos.","emoji|😴|zoom"],
+["Si no lo hiciera, se moriría de hambre mientras duerme.","alerta|🐦|Modo ahorro"]
+]},
+{"id":"051","tema":"historia","titulo":"Napoleón no era bajito","descripcion":"Medía lo normal para su época. El mito nació de una confusión de medidas y de la propaganda.","hashtags":["#historia","#mitos","#napoleon","#curiosidades"],"escenas":[
+["Napoleón no era bajito. Medía lo normal para su época.","check|📏|si"],
+["Medía alrededor de un metro sesenta y nueve. Un poco más que el francés promedio.","numero|1,69|metros|📏"],
+["Entonces, ¿de dónde salió el mito?","emoji|🤔|float"],
+["Primero, de una confusión: las pulgadas francesas eran más largas que las inglesas.","par|🇫🇷|🇬🇧|vs"],
+["Cuando los ingleses leyeron su medida, la tradujeron mal y lo achicaron.","emoji|📉|fall"],
+["Segundo, de la propaganda: los dibujantes ingleses lo hacían ver diminuto y enojado.","emoji|🖍️|shake"],
+["Y tercero, siempre andaba rodeado de su guardia, que eran soldados elegidos por altos.","escala|🧍|🧍|🧍"],
+["Así que perdió una batalla que nunca peleó: la de la altura.","texto|MITO DERROTADO"]
+]},
+{"id":"052","tema":"supervivencia","titulo":"Si alguien se atraganta, hacé esto","descripcion":"La maniobra de compresiones abdominales puede salvar una vida en segundos.","hashtags":["#primerosauxilios","#supervivencia","#tips","#salud"],"escenas":[
+["Si alguien se atraganta, tenés pocos minutos. Esto es lo que tenés que saber.","reloj|4|minutos"],
+["Si la persona tose fuerte, dejala toser: es la mejor forma de sacarlo.","check|😮‍💨|si"],
+["Pero si no puede hablar, ni toser, ni respirar, tenés que actuar.","alerta|🫁|Actuá ya"],
+["Pedile a alguien que llame a emergencias.","emoji|📞|latido"],
+["Parate detrás de la persona y rodeala con los brazos.","lupa|🧍|🤲"],
+["Cerrá un puño y apoyalo un poco arriba del ombligo.","emoji|✊|pop"],
+["Con la otra mano, empujá fuerte hacia adentro y hacia arriba, varias veces, hasta que salga.","camino|✊|⬆️|💨"],
+["Mandaselo a alguien. Un video de treinta segundos puede salvar una vida.","emoji|📲|zoom"]
+]},
+{"id":"053","tema":"espacio","titulo":"En el espacio no podés llorar","descripcion":"Sin gravedad, las lágrimas no caen: se quedan pegadas al ojo como una bola de agua.","hashtags":["#espacio","#astronautas","#ciencia","#curiosidades"],"escenas":[
+["Si llorás en el espacio, tus lágrimas no caen.","emoji|😢|float"],
+["En la Tierra, la gravedad hace que bajen por tu cara.","emoji|🌍|pop"],
+["Pero en órbita, el agua se queda pegada al ojo y se va acumulando.","lupa|👁️|💧"],
+["Se forma una bola de agua que crece y crece sobre tu ojo.","emoji|🫧|zoom"],
+["Un astronauta lo probó en la estación espacial: dijo que arde y que no ves nada.","emoji|🧑‍🚀|temblor"],
+["Si la bola crece demasiado, puede pasarse a la nariz o al otro ojo.","camino|👁️|💧|👃"],
+["Por eso los astronautas se secan con una toallita apenas empiezan a lagrimear.","emoji|🧻|pop"],
+["Literalmente, en el espacio no hay forma de llorar como en las películas.","check|😭|no"]
+]},
+{"id":"054","tema":"inventos","titulo":"Por qué casi todos los aviones son blancos","descripcion":"No es por estética: es por calor, peso y seguridad.","hashtags":["#aviones","#comofunciona","#curiosidades","#viajes"],"escenas":[
+["¿Te diste cuenta de que casi todos los aviones son blancos? No es casualidad.","emoji|✈️|float"],
+["Primero, el blanco refleja la luz del sol, y el avión se calienta menos en la pista.","par|☀️|✈️|vs"],
+["Segundo, la pintura pesa. Y en un avión grande, puede ser bastante.","texto|CIENTOS DE KILOS"],
+["Los colores fuertes necesitan más capas, y más peso significa más combustible.","camino|🎨|⚖️|⛽"],
+["Tercero, en blanco se ven mejor las fisuras, las manchas de aceite y los golpes.","lupa|✈️|🔍"],
+["Y cuarto: los aviones se venden y se alquilan seguido.","emoji|🔁|spin"],
+["Un avión blanco se puede pasar a otra aerolínea cambiando solo el logo.","emoji|🏷️|pop"],
+["Así que el blanco no es aburrido. Es la opción más inteligente.","check|✈️|si"]
+]},
+{"id":"055","tema":"quepasaria","titulo":"¿Qué le pasa a tu cuerpo a 8.000 metros de altura?","descripcion":"Los alpinistas la llaman la zona de la muerte. Tu cuerpo empieza a apagarse.","hashtags":["#everest","#cuerpohumano","#quepasaria","#montaña"],"escenas":[
+["Arriba de los 8.000 metros, tu cuerpo empieza a morirse de a poco. Aunque te sientas bien.","alerta|🏔️|Zona de la muerte"],
+["A esa altura, cada respiración te da apenas un tercio del oxígeno que tenés en el llano.","barra|33|del oxígeno|🫁"],
+["Tu corazón se acelera y tu sangre se pone más espesa.","emoji|❤️|latido"],
+["El cerebro y los pulmones pueden empezar a llenarse de líquido.","lupa|🧠|💧"],
+["Te cuesta pensar, te confundís y tomás malas decisiones.","emoji|😵‍💫|temblor"],
+["Por eso casi todos los que suben al Everest usan tubos de oxígeno.","emoji|🧑‍🚀|float"],
+["Y tratan de pasar ahí arriba la menor cantidad de horas posible.","emoji|⏱️|pop"],
+["La cima del Everest está a casi 8.850 metros. Llegar es la mitad: hay que bajar vivo.","numero|8.849|metros|🏔️"]
+]},
+{"id":"056","tema":"animales","titulo":"Los tiburones son más viejos que los árboles","descripcion":"Los tiburones existen desde hace unos 450 millones de años. Los árboles, desde hace unos 385.","hashtags":["#animales","#tiburones","#naturaleza","#curiosidades"],"escenas":[
+["Los tiburones existían antes que los árboles.","par|🦈|🌳|vs"],
+["Los primeros tiburones aparecieron hace unos cuatrocientos cincuenta millones de años.","numero|450|millones de años|🦈"],
+["Los primeros árboles, hace unos trescientos ochenta y cinco millones.","numero|385|millones de años|🌳"],
+["O sea que los tiburones nadaban decenas de millones de años antes del primer bosque.","camino|🦈|⏳|🌳"],
+["Y llegaron antes que los dinosaurios.","emoji|🦖|rebote"],
+["Sobrevivieron a varias extinciones masivas que borraron a casi todo lo demás.","grupo|☄️|5"],
+["Su diseño funciona tan bien que cambió muy poco en millones de años.","check|🦈|si"],
+["Así que el bicho más antiguo de la playa no es la tortuga. Es el tiburón.","emoji|🦈|zoom"]
+]},
+{"id":"057","tema":"historia","titulo":"La universidad más vieja que el imperio azteca","descripcion":"En Oxford ya se enseñaba cuando todavía no existía Tenochtitlan.","hashtags":["#historia","#curiosidades","#sabiasque","#universidad"],"escenas":[
+["La Universidad de Oxford es más antigua que el imperio azteca.","par|🎓|🏛️|vs"],
+["En Oxford ya se daban clases alrededor del año 1096.","numero|1096|año|🎓"],
+["Tenochtitlan, la capital azteca, se fundó en 1325.","numero|1325|año|🏛️"],
+["O sea, más de doscientos años después.","reloj|200|años de diferencia"],
+["Y el imperio azteca terminó en 1521. Oxford sigue funcionando hoy.","check|🎓|si"],
+["Nuestra cabeza suele poner todo lo antiguo en una misma bolsa.","emoji|🧠|zoom"],
+["Pero muchas cosas que creemos de la misma época están separadas por siglos.","camino|🏺|⏳|📱"],
+["La próxima vez que algo te parezca viejísimo, fijate bien la fecha.","emoji|📅|pop"]
+]},
+{"id":"058","tema":"cuerpo","titulo":"Cuántas veces late tu corazón en un día","descripcion":"Unas cien mil veces por día, sin tomarse vacaciones nunca.","hashtags":["#cuerpohumano","#corazon","#curiosidades","#salud"],"escenas":[
+["Mientras ves este video, tu corazón va a latir unas cuarenta veces.","emoji|❤️|latido"],
+["En un día, late alrededor de cien mil veces.","numero|100.000|latidos por día|❤️"],
+["Y en una vida entera, más de dos mil quinientos millones.","numero|2.500.000.000|latidos|⏳"],
+["Cada día bombea miles de litros de sangre.","numero|7.000|litros por día|🩸"],
+["Esa sangre recorre una red de vasos que, puestos en fila, darían más de dos vueltas a la Tierra.","orbita|🌍|🩸"],
+["Tiene su propio sistema eléctrico: no necesita que el cerebro le diga que lata.","lupa|❤️|⚡"],
+["Por eso, en un trasplante, un corazón puede volver a latir en otro cuerpo.","camino|❤️|🏥|🧑"],
+["Y nunca para a descansar. Tratalo bien.","emoji|🫀|zoom"]
+]},
+{"id":"059","tema":"ciencia","titulo":"El agua puede hervir y congelarse al mismo tiempo","descripcion":"Se llama punto triple: a cierta presión y temperatura, el agua es sólida, líquida y gas a la vez.","hashtags":["#ciencia","#fisica","#curiosidades","#experimentos"],"escenas":[
+["El agua puede hervir y congelarse al mismo tiempo. En el mismo vaso.","par|🔥|🧊|mas"],
+["Se llama punto triple, y existe para casi todas las sustancias.","texto|PUNTO TRIPLE"],
+["Para el agua, pasa a una centésima de grado sobre cero.","termometro|0,01|°C"],
+["Pero con una presión muchísimo más baja que la del aire normal.","texto|MENOS DEL 1% DE PRESIÓN"],
+["Ahí, el agua puede ser hielo, líquido y vapor a la vez.","camino|🧊|💧|💨"],
+["En un laboratorio lo logran sacando el aire de un frasco con una bomba.","lupa|🧪|🫧"],
+["Ves el agua burbujear como si hirviera, y al mismo tiempo se forma hielo arriba.","emoji|🫧|temblor"],
+["La física es más rara que cualquier truco de magia.","emoji|🪄|spin"]
+]},
+{"id":"060","tema":"supervivencia","titulo":"La regla de los tres que te puede salvar","descripcion":"Una regla simple para saber qué es lo más urgente en una emergencia.","hashtags":["#supervivencia","#tips","#naturaleza","#curiosidades"],"escenas":[
+["Si alguna vez quedás perdido, esta regla te dice qué es lo primero que tenés que resolver.","texto|LA REGLA DE LOS TRES"],
+["Tres minutos: lo que puede aguantar una persona sin aire.","reloj|3|minutos sin aire"],
+["Tres horas: sin refugio en un clima muy frío o muy caluroso.","reloj|3|horas sin refugio"],
+["Tres días: sin agua.","reloj|3|días sin agua"],
+["Tres semanas: sin comida.","reloj|3|semanas sin comida"],
+["Por eso, perdido en la montaña, lo primero no es buscar comida: es protegerte del frío.","par|🍖|⛺|vs"],
+["Después, conseguir agua. La comida puede esperar bastante más.","camino|⛺|💧|🍖"],
+["Son números aproximados, pero ordenan la cabeza cuando entra el pánico.","emoji|🧠|zoom"]
+]},
+{"id":"061","tema":"espacio","titulo":"El planeta donde llueven diamantes","descripcion":"En Neptuno y Urano, la presión podría convertir el carbono en lluvia de diamantes.","hashtags":["#espacio","#neptuno","#ciencia","#curiosidades"],"escenas":[
+["Hay planetas donde, según los científicos, llueven diamantes.","emoji|💎|fall"],
+["Son Neptuno y Urano, los gigantes helados del sistema solar.","par|🔵|🪐|mas"],
+["Su atmósfera tiene metano, que está hecho de carbono e hidrógeno.","lupa|☁️|⚛️"],
+["Muy adentro, la presión es millones de veces mayor que acá.","numero|x1.000.000|de presión|🗜️"],
+["Esa presión aplasta el carbono hasta convertirlo en diamante.","camino|⚫|🗜️|💎"],
+["Y como pesan más que lo que los rodea, se hunden hacia el centro como una lluvia.","grupo|💎|20"],
+["En 2017, un laboratorio logró crear diamantes diminutos imitando esas condiciones.","emoji|🧪|pop"],
+["El lugar más caro del sistema solar está a miles de millones de kilómetros.","emoji|🤑|zoom"]
+]},
+{"id":"062","tema":"inventos","titulo":"Para qué sirve el agujerito de la tapa de la lapicera","descripcion":"No es para que la tinta no se seque. Es una medida de seguridad.","hashtags":["#inventos","#comofunciona","#curiosidades","#sabiasque"],"escenas":[
+["¿Ves ese agujerito en la tapa de muchas lapiceras? Puede salvar vidas.","lupa|🖊️|🕳️"],
+["Mucha gente cree que es para que la tinta no se seque. No es eso.","check|💧|no"],
+["Es por si alguien se traga la tapa por accidente.","alerta|🖊️|Tapa tragada"],
+["Si la tapa se traba en la garganta, ese agujerito deja pasar un poco de aire.","camino|💨|🕳️|🫁"],
+["Puede ser la diferencia mientras llega la ayuda.","reloj|1|minuto más"],
+["Pasa sobre todo con chicos, y con adultos que muerden la tapa mientras piensan.","emoji|🤔|float"],
+["En varios países, las normas de seguridad lo exigen.","emoji|📜|pop"],
+["Un detalle de un milímetro, pensado para una emergencia que ojalá nunca pase.","emoji|🖊️|zoom"]
+]},
+{"id":"063","tema":"quepasaria","titulo":"¿Qué tan caliente se pone un auto al sol?","descripcion":"En un día de verano, el interior puede pasar los 60 grados en una hora.","hashtags":["#seguridad","#verano","#quepasaria","#tips"],"escenas":[
+["En un día de treinta y cinco grados, el interior de un auto al sol puede pasar los sesenta.","termometro|60|°C"],
+["La luz entra por los vidrios y calienta el tablero y los asientos.","camino|☀️|🪟|🚗"],
+["Pero el calor no puede salir: queda atrapado como en un invernadero.","emoji|🔒|shake"],
+["La mayor parte de ese aumento pasa en la primera media hora.","reloj|30|minutos"],
+["Y dejar la ventanilla apenas abierta casi no cambia nada.","check|🪟|no"],
+["Para un chico o una mascota, eso puede ser mortal en muy poco tiempo.","alerta|🐶|Nunca solos"],
+["Su cuerpo se calienta mucho más rápido que el de un adulto.","par|👶|🧑|vs"],
+["Nunca los dejes en el auto, ni por un minuto. Compartilo.","emoji|📲|zoom"]
+]},
+{"id":"064","tema":"animales","titulo":"El único animal grande que no puede saltar","descripcion":"Los elefantes nunca despegan las cuatro patas del suelo. Pero escuchan con los pies.","hashtags":["#animales","#elefantes","#naturaleza","#curiosidades"],"escenas":[
+["Los elefantes no pueden saltar. Nunca.","check|🐘|no"],
+["Ni siquiera cuando corren despegan las cuatro patas del suelo al mismo tiempo.","emoji|🐘|rebote"],
+["Pesan varias toneladas, y sus huesos de las patas apuntan derecho hacia abajo.","numero|6.000|kilos|⚖️"],
+["Ese diseño es perfecto para sostener peso, pero no para impulsarse.","lupa|🦵|🦴"],
+["A cambio, tienen un superpoder en los pies.","emoji|🦶|pop"],
+["Sienten vibraciones en el suelo que llegan desde kilómetros de distancia.","camino|🐘|〰️|🐘"],
+["Así pueden detectar tormentas, peligros o el llamado de otros elefantes.","emoji|⛈️|float"],
+["No saltan. Pero escuchan con los pies. Justo.","emoji|🐘|zoom"]
+]}
+]

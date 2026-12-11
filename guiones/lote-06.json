@@ -1,0 +1,162 @@
+[
+{"id":"081","tema":"cuerpo","titulo":"No todas las lágrimas son iguales","descripcion":"Tus ojos fabrican tres tipos de lágrimas distintas, y cada una tiene su función.","hashtags":["#cuerpohumano","#ojos","#curiosidades","#sabiasque"],"escenas":[
+["Tus ojos fabrican tres tipos de lágrimas distintas.","numero|3|tipos de lágrimas|😢"],
+["Las primeras están siempre: mantienen el ojo húmedo cada vez que parpadeás.","emoji|👁️|latido"],
+["Sin ellas, el ojo se secaría y se lastimaría en poco tiempo.","alerta|👁️|Ojo seco"],
+["Las segundas aparecen para defenderte: cuando entra tierra o cortás cebolla.","par|🧅|💧|flecha"],
+["Lavan rápido lo que te está irritando.","emoji|🚿|pop"],
+["Las terceras son las de emoción: cuando estás triste, feliz o muy aliviado.","emoji|🥹|float"],
+["Algunos estudios encontraron que esas tienen más proteínas que las otras.","lupa|💧|🧬"],
+["Así que llorar de emoción no es lo mismo que llorar por una cebolla. Ni químicamente.","par|🥹|🧅|vs"]
+]},
+{"id":"082","tema":"animales","titulo":"El cocodrilo no puede sacar la lengua","descripcion":"Y tiene la mordida más fuerte medida, pero músculos muy débiles para abrir la boca.","hashtags":["#animales","#cocodrilos","#naturaleza","#curiosidades"],"escenas":[
+["Un cocodrilo no puede sacar la lengua. La tiene pegada al piso de la boca.","emoji|🐊|pop"],
+["Atrás de la lengua tiene una especie de válvula que cierra la garganta.","lupa|🐊|🚪"],
+["Así puede abrir la boca debajo del agua sin tragar agua ni ahogarse.","emoji|🌊|float"],
+["Su mordida es una de las más fuertes que se midieron en un animal vivo.","emoji|💥|shake"],
+["Puede cerrar las mandíbulas con más fuerza que el peso de un auto.","par|🐊|🚗|igual"],
+["Pero los músculos que usa para abrir la boca son débiles.","emoji|💪|temblor"],
+["Tanto que, con la boca cerrada, se la pueden sujetar con cinta.","emoji|🩹|zoom"],
+["Igual, no lo intentes. El problema es llegar hasta ahí con las manos enteras.","alerta|🐊|No lo intentes"]
+]},
+{"id":"083","tema":"historia","titulo":"El ketchup se vendía como remedio","descripcion":"En la década de 1830 se vendían pastillas de tomate como cura para casi todo.","hashtags":["#historia","#comida","#curiosidades","#raro"],"escenas":[
+["Hace casi doscientos años, el ketchup se vendía en la farmacia. Como remedio.","emoji|💊|pop"],
+["En la década de 1830, un médico de Estados Unidos empezó a decir que el tomate curaba enfermedades.","emoji|🍅|zoom"],
+["Según él, servía para problemas de digestión, diarrea y hasta otras dolencias.","grupo|🤢|5"],
+["Al poco tiempo aparecieron pastillas de extracto de tomate.","camino|🍅|🧪|💊"],
+["Se vendieron muchísimo, y aparecieron imitaciones por todos lados.","grupo|💊|20"],
+["Algunas de esas pastillas ni siquiera tenían tomate.","check|🍅|no"],
+["Cuando se descubrió que no curaban nada, el negocio se derrumbó.","emoji|📉|fall"],
+["Pero el ketchup sobrevivió. Ahora como lo que siempre fue: una salsa.","emoji|🍟|rebote"]
+]},
+{"id":"084","tema":"supervivencia","titulo":"Si caés al agua helada, tenés que saber esta regla","descripcion":"La regla 1-10-1 explica qué pasa en tu cuerpo en el agua muy fría.","hashtags":["#supervivencia","#tips","#frio","#curiosidades"],"escenas":[
+["Si caés a agua helada, lo que te mata primero no es el frío. Es el pánico.","alerta|🥶|Agua helada"],
+["El agua te enfría unas veinticinco veces más rápido que el aire a la misma temperatura.","numero|x25|más rápido|💧"],
+["Por eso existe la regla del uno, diez, uno.","texto|1 · 10 · 1"],
+["Un minuto: el shock te hace jadear. Controlá la respiración y no tragues agua.","reloj|1|minuto para respirar"],
+["Diez minutos: es el tiempo en que tus brazos y piernas todavía responden bien.","reloj|10|minutos para moverte"],
+["Usalos para salir o agarrarte de algo que flote.","emoji|🛟|float"],
+["Una hora: más o menos lo que tarda la hipotermia en dejarte inconsciente.","reloj|1|hora"],
+["O sea: tenés más tiempo del que creés. Calmate primero, y después actuá.","emoji|🧠|zoom"]
+]},
+{"id":"085","tema":"espacio","titulo":"En Marte los atardeceres son azules","descripcion":"Al revés que en la Tierra: el cielo es rojizo y el sol, al ponerse, se ve azulado.","hashtags":["#marte","#espacio","#astronomia","#curiosidades"],"escenas":[
+["En Marte, los atardeceres son azules.","emoji|🌅|zoom"],
+["Lo fotografiaron los robots que mandamos a explorar el planeta.","emoji|🤖|rebote"],
+["De día, el cielo de Marte tiene un color entre amarillo y anaranjado.","emoji|🟧|pop"],
+["Eso es por el polvo finísimo que flota en su atmósfera.","lupa|🌫️|🔴"],
+["Pero cuando el sol baja, ese mismo polvo deja pasar mejor la luz azul cerca del sol.","camino|☀️|🌫️|🔵"],
+["Entonces se forma un brillo azulado alrededor del sol que se pone.","emoji|🔵|latido"],
+["Es exactamente al revés que acá: cielo azul de día y atardecer rojo.","par|🌍|🔴|vs"],
+["Y el sol allá se ve más chiquito, porque Marte está más lejos.","escala|☀️|🌞"]
+]},
+{"id":"086","tema":"inventos","titulo":"Por qué los barcos son rojos abajo","descripcion":"La parte sumergida de muchos barcos es roja por una pintura especial contra los bichos del mar.","hashtags":["#barcos","#comofunciona","#historia","#curiosidades"],"escenas":[
+["¿Te fijaste que muchos barcos son rojos en la parte de abajo? Tiene una razón.","emoji|🚢|float"],
+["Debajo del agua, el casco se llena de algas, mejillones y otros bichos.","grupo|🦪|12"],
+["Eso lo hace más pesado y más lento, y gasta mucho más combustible.","alerta|⛽|Más gasto"],
+["Hace siglos se descubrió que el cobre ahuyentaba a esos bichos.","lupa|🟤|🦠"],
+["Primero forraban los cascos con planchas de cobre.","emoji|🛡️|pop"],
+["Después inventaron pinturas con cobre, que tenían un color rojizo.","camino|🟤|🎨|🟥"],
+["Hoy las pinturas son distintas, pero el rojo quedó como tradición.","emoji|🟥|zoom"],
+["Así que ese rojo no es decoración: es un escudo contra el mar.","check|🚢|si"]
+]},
+{"id":"087","tema":"quepasaria","titulo":"¿Qué pasa si no te cortás las uñas nunca?","descripcion":"Una mujer dejó de cortárselas en 1997 y llegó a tener más de 13 metros de uñas.","hashtags":["#records","#cuerpohumano","#quepasaria","#curiosidades"],"escenas":[
+["¿Hasta dónde llegarían tus uñas si no las cortaras nunca? Alguien lo comprobó.","emoji|💅|pop"],
+["Las uñas de las manos crecen unos tres milímetros y medio por mes.","numero|3,5|milímetros por mes|📏"],
+["Parece poco, pero en un año son más de cuatro centímetros.","emoji|📏|zoom"],
+["Una mujer de Estados Unidos dejó de cortárselas en 1997.","emoji|📅|pop"],
+["Con el tiempo, empezaron a curvarse y a enroscarse como espirales.","emoji|🌀|spin"],
+["En 2022, sumando las diez, midieron más de trece metros.","numero|13|metros de uñas|💅"],
+["Es el récord mundial de uñas más largas en las dos manos.","texto|RÉCORD MUNDIAL"],
+["Para dormir sin romperlas, tenía que apoyarlas con cuidado sobre almohadas.","emoji|🛏️|float"]
+]},
+{"id":"088","tema":"animales","titulo":"Por qué cuesta tanto matar una mosca","descripcion":"Para una mosca, tu mano se mueve en cámara lenta.","hashtags":["#animales","#insectos","#ciencia","#curiosidades"],"escenas":[
+["Para una mosca, tu mano se mueve en cámara lenta. Por eso se te escapa siempre.","emoji|🪰|temblor"],
+["Tus ojos procesan alrededor de sesenta imágenes por segundo.","numero|60|imágenes por segundo|👁️"],
+["Los de una mosca, cerca de doscientas cincuenta.","numero|250|imágenes por segundo|🪰"],
+["Entonces ve muchos más cuadros de tu movimiento, y le sobra tiempo para escapar.","emoji|🐢|float"],
+["Además ve casi todo alrededor suyo, sin girar la cabeza.","orbita|🪰|👁️|👁️"],
+["Y tiene un dato asqueroso: siente el sabor con las patas.","lupa|🪰|👅"],
+["Por eso camina sobre tu comida: está probándola.","emoji|🍔|shake"],
+["El truco: no apuntes adonde está, sino un poquito más adelante, adonde va a saltar.","texto|APUNTÁ ADELANTE"]
+]},
+{"id":"089","tema":"historia","titulo":"El panadero del Titanic que aguantó horas en el agua helada","descripcion":"Charles Joughin sobrevivió en el océano congelado mucho más de lo que cualquiera esperaba.","hashtags":["#titanic","#historia","#curiosidades","#supervivencia"],"escenas":[
+["Este hombre estuvo unas dos horas en el agua helada donde se hundió el Titanic. Y vivió.","emoji|🚢|fall"],
+["Era el jefe de panaderos del barco.","emoji|🥖|pop"],
+["Esa noche ayudó a subir gente a los botes y tiró sillas al agua para que otros flotaran.","grupo|🪑|8"],
+["Según contó él, se quedó en la popa hasta el último momento, mientras el barco se hundía.","emoji|🚢|temblor"],
+["Dijo que bajó al agua casi como si bajara de un ascensor, sin mojarse la cabeza.","lupa|🌊|🧑"],
+["El agua estaba a unos dos grados bajo cero. La mayoría no aguantó más de media hora.","termometro|-2|°C"],
+["Él nadó y flotó hasta que lo ayudaron a subir a un bote salvavidas.","emoji|🛟|float"],
+["Vivió hasta los setenta y ocho años. Y nunca se supo del todo cómo lo logró.","emoji|🤔|zoom"]
+]},
+{"id":"090","tema":"cuerpo","titulo":"Por qué cerrás los ojos al estornudar","descripcion":"Es un reflejo automático. Y no, los ojos no se te salen si los abrís.","hashtags":["#cuerpohumano","#mitos","#curiosidades","#salud"],"escenas":[
+["Cuando estornudás, cerrás los ojos sin querer. Es un reflejo.","emoji|🤧|shake"],
+["El mismo circuito de nervios que dispara el estornudo hace que cierres los párpados.","camino|👃|⚡|👁️"],
+["Hay gente que puede estornudar con los ojos abiertos. Es difícil, pero se puede.","emoji|😳|zoom"],
+["Y no, los ojos no se te salen si los dejás abiertos. Eso es un mito.","check|👀|no"],
+["Lo que sí es real: un estornudo larga miles de gotitas.","grupo|💧|30"],
+["Algunas, las más chiquitas, pueden viajar varios metros por el aire.","numero|7|metros|💨"],
+["Por eso conviene estornudar en el pliegue del codo y no en la mano.","emoji|💪|pop"],
+["Así no llenás de gérmenes todo lo que tocás después.","emoji|🦠|temblor"]
+]},
+{"id":"091","tema":"ciencia","titulo":"La gallina es pariente del tiranosaurio","descripcion":"Las aves son dinosaurios que sobrevivieron. Y la ciencia lo confirmó hasta con proteínas.","hashtags":["#dinosaurios","#ciencia","#evolucion","#curiosidades"],"escenas":[
+["Los dinosaurios no se extinguieron todos. Algunos están en tu patio.","emoji|🐔|rebote"],
+["Las aves son descendientes directos de dinosaurios que caminaban en dos patas.","camino|🦖|⏳|🐦"],
+["Muchos dinosaurios tenían plumas, aunque las películas casi nunca las muestren.","lupa|🦖|🪶"],
+["En 2007, científicos analizaron proteínas de un hueso de tiranosaurio.","emoji|🦴|zoom"],
+["Y encontraron que se parecían más a las de la gallina que a las de los reptiles actuales.","par|🦖|🐔|igual"],
+["Así que la gallina tiene más en común con un tiranosaurio que con un cocodrilo.","par|🐔|🐊|vs"],
+["Cuando se extinguieron los dinosaurios grandes, los chiquitos con plumas sobrevivieron.","emoji|☄️|fall"],
+["La próxima vez que veas una paloma, mirala con respeto: es un dinosaurio.","emoji|🕊️|float"]
+]},
+{"id":"092","tema":"supervivencia","titulo":"Si te perdés en el bosque, quedate quieto","descripcion":"Caminar sin rumbo es lo que más complica a los rescatistas.","hashtags":["#supervivencia","#montaña","#tips","#naturaleza"],"escenas":[
+["Si te perdés en el bosque, lo más difícil de hacer es lo más inteligente: quedarte quieto.","emoji|🌲|float"],
+["Los rescatistas empiezan a buscar desde el último lugar donde te vieron.","lupa|🗺️|📍"],
+["Si caminás sin rumbo, te alejás de esa zona y hacés la búsqueda mucho más grande.","alerta|🚶|No camines"],
+["Además, perdido, la gente tiende a caminar en círculos sin darse cuenta.","emoji|🔄|spin"],
+["Buscá un lugar abierto, cerca de donde estás, para que te vean desde lejos.","emoji|🏞️|zoom"],
+["Usá colores fuertes y armá señales en el suelo con piedras o ramas.","grupo|🪨|9"],
+["Si tenés silbato, tres silbidos seguidos es la señal universal de auxilio.","texto|3 SILBIDOS = AUXILIO"],
+["Y antes de salir, avisale siempre a alguien adónde vas y cuándo volvés.","emoji|📲|pop"]
+]},
+{"id":"093","tema":"historia","titulo":"El tiranosaurio vivió más cerca de vos que del estegosaurio","descripcion":"Entre los dos dinosaurios más famosos hay más tiempo que entre el tiranosaurio y nosotros.","hashtags":["#dinosaurios","#historia","#ciencia","#curiosidades"],"escenas":[
+["El tiranosaurio vivió más cerca en el tiempo de vos que del estegosaurio.","par|🦖|🧑|igual"],
+["El estegosaurio vivió hace unos ciento cincuenta millones de años.","numero|150|millones de años|🦕"],
+["El tiranosaurio apareció hace unos sesenta y ocho millones.","numero|68|millones de años|🦖"],
+["Entre ellos hay más de ochenta millones de años de diferencia.","reloj|80|millones de años"],
+["Y entre el tiranosaurio y nosotros, unos sesenta y seis.","reloj|66|millones de años"],
+["O sea, cuando vivió el tiranosaurio, el estegosaurio ya era un fósil viejísimo.","emoji|🦴|fall"],
+["En las películas siempre los ponen juntos, peleando. Nunca se cruzaron.","check|🎬|no"],
+["La era de los dinosaurios duró tanto que tuvo su propia historia antigua.","emoji|⏳|zoom"]
+]},
+{"id":"094","tema":"inventos","titulo":"La primera foto de la historia tardó horas en sacarse","descripcion":"La foto más antigua que se conserva necesitó al menos ocho horas de exposición.","hashtags":["#fotografia","#historia","#inventos","#curiosidades"],"escenas":[
+["La foto más antigua que se conserva tardó, por lo menos, ocho horas en sacarse.","reloj|8|horas"],
+["Fue alrededor de 1827, en Francia, desde la ventana de una casa de campo.","emoji|🪟|pop"],
+["El inventor usó una placa de metal cubierta con una sustancia que se endurecía con la luz.","lupa|🟫|☀️"],
+["Donde llegaba más luz, se endurecía más. Así se formaba la imagen.","camino|☀️|🟫|🖼️"],
+["Como tardó tanto, el sol se movió durante la toma.","emoji|☀️|spin"],
+["Por eso en la foto parece que el sol ilumina los edificios de los dos lados a la vez.","par|🏚️|🏚️|mas"],
+["Hoy tu celular saca una foto en una milésima de segundo.","par|📷|📱|vs"],
+["Y esa primera imagen borrosa todavía se puede ver en un museo de Estados Unidos.","emoji|🏛️|zoom"]
+]},
+{"id":"095","tema":"quepasaria","titulo":"¿Qué le pasa a tu cuerpo si no tomás agua?","descripcion":"Cerca del 60% de tu cuerpo es agua. Esto pasa cuando empieza a faltar.","hashtags":["#salud","#cuerpohumano","#quepasaria","#agua"],"escenas":[
+["Cerca del sesenta por ciento de tu cuerpo es agua. ¿Qué pasa si dejás de tomarla?","barra|60|de agua|💧"],
+["Con apenas un poco de agua perdida, ya sentís sed y te cuesta concentrarte.","emoji|🥵|temblor"],
+["Tu sangre se pone más espesa y el corazón tiene que trabajar más.","emoji|❤️|latido"],
+["Los riñones empiezan a ahorrar: el pis sale más oscuro y en menos cantidad.","lupa|🫘|🟨"],
+["Después llegan el dolor de cabeza, el mareo y la confusión.","emoji|😵|shake"],
+["Sin agua, una persona aguanta unos tres días. Con mucho calor, bastante menos.","reloj|3|días"],
+["Pero ojo: no todo tiene que ser agua. La fruta y la comida también te hidratan.","grupo|🍉|6"],
+["Si ya tenés sed, tu cuerpo te estaba avisando hace rato. Tomá un vaso ahora.","emoji|🥛|zoom"]
+]},
+{"id":"096","tema":"animales","titulo":"Las hormigas que inventaron la agricultura","descripcion":"Las hormigas cortadoras de hojas cultivan hongos desde hace millones de años.","hashtags":["#hormigas","#animales","#naturaleza","#curiosidades"],"escenas":[
+["Estas hormigas cultivan su propia comida desde mucho antes que los humanos.","emoji|🐜|rebote"],
+["Son las hormigas cortadoras: llevan pedacitos de hoja más grandes que ellas.","escala|🐜|🍃"],
+["Pero no se comen las hojas. Las usan como abono.","check|🍃|no"],
+["Dentro del hormiguero, mastican las hojas y cultivan un hongo sobre ellas.","lupa|🍄|🐜"],
+["Ese hongo es lo que comen. Lo cuidan, lo limpian y le sacan las plagas.","emoji|🍄|latido"],
+["Algunas especies hacen esto desde hace decenas de millones de años.","numero|50|millones de años|⏳"],
+["Una colonia puede tener millones de hormigas, cada una con su trabajo.","grupo|🐜|40"],
+["Nosotros inventamos la agricultura hace unos doce mil años. Ellas nos llevan mucha ventaja.","par|🧑‍🌾|🐜|vs"]
+]}
+]

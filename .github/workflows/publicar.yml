@@ -1,0 +1,148 @@
+name: Publicar reel
+
+# Argentina es UTC−3 todo el año. Los horarios usan el minuto 7 porque GitHub demora más
+# las corridas programadas en punto. 13:07 UTC = 10:07 AR · 18:07 UTC = 15:07 AR · 00:07 UTC = 21:07 AR.
+on:
+  schedule:
+    - cron: '7 13 * * *'
+    - cron: '7 18 * * *'
+    - cron: '7 0 * * *'
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: 'ID de guion a publicar (vacío = el siguiente del banco)'
+        required: false
+        default: ''
+      solo_render:
+        description: 'Solo renderizar: no publica ni consume el guion (el MP4 queda como artefacto)'
+        type: boolean
+        default: false
+      redes:
+        description: 'Dónde publicar'
+        type: choice
+        options: [ambas, instagram, youtube]
+        default: ambas
+  # Prueba: un push que cambie este archivo publica el siguiente guion (sin esperar al cron).
+  push:
+    branches: [main]
+    paths: ['.github/prueba.txt']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  # El cron solo publica si hay secretos cargados y existe .github/publicacion-activa
+  # (se crea después de la publicación de prueba). Así no gasta minutos antes de tiempo.
+  chequeo:
+    runs-on: ubuntu-24.04
+    outputs:
+      seguir: ${{ steps.c.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - id: c
+        env:
+          EVENTO: ${{ github.event_name }}
+          HAY_SECRETOS: ${{ secrets.IG_ACCESS_TOKEN != '' || secrets.YT_REFRESH_TOKEN != '' }}
+        run: |
+          if [ "$EVENTO" != "schedule" ]; then echo "seguir=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$HAY_SECRETOS" = "true" ] && [ -f .github/publicacion-activa ]; then
+            echo "seguir=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "seguir=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Publicación programada en pausa: faltan secretos o el archivo .github/publicacion-activa"
+          fi
+
+  publicar:
+    needs: chequeo
+    if: needs.chequeo.outputs.seguir == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Dependencias
+        run: |
+          npm ci
+          pip install -r requirements.txt
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Caché de Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-1.63.0
+
+      - name: Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Caché de la voz (Piper)
+        uses: actions/cache@v4
+        with:
+          path: |
+            voces/*.onnx
+            voces/*.onnx.json
+          key: voz-es_AR-daniela-high
+
+      - name: Renderizar y publicar
+        id: run
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GUION: ${{ inputs.guion }}
+          SOLO_RENDER: ${{ inputs.solo_render && '1' || '' }}
+          REDES: ${{ inputs.redes || 'ambas' }}
+          PYTHON: python
+        run: node src/run.mjs
+
+      - name: Guardar el video como artefacto (3 días)
+        if: always() && steps.run.outputs.mp4 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ steps.run.outputs.guion }}-${{ github.run_id }}
+          path: ${{ steps.run.outputs.mp4 }}
+          retention-days: 3
+
+      - name: Guardar estado y registro (commit)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado/
+          if git diff --cached --quiet; then echo "Sin cambios de estado"; exit 0; fi
+          git commit -m "Registro: guion ${{ steps.run.outputs.guion }}"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            git pull --rebase
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Alerta (falla 3 días seguidos o sin guiones)
+        if: steps.run.outputs.alerta == 'true'
+        env:
+          MOTIVO: ${{ steps.run.outputs.motivo }}
+        run: |
+          echo "::error::$MOTIVO"
+          exit 1

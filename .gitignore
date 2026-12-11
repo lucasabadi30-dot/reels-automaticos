@@ -1,0 +1,8 @@
+node_modules/
+salida/
+voces/*.onnx
+voces/*.onnx.json
+.venv/
+venv/
+*.log
+.env

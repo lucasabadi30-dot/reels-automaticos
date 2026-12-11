@@ -1,0 +1,14 @@
+{
+  "name": "reels-automaticos",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "validar": "node scripts/validar.mjs",
+    "preview": "node scripts/preview.mjs",
+    "publicar": "node src/run.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

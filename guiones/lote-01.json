@@ -1,0 +1,162 @@
+[
+{"id":"001","tema":"cuerpo","titulo":"¿Qué le pasa a tu cerebro si no dormís 11 días?","descripcion":"En 1964 un chico de 17 años estuvo 264 horas sin dormir. Esto es lo que le pasó.","hashtags":["#curiosidades","#sabiasque","#cerebro","#sueño"],"escenas":[
+["En 1964, un chico de 17 años decidió no dormir. Nada. Durante 11 días seguidos.","numero|11|días sin dormir|😳"],
+["Al segundo día, ya no podía enfocar la vista.","lupa|👁️|🌫️"],
+["Al cuarto día empezó a alucinar: creía que era un jugador de fútbol americano famoso.","par|🧑|🏈|flecha"],
+["Su cerebro se apagaba de a pedacitos, con microsueños de segundos que él ni notaba.","reloj|2|segundos"],
+["Se olvidaba de lo que estaba diciendo en el medio de una frase.","emoji|😵‍💫|temblor"],
+["Cuando por fin se acostó, durmió catorce horas de un tirón.","emoji|😴|float"],
+["Y se recuperó. Pero hoy ningún médico permitiría repetir ese experimento.","alerta|⚠️|No lo intentes"],
+["Así que la próxima vez que digas que no dormiste nada, acordate de este chico.","emoji|🥱|zoom"]
+]},
+{"id":"002","tema":"animales","titulo":"El animal con tres corazones y sangre azul","descripcion":"El pulpo es, probablemente, lo más parecido a un extraterrestre que tenemos en la Tierra.","hashtags":["#curiosidades","#animales","#pulpo","#naturaleza"],"escenas":[
+["Este animal tiene tres corazones, sangre azul y puede pensar con los brazos.","emoji|🐙|float"],
+["Dos corazones bombean sangre a las branquias. El tercero, al resto del cuerpo.","numero|3|corazones|❤️"],
+["Y cuando nada, ese tercer corazón deja de latir. Por eso prefiere arrastrarse.","emoji|💔|latido"],
+["Su sangre es azul porque usa cobre en vez de hierro para llevar oxígeno.","par|🩸|🔵|flecha"],
+["Dos tercios de sus neuronas no están en la cabeza: están repartidas en sus ocho brazos.","grupo|🦾|8"],
+["Cada brazo puede tocar, saborear y decidir qué hacer casi por su cuenta.","lupa|🐙|👅"],
+["Además cambia de color en menos de un segundo, aunque no distingue colores como nosotros.","texto|CAMUFLAJE PERFECTO"],
+["Tres corazones, nueve centros de control y ni un solo hueso. Y vive en nuestro planeta.","orbita|🐙|❤️|🧠|🌊"]
+]},
+{"id":"003","tema":"historia","titulo":"La guerra que duró 38 minutos","descripcion":"La guerra anglo-zanzibariana de 1896 es la más corta de la que se tenga registro.","hashtags":["#historia","#curiosidades","#sabiasque","#guerra"],"escenas":[
+["La guerra más corta de la historia duró menos que un partido de fútbol.","texto|38 MINUTOS"],
+["Fue en 1896, entre el Imperio Británico y Zanzíbar, una isla frente a África.","par|🇬🇧|🏝️|vs"],
+["El sultán que se llevaba bien con los británicos murió de golpe.","emoji|👑|fall"],
+["Su primo tomó el poder sin pedirles permiso, y los británicos dieron un ultimátum.","reloj|1|hora de plazo"],
+["Cuando venció el plazo, cinco barcos de guerra abrieron fuego contra el palacio.","grupo|🚢|5"],
+["En menos de 40 minutos, el palacio estaba destruido y la bandera, bajada.","emoji|💥|shake"],
+["El nuevo sultán escapó, y Zanzíbar perdió la guerra antes de la hora del almuerzo.","emoji|🏃|rebote"],
+["Treinta y ocho minutos. Menos de lo que tardás en ver un capítulo de tu serie.","numero|38|minutos|⏱️"]
+]},
+{"id":"004","tema":"supervivencia","titulo":"Si te atrapa una corriente en el mar, NO hagas esto","descripcion":"Las corrientes de resaca son una de las principales causas de rescates en playas. Así se sale.","hashtags":["#supervivencia","#playa","#tips","#sabiasque"],"escenas":[
+["Si estás en el mar y de repente sentís que te arrastra hacia adentro, no nades hacia la orilla.","alerta|🌊|No nades contra"],
+["Eso es una corriente de resaca: un río de agua que vuelve al mar a toda velocidad.","camino|🏖️|🌊|➡️"],
+["Puede ir más rápido que un nadador olímpico. Si peleás contra ella, te agotás en minutos.","par|🏊|🌊|vs"],
+["El truco es nadar en paralelo a la playa, de costado.","emoji|🏊|float"],
+["Estas corrientes suelen ser angostas. En unos metros salís de la franja que te arrastra.","numero|20|metros de ancho, más o menos|📏"],
+["Si no podés, flotá, levantá un brazo y pedí ayuda. La corriente no te hunde, solo te aleja.","emoji|🙋|rebote"],
+["Se reconocen porque el agua se ve más oscura y sin olas que rompan.","lupa|🌊|👀"],
+["Mandáselo a esa persona que siempre se mete más allá de la bandera.","emoji|🚩|shake"]
+]},
+{"id":"005","tema":"espacio","titulo":"El planeta donde un día dura más que un año","descripcion":"Venus gira tan lento que su día es más largo que su año.","hashtags":["#espacio","#venus","#astronomia","#curiosidades"],"escenas":[
+["Existe un planeta donde un día dura más que un año entero.","texto|UN DÍA MÁS LARGO QUE UN AÑO"],
+["Es Venus. Tarda 243 días terrestres en dar una vuelta sobre sí mismo.","numero|243|días por vuelta|🪐"],
+["Pero da la vuelta completa al Sol en solo 225.","orbita|☀️|🪐"],
+["O sea, en Venus festejarías tu cumpleaños antes de que termine el día.","emoji|🎂|pop"],
+["Y encima gira al revés: allá el Sol sale por el oeste.","emoji|🌅|spin"],
+["Su superficie está a más de 460 grados. Lo suficiente para derretir plomo.","termometro|460|°C"],
+["Y llueve ácido sulfúrico, aunque se evapora antes de tocar el suelo.","emoji|🌧️|float"],
+["Es el planeta más parecido a la Tierra en tamaño. Y el más infernal del sistema solar.","par|🌍|🪐|vs"]
+]},
+{"id":"006","tema":"inventos","titulo":"Por qué la puerta del microondas tiene esa rejilla","descripcion":"No es decoración: esa malla con agujeritos es lo que te protege.","hashtags":["#ciencia","#comofunciona","#curiosidades","#cocina"],"escenas":[
+["¿Te preguntaste alguna vez para qué está esa rejilla en la puerta del microondas?","lupa|🚪|🔍"],
+["El microondas calienta con ondas parecidas a las del wifi, pero muchísimo más potentes.","par|📶|🔥|flecha"],
+["Esas ondas miden unos 12 centímetros de largo.","numero|12|centímetros|📏"],
+["Y los agujeritos de la rejilla miden apenas un par de milímetros.","escala|🕳️|〰️"],
+["Una onda tan grande no entra por un agujero tan chico. Rebota y se queda adentro.","emoji|↩️|rebote"],
+["Pero la luz visible, que es miles de veces más chiquita, pasa sin problema.","emoji|💡|pop"],
+["Por eso podés mirar tu comida sin que las microondas te alcancen.","check|👀|si"],
+["Esa malla se llama jaula de Faraday. La misma idea protege a los aviones de los rayos.","par|⚡|✈️|vs"]
+]},
+{"id":"007","tema":"quepasaria","titulo":"¿Qué pasa si te tragás un chicle?","descripcion":"El mito de que queda siete años en el estómago no es cierto. Esto es lo que pasa en realidad.","hashtags":["#mitos","#cuerpohumano","#curiosidades","#sabiasque"],"escenas":[
+["Seguro alguien te dijo que si te tragás un chicle, se queda siete años en tu estómago.","numero|7|años|😱"],
+["Es mentira. Esto es lo que pasa en realidad.","check|🍬|no"],
+["La goma base del chicle es una de las pocas cosas que tu estómago no puede deshacer.","emoji|🫃|temblor"],
+["Pero tu intestino no la necesita digerir: la empuja con movimientos como olas.","camino|👄|🫃|🌀|🚽"],
+["En pocos días sale del cuerpo, casi igual que como entró.","reloj|3|días"],
+["El problema es solo si tragás muchísimos juntos, sobre todo en chicos chiquitos.","alerta|🍬|Muchos juntos, no"],
+["Hubo casos de bolas de chicle que bloquearon el intestino y hubo que operar.","grupo|🍬|20"],
+["Así que tranquilo: uno no pasa nada. Lo de los siete años fue para asustarte.","emoji|😮‍💨|float"]
+]},
+{"id":"008","tema":"animales","titulo":"La medusa que nunca muere de vieja","descripcion":"Turritopsis dohrnii puede volver a ser joven cuando está en peligro.","hashtags":["#animales","#ciencia","#mar","#curiosidades"],"escenas":[
+["Este animal puede volver a ser bebé cada vez que algo sale mal.","emoji|🪼|float"],
+["Es una medusa más chica que una uña, y los científicos la llaman inmortal.","escala|🪼|💅"],
+["Cuando está herida, enferma o pasa hambre, en vez de morir, se transforma.","alerta|🪼|Modo reinicio"],
+["Se encoge, se pega al fondo del mar y vuelve a su etapa de pólipo, como un bebé.","camino|🪼|🔄|🌱"],
+["Desde ahí crecen medusas nuevas, con exactamente el mismo ADN.","grupo|🪼|9"],
+["En teoría, puede repetir ese ciclo una y otra vez, sin límite.","emoji|♾️|spin"],
+["Igual en la naturaleza muere: se la comen peces o la matan las infecciones.","par|🐟|🪼|vs"],
+["Pero de vieja, por lo que sabemos, nunca. Y nadie entiende del todo cómo lo hace.","emoji|🤯|zoom"]
+]},
+{"id":"009","tema":"historia","titulo":"Cleopatra vivió más cerca del iPhone que de las pirámides","descripcion":"Las pirámides de Guiza ya eran antiquísimas cuando nació Cleopatra.","hashtags":["#historia","#egipto","#curiosidades","#sabiasque"],"escenas":[
+["Cleopatra vivió más cerca en el tiempo del primer iPhone que de la construcción de las pirámides.","par|👑|📱|igual"],
+["La Gran Pirámide de Guiza se terminó alrededor del año 2560 antes de Cristo.","emoji|🔺|zoom"],
+["Cleopatra nació en el año 69 antes de Cristo. Casi 2.500 años después.","numero|2.500|años de diferencia|⏳"],
+["El primer iPhone salió en 2007. Unos 2.070 años después de ella.","numero|2.070|años|📱"],
+["O sea que para Cleopatra, las pirámides ya eran ruinas antiquísimas.","emoji|🏚️|temblor"],
+["Y otro dato: ella ni siquiera era egipcia de origen. Su familia venía de Grecia.","par|🇬🇷|👑|flecha"],
+["Fue la primera de su dinastía que se tomó el trabajo de aprender a hablar egipcio.","texto|HABLABA EGIPCIO"],
+["La historia es tan larga que hasta los antiguos tenían su propia antigüedad.","orbita|⏳|🔺|📱"]
+]},
+{"id":"010","tema":"supervivencia","titulo":"Si caés en arenas movedizas, hacé esto","descripcion":"Las películas mienten: no te traga entero. Pero salir requiere técnica.","hashtags":["#supervivencia","#mitos","#tips","#curiosidades"],"escenas":[
+["Si alguna vez caés en arenas movedizas, lo peor que podés hacer es patalear.","alerta|🦵|No patalees"],
+["La buena noticia: no te va a tragar entero como en las películas.","check|🎬|no"],
+["Tu cuerpo es menos denso que la arena mojada. Como mucho, te hundís hasta la cintura.","barra|50|hasta la cintura|🧍"],
+["El problema es que moverte rápido la vuelve líquida, y después se endurece alrededor tuyo.","emoji|🌀|spin"],
+["Sacar una pierna de golpe requiere una fuerza parecida a levantar un auto.","par|🦵|🚗|igual"],
+["Así que tirate hacia atrás, como si flotaras, para repartir el peso.","emoji|🛌|float"],
+["Y mové las piernas despacito, en círculos, para que entre agua y se afloje la arena.","emoji|🦵|rebote"],
+["Con calma y paciencia, salís. El pánico es lo único que te deja atrapado.","emoji|😌|pop"]
+]},
+{"id":"011","tema":"ciencia","titulo":"La comida que nunca se pudre","descripcion":"Encontraron frascos de miel en tumbas egipcias de miles de años y todavía era comestible.","hashtags":["#ciencia","#comida","#curiosidades","#sabiasque"],"escenas":[
+["Este alimento puede durar miles de años sin pudrirse.","emoji|🍯|zoom"],
+["Arqueólogos encontraron miel en tumbas egipcias de hace unos 3.000 años. Y seguía comestible.","numero|3.000|años|🏺"],
+["El secreto es que casi no tiene agua libre. Y las bacterias necesitan agua para vivir.","barra|17|de agua|💧"],
+["Si una bacteria cae en la miel, el azúcar le chupa el agua y se seca.","par|🦠|🍯|vs"],
+["Además es ácida, y las abejas le agregan una enzima que produce agua oxigenada.","lupa|🐝|🧪"],
+["Por eso en la antigüedad se usaba miel para cubrir heridas.","emoji|🩹|pop"],
+["Si se pone dura y blanca no se pudrió: se cristalizó. Con un poco de calor vuelve.","termometro|40|°C"],
+["Así que esa miel olvidada en tu alacena probablemente esté perfecta.","emoji|🍯|latido"]
+]},
+{"id":"012","tema":"cuerpo","titulo":"Por qué se te arrugan los dedos en el agua","descripcion":"No es que la piel absorbe agua: es tu sistema nervioso haciendo algo a propósito.","hashtags":["#cuerpohumano","#ciencia","#curiosidades","#sabiasque"],"escenas":[
+["Esas arrugas que te salen en los dedos después de un rato en el agua no son lo que pensás.","lupa|🖐️|💧"],
+["No es que la piel se hincha de agua. Es tu cerebro que da la orden.","emoji|🧠|latido"],
+["Tus nervios achican los vasos sanguíneos de la punta de los dedos.","camino|🧠|⚡|🖐️"],
+["La piel de arriba queda floja y se arruga, como una sábana sobre una cama más chica.","emoji|🛏️|pop"],
+["La prueba: a las personas con ciertos nervios de la mano dañados, no se les arrugan.","check|🖐️|no"],
+["Una teoría dice que sirve para agarrar mejor las cosas mojadas, como el dibujo de una cubierta.","par|🖐️|🛞|igual"],
+["En experimentos, la gente movió objetos mojados más rápido con los dedos arrugados.","reloj|12|% más rápido"],
+["O sea, tu cuerpo se pone cubiertas para lluvia solito.","emoji|🌧️|float"]
+]},
+{"id":"013","tema":"espacio","titulo":"La luz del Sol que ves ya es del pasado","descripcion":"Cada vez que mirás el Sol, estás viendo cómo era hace 8 minutos.","hashtags":["#espacio","#ciencia","#sol","#curiosidades"],"escenas":[
+["El Sol que ves en el cielo no es el Sol de ahora. Es el de hace 8 minutos.","reloj|8|minutos"],
+["La luz viaja a casi 300.000 kilómetros por segundo.","numero|300.000|km por segundo|💡"],
+["Y aun así, tarda unos 8 minutos y 20 segundos en llegar desde el Sol hasta acá.","camino|☀️|💡|🌍"],
+["Si el Sol desapareciera ahora mismo, seguirías viéndolo brillar durante 8 minutos.","emoji|😶|zoom"],
+["Con las estrellas es peor: algunas luces que ves salieron hace miles de años.","grupo|⭐|16"],
+["Puede que alguna de esas estrellas ya ni exista, y vos sigas viendo su luz.","emoji|💫|fall"],
+["Mirar el cielo de noche es, literalmente, mirar el pasado.","texto|MIRÁS EL PASADO"],
+["Y si alguien te mira desde allá, ve la Tierra de hace siglos.","orbita|🌍|🔭"]
+]},
+{"id":"014","tema":"inventos","titulo":"El chocolate derretido que inventó el microondas","descripcion":"Uno de los electrodomésticos más usados nació de un accidente en 1945.","hashtags":["#inventos","#historia","#curiosidades","#ciencia"],"escenas":[
+["El microondas se inventó porque a un ingeniero se le derritió un chocolate en el bolsillo.","par|🍫|🔥|flecha"],
+["Fue en 1945. Percy Spencer trabajaba con equipos de radar.","emoji|📡|spin"],
+["Un día, parado cerca de uno de esos equipos, sintió que algo se ablandaba en su bolsillo.","lupa|👖|🍫"],
+["Era su barra de chocolate, derretida sin que hubiera fuego cerca.","emoji|🫠|temblor"],
+["Curioso, probó con granos de maíz. Y se hicieron pochoclo.","grupo|🍿|12"],
+["Después probó con un huevo, que terminó explotándole cerca de la cara.","emoji|🥚|shake"],
+["El primer microondas medía casi dos metros y pesaba más de 300 kilos.","numero|300|kilos|🏋️"],
+["Hoy está en casi todas las cocinas. Gracias a un chocolate arruinado.","emoji|🍫|pop"]
+]},
+{"id":"015","tema":"quepasaria","titulo":"¿Qué pasa si tomás agua de mar?","descripcion":"Rodeado de agua y muriendo de sed: por qué el agua salada te deshidrata.","hashtags":["#supervivencia","#cuerpohumano","#ciencia","#curiosidades"],"escenas":[
+["Si estás perdido en el mar y tenés sed, tomar agua salada es la peor idea.","alerta|🌊|No la tomes"],
+["El agua de mar es unas cuatro veces más salada que tu sangre.","numero|35|gramos de sal por litro|🧂"],
+["Tus riñones tienen que sacar toda esa sal, y para eso necesitan agua.","emoji|🫘|latido"],
+["El problema: para eliminarla, gastan más agua de la que tomaste.","par|💧|🧂|vs"],
+["Entonces, cuanto más tomás, más sed tenés. Es un círculo que te deshidrata.","emoji|🔄|spin"],
+["Te duele la cabeza, te confundís y el corazón empieza a fallar.","emoji|😵|temblor"],
+["Por eso los náufragos juntan agua de lluvia o usan el sol para evaporar el agua.","camino|☀️|🌊|💧"],
+["Agua por todos lados, y ni una gota para tomar. Literalmente.","emoji|🏝️|zoom"]
+]},
+{"id":"016","tema":"animales","titulo":"Este bichito sobrevive en el espacio","descripcion":"El tardígrado aguanta el vacío, la radiación y temperaturas extremas.","hashtags":["#animales","#ciencia","#espacio","#curiosidades"],"escenas":[
+["Este animal mide medio milímetro y sobrevivió al vacío del espacio.","lupa|🔬|🐻"],
+["Se llama tardígrado, o oso de agua. Tiene ocho patas y camina como un osito.","grupo|🐾|8"],
+["En 2007 los mandaron al espacio, afuera de una nave, sin ninguna protección.","emoji|🚀|rebote"],
+["Muchos volvieron y siguieron vivos. Hasta tuvieron crías.","check|🐻|si"],
+["Su truco: se secan, se hacen una bolita y apagan casi todo su cuerpo.","emoji|⚪|zoom"],
+["Así aguantan cerca del cero absoluto y más de cien grados de calor.","termometro|150|°C"],
+["Pueden pasar años así. Con un poco de agua, se despiertan como si nada.","camino|⚪|💧|🐻"],
+["Viven en el musgo de tu vereda. Probablemente haya uno a pocos metros tuyo.","emoji|🌿|float"]
+]}
+]

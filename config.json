@@ -1,0 +1,16 @@
+{
+  "zonaHoraria": "America/Argentina/Buenos_Aires",
+  "voz": {
+    "modelo": "es_AR-daniela-high",
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_AR/daniela/high/",
+    "lengthScale": 0.9,
+    "lengthScaleMinimo": 0.78
+  },
+  "video": { "ancho": 1080, "alto": 1920, "fps": 30, "segundosMin": 15, "segundosMax": 45 },
+  "avisoGuionesRestantes": 15,
+  "diasSeguidosParaAlerta": 3,
+  "instagram": { "apiVersion": "v26.0", "compartirEnFeed": true },
+  "youtube": { "categoria": "27", "privacidad": "public" },
+  "creditoVoz": "Voz sintética: Piper, voz es_AR daniela (CC BY-SA 4.0).",
+  "marca": ""
+}
